@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync, writeFileSync } from "node:fs";
 const read = name => readFileSync(new URL(name,import.meta.url),"utf8");
 const json = name => JSON.parse(read(name));
-const groups = ["skulltulas","hearts","secrets","rewards"];
+const groups = ["skulltulas","hearts","secrets","rewards","beans"];
 const entries = groups.flatMap(name => json("data/"+name+".json"));
 const languages = ["pt","en","es"];
 const categories = ["skulltula","heart","secret","quest","upgrade","equipment"];
