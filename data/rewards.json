@@ -1,0 +1,27 @@
+[
+  {
+    "id": "quest-skull-rewards",
+    "category": "quest",
+    "area": "Kakariko Village",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2",
+    "pt": [
+      "Recompensas da Casa das Skulltulas",
+      "Na Vila Kakariko, procure a casa da família amaldiçoada perto da subida ao cemitério.",
+      "Volte com 10 fichas para a Carteira de Adulto, 20 para a Echo Gem, 30 para a Carteira Gigante, 40 para Bombchus e 50 para um Pedaço de Coração. Com 100, a família oferece 200 rupias por visita.",
+      "Recolha as fichas deixadas pelas Skulltulas Douradas."
+    ],
+    "en": [
+      "House of Skulltula rewards",
+      "In Kakariko Village, find the cursed family's house near the path up to the graveyard.",
+      "Return with 10 tokens for the Adult's Wallet, 20 for the Echo Gem, 30 for the Giant's Wallet, 40 for Bombchus and 50 for a Piece of Heart. At 100 tokens, the family offers 200 rupees per visit.",
+      "Pick up the tokens dropped by Gold Skulltulas."
+    ],
+    "es": [
+      "Recompensas de la Casa de las Skulltulas",
+      "En la Aldea Kakariko, busca la casa de la familia maldita cerca de la subida al cementerio.",
+      "Vuelve con 10 símbolos para la cartera de adulto, 20 para el Broche Resonante, 30 para la cartera gigante, 40 para Bombchus y 50 para una pieza de corazón. Con 100, la familia ofrece 200 rupias por visita.",
+      "Recoge los símbolos que dejan las Skulltulas doradas."
+    ]
+  }
+]

@@ -1,0 +1,2611 @@
+[
+  {
+    "id": "gs-001",
+    "category": "skulltula",
+    "area": "Kokiri Forest",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-1",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #1",
+      "Contorne a loja dos Kokiri e ache a terra fofa.",
+      "Solte um inseto do frasco no canteiro.",
+      "Inseto em frasco · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #1",
+      "Circle behind the Kokiri Shop to the soft soil.",
+      "Let a bottled bug out over the mound.",
+      "Bottled bug · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #1",
+      "Rodea la tienda kokiri hasta el suelo blando.",
+      "Suelta allí un insecto de una botella.",
+      "Insecto embotellado · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-002",
+    "category": "skulltula",
+    "area": "Kokiri Forest",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-2",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #2",
+      "Vá à casa das gêmeas no sudeste, depois de escurecer.",
+      "Mire o gancho na aranha da parede.",
+      "Gancho · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #2",
+      "After sunset, walk to the Twins’ House in the south-east.",
+      "Target the spider on its wall with the Hookshot.",
+      "Hookshot · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #2",
+      "Al anochecer, ve a la casa de las gemelas, al sureste.",
+      "Apunta con el gancho a la araña en la pared.",
+      "Gancho · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-003",
+    "category": "skulltula",
+    "area": "Kokiri Forest",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-3",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #3",
+      "Ao anoitecer, siga até a casa mais a oeste.",
+      "Confira a parede dos fundos.",
+      "À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #3",
+      "Wait for dark, then head to the westernmost house.",
+      "Search the outside wall at the back.",
+      "At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #3",
+      "Espera a que anochezca y ve a la casa más occidental.",
+      "Revisa la pared exterior de atrás.",
+      "De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-004",
+    "category": "skulltula",
+    "area": "Inside the Deku Tree",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-4",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #4",
+      "Encontre a sala da bússola dentro da árvore.",
+      "Faça as plataformas subirem e alcance a parede do lado esquerdo.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #4",
+      "Enter the dungeon’s compass chamber.",
+      "Raise the platforms and cross to the wall on your left.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #4",
+      "Entra en la sala de la brújula.",
+      "Eleva las plataformas y llega a la pared izquierda.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-005",
+    "category": "skulltula",
+    "area": "Inside the Deku Tree",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-5",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #5",
+      "Atravesse a teia do salão central e caia no porão.",
+      "Vire para as trepadeiras de subida e mire logo acima com o estilingue.",
+      "Estilingue · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #5",
+      "Drop through the central chamber’s web to the basement.",
+      "Face the return vines and shoot the spider overhead with the slingshot.",
+      "Slingshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #5",
+      "Déjate caer por la telaraña de la sala central al sótano.",
+      "Mira a las enredaderas de subida y dispara arriba con el tirachinas.",
+      "Tirachinas · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-006",
+    "category": "skulltula",
+    "area": "Inside the Deku Tree",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-6",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #6",
+      "No porão, localize a grade ao lado da tocha e da teia.",
+      "Alcance a aranha com um golpe em salto ou com o estilingue.",
+      "Estilingue opcional · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #6",
+      "Find the basement grille beside a torch and a web.",
+      "Use a jump attack or the slingshot on the spider.",
+      "Slingshot optional · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #6",
+      "Localiza la reja del sótano junto a la antorcha y la telaraña.",
+      "Usa un salto de ataque o el tirachinas.",
+      "Tirachinas opcional · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-007",
+    "category": "skulltula",
+    "area": "Inside the Deku Tree",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-7",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #7",
+      "Na sala em que caem três larvas de Gohma, siga para a esquerda.",
+      "Queime a teia e atravesse o túnel até as trepadeiras.",
+      "Vareta Deku, Estilingue · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #7",
+      "Go left in the chamber where three Gohma larvae drop down.",
+      "Burn the web and crawl through to the vines.",
+      "Deku Stick, Slingshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #7",
+      "Ve a la izquierda donde caen tres larvas de Gohma.",
+      "Quema la telaraña y atraviesa el túnel hasta las enredaderas.",
+      "Palo deku, Tirachinas · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-008",
+    "category": "skulltula",
+    "area": "Hyrule Field",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-8",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #8",
+      "Saia da floresta Kokiri e procure a árvore isolada a oeste.",
+      "Role contra o tronco para derrubar a aranha.",
+      "Era estimada pelo acesso · Se não aparecer de dia, volte à noite."
+    ],
+    "en": [
+      "Gold Skulltula #8",
+      "Leave Kokiri Forest and head west to the isolated tree.",
+      "Roll into the trunk to dislodge the spider.",
+      "Era inferred from access · If it does not appear by day, try after dark."
+    ],
+    "es": [
+      "Skulltula dorada #8",
+      "Sal del Bosque Kokiri y ve al árbol aislado al oeste.",
+      "Rueda contra el tronco para tirar a la araña.",
+      "Era inferida según el acceso · Si no aparece de día, vuelve de noche."
+    ]
+  },
+  {
+    "id": "gs-009",
+    "category": "skulltula",
+    "area": "Hyrule Field",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-9",
+    "pt": [
+      "Skulltula Dourada #9",
+      "Procure o solo rachado a sudeste do rancho Lon Lon.",
+      "Abra com uma bomba e derrote a aranha comum ainda criança. Volte adulto e quebre a caixa.",
+      "Bombas · Visite nas duas eras"
+    ],
+    "en": [
+      "Gold Skulltula #9",
+      "Look for the cracked ground south-east of Lon Lon Ranch.",
+      "Bomb the opening and clear the ordinary spider as a child. Return as an adult and smash the crate.",
+      "Bombs · Visit in both eras"
+    ],
+    "es": [
+      "Skulltula dorada #9",
+      "Busca el suelo agrietado al sureste del Rancho Lon Lon.",
+      "Ábrelo con una bomba y vence a la araña normal de niño. Regresa de adulto y rompe la caja.",
+      "Bombas · Visita en ambas eras"
+    ]
+  },
+  {
+    "id": "gs-010",
+    "category": "skulltula",
+    "area": "Hyrule Field",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-10",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #10",
+      "Busque outra rachadura no solo mais ao sul do rancho.",
+      "Abra o buraco com uma bomba, desça, vença a aranha maior e examine o alto da parede.",
+      "Bombas · Se o selo ficar fora do alcance, use um item de longo alcance. · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #10",
+      "Find the second cracked patch farther south of the ranch.",
+      "Bomb the opening, drop in, clear the large spider and inspect the upper wall.",
+      "Bombs · Use a ranged item if the token is out of reach. · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #10",
+      "Busca otra grieta más al sur del rancho.",
+      "Ábrela con una bomba, baja, vence a la araña grande y mira arriba en la pared.",
+      "Bombas · Usa un objeto a distancia si no alcanzas la ficha. · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-011",
+    "category": "skulltula",
+    "area": "Castle Town & Hyrule Castle",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-11",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #11",
+      "Entre na guarita perto da ponte levadiça.",
+      "Passe pelos potes até o fundo e role contra a caixa que se mexe.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #11",
+      "Enter the guardhouse by the drawbridge.",
+      "Walk past the pots and roll into the crate that moves.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #11",
+      "Entra en la guardia junto al puente levadizo.",
+      "Pasa los cántaros y rueda contra la caja que se mueve.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-012",
+    "category": "skulltula",
+    "area": "Castle Town & Hyrule Castle",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-12",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #12",
+      "Na rota para Talon, encontre as plantas que descem para o fosso.",
+      "Role contra a árvore à direita delas.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #12",
+      "On the way to Talon, find the vines leading down to the moat.",
+      "Roll into the tree to their right.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #12",
+      "De camino a Talon, busca las plantas que bajan al foso.",
+      "Rueda contra el árbol que tienen a la derecha.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-013",
+    "category": "skulltula",
+    "area": "Castle Town & Hyrule Castle",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-13",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #13",
+      "Localize a árvore solitária antes do ponto em que Talon dorme.",
+      "Toque a Canção das Tempestades junto às flores e desça pelo buraco.",
+      "Canção das Tempestades · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #13",
+      "Locate the lone tree before Talon’s sleeping spot.",
+      "Play the Song of Storms by the flowers and drop into the opening.",
+      "Song of Storms · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #13",
+      "Busca el árbol solitario antes de donde duerme Talon.",
+      "Toca la Canción de la Tormenta junto a las flores y baja por el agujero.",
+      "Canción de la Tormenta · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-014",
+    "category": "skulltula",
+    "area": "Kakariko Village",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-14",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #14",
+      "Passe pela obra no centro de Kakariko durante a noite.",
+      "Dê a volta na estrutura para achar a aranha.",
+      "À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #14",
+      "Visit Kakariko’s central construction site at night.",
+      "Walk round the structure to spot the spider.",
+      "At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #14",
+      "Ve a la obra del centro de Kakariko de noche.",
+      "Rodéala para encontrar a la araña.",
+      "De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-015",
+    "category": "skulltula",
+    "area": "Kakariko Village",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-15",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #15",
+      "À noite, localize a Casa das Skulltulas em Kakariko.",
+      "Examine a fachada perto da porta.",
+      "À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #15",
+      "Find the House of Skulltula in Kakariko after dark.",
+      "Check its front wall near the entrance.",
+      "At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #15",
+      "Busca la Casa de las Skulltulas de Kakariko de noche.",
+      "Mira la fachada cerca de la puerta.",
+      "De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-016",
+    "category": "skulltula",
+    "area": "Kakariko Village",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-16",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #16",
+      "Entre em Kakariko à noite e localize a árvore solitária da entrada.",
+      "Role contra o tronco.",
+      "À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #16",
+      "Enter Kakariko after dark and find the isolated tree by the gate.",
+      "Roll into its trunk.",
+      "At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #16",
+      "Entra en Kakariko de noche y localiza el árbol aislado junto a la entrada.",
+      "Rueda contra el tronco.",
+      "De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-017",
+    "category": "skulltula",
+    "area": "Kakariko Village",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-17",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #17",
+      "Vá à torre de vigia perto do portão da montanha à noite.",
+      "Mire com o estilingue na escada da torre e suba pelo token.",
+      "Estilingue · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #17",
+      "At night, walk to the watchtower by the mountain gate.",
+      "Shoot the spider on the ladder with the slingshot, then climb for the token.",
+      "Slingshot · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #17",
+      "De noche, ve a la torre de vigilancia cerca de la puerta de la montaña.",
+      "Usa el tirachinas en la escalera y sube por la ficha.",
+      "Tirachinas · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-018",
+    "category": "skulltula",
+    "area": "Kakariko Village",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-18",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #18",
+      "Suba até a casa a noroeste de Kakariko, junto ao portão da trilha.",
+      "À noite, examine a parede lateral.",
+      "À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #18",
+      "Head to the north-west house by the trail gate.",
+      "Check its side wall after dark.",
+      "At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #18",
+      "Ve a la casa del noroeste, junto a la puerta del sendero.",
+      "De noche, revisa la pared lateral.",
+      "De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-019",
+    "category": "skulltula",
+    "area": "Kakariko Village",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-19",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #19",
+      "Use o gancho nas trepadeiras à esquerda da casa de Impa para chegar ao telhado.",
+      "À noite, mire na aranha do paredão vizinho.",
+      "Gancho · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #19",
+      "Hookshot to the vines left of Impa’s house to gain the roof.",
+      "At night, target the spider on the nearby cliff.",
+      "Hookshot · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #19",
+      "Engánchate a las enredaderas a la izquierda de la casa de Impa para subir al tejado.",
+      "De noche, apunta a la araña del risco cercano.",
+      "Gancho · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-020",
+    "category": "skulltula",
+    "area": "Kakariko Graveyard",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-20",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #20",
+      "Vire à esquerda assim que passar pela entrada do cemitério.",
+      "Solte um inseto do frasco sobre o monte de terra.",
+      "Inseto em frasco · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #20",
+      "Take the first left inside the graveyard.",
+      "Release a bottled bug onto the mound of soil.",
+      "Bottled bug · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #20",
+      "Gira a la izquierda al entrar en el cementerio.",
+      "Suelta un insecto embotellado sobre el montículo.",
+      "Insecto embotellado · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-021",
+    "category": "skulltula",
+    "area": "Kakariko Graveyard",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-21",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #21",
+      "À noite, vá aos fundos da cabana de Dampé.",
+      "Arremesse o bumerangue para pegar o selo.",
+      "Bumerangue · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #21",
+      "Go behind Dampé’s hut after dark.",
+      "Throw the boomerang to retrieve the token.",
+      "Boomerang · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #21",
+      "De noche, ve detrás de la cabaña de Dampé.",
+      "Lanza el bumerán para recuperar la ficha.",
+      "Bumerán · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-022",
+    "category": "skulltula",
+    "area": "Lon Lon Ranch",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-22",
+    "night": true,
+    "pt": [
+      "Skulltula Dourada #22",
+      "Entre no rancho à noite e observe o prédio à esquerda.",
+      "Recupere o selo com o bumerangue ou o gancho, conforme a era.",
+      "Bumerangue ou gancho, conforme a era · À noite"
+    ],
+    "en": [
+      "Gold Skulltula #22",
+      "Enter the ranch after dark and check the building on your left.",
+      "Retrieve the token with the boomerang or Hookshot for your era.",
+      "Boomerang or Hookshot, depending on the era · At night"
+    ],
+    "es": [
+      "Skulltula dorada #22",
+      "Entra en el rancho de noche y mira el edificio de la izquierda.",
+      "Recoge la ficha con el bumerán o el gancho según tu era.",
+      "Bumerán o gancho según la era · De noche"
+    ]
+  },
+  {
+    "id": "gs-023",
+    "category": "skulltula",
+    "area": "Lon Lon Ranch",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-23",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #23",
+      "À noite, entre no depósito do rancho que abriga um Pedaço de Coração.",
+      "Procure a aranha nas trepadeiras e use o bumerangue.",
+      "Bumerangue · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #23",
+      "Visit the ranch storage shed that holds a Heart Piece at night.",
+      "Find the spider on the vines and use the boomerang.",
+      "Boomerang · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #23",
+      "Entra de noche en el almacén del rancho donde hay una Pieza de Corazón.",
+      "Busca la araña en las enredaderas y usa el bumerán.",
+      "Bumerán · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-024",
+    "category": "skulltula",
+    "area": "Lon Lon Ranch",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-24",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #24",
+      "Siga pelo caminho à esquerda da entrada, contornando os prédios até o jardim.",
+      "Role contra a árvore fina.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #24",
+      "From the gate, follow the left path round the buildings to the garden.",
+      "Roll into the slender tree.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #24",
+      "Desde la entrada, sigue el sendero izquierdo alrededor de los edificios hasta el jardín.",
+      "Rueda contra el árbol delgado.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-025",
+    "category": "skulltula",
+    "area": "Gerudo Valley",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-25",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #25",
+      "Plane com um Cucco até a saliência da cachoeira onde uma Gerudo cuida de uma vaca.",
+      "Solte um inseto na terra fofa à esquerda.",
+      "Inseto em frasco · Cucco para planar · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #25",
+      "Glide down with a Cucco to the waterfall ledge with a Gerudo tending a cow.",
+      "Release a bug over the soft soil to the left.",
+      "Bottled bug · Cucco to glide · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #25",
+      "Planea con un cuco hacia la cornisa de la cascada donde una gerudo cuida una vaca.",
+      "Suelta un insecto en la tierra blanda de la izquierda.",
+      "Insecto embotellado · Cuco para planear · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-026",
+    "category": "skulltula",
+    "area": "Gerudo Valley",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-26",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #26",
+      "Ao entrar no vale à noite, desça abaixo da ponte de madeira.",
+      "Use o bumerangue na aranha da parede.",
+      "Bumerangue · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #26",
+      "At the valley entrance after dark, drop below the wooden bridge.",
+      "Use the boomerang on the spider on the wall.",
+      "Boomerang · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #26",
+      "Al entrar en el valle de noche, baja bajo el puente de madera.",
+      "Usa el bumerán contra la araña de la pared.",
+      "Bumerán · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-027",
+    "category": "skulltula",
+    "area": "Gerudo Valley",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-27",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #27",
+      "Visite os fundos da casa dos carpinteiros à noite.",
+      "Use o Longshot na aranha da parede traseira.",
+      "Longshot · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #27",
+      "Visit the rear of the carpenters’ house after dark.",
+      "Use the Longshot on the back wall.",
+      "Longshot · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #27",
+      "Visita la parte trasera de la casa de los carpinteros de noche.",
+      "Usa el supergancho en la pared de detrás.",
+      "Supergancho · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-028",
+    "category": "skulltula",
+    "area": "Gerudo Valley",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-28",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #28",
+      "Caminhe para o sul da casa dos carpinteiros.",
+      "Mire com o Longshot nas rochas altas.",
+      "Longshot · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #28",
+      "Walk south of the carpenters’ house.",
+      "Aim the Longshot at the rocks above.",
+      "Longshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #28",
+      "Ve al sur de la casa de los carpinteros.",
+      "Apunta con el supergancho a las rocas de arriba.",
+      "Supergancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-029",
+    "category": "skulltula",
+    "area": "Lake Hylia",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-29",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #29",
+      "Ache o monte de terra perto do laboratório do lago.",
+      "Solte ali um inseto que estiver no frasco.",
+      "Inseto em frasco · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #29",
+      "Find the soil patch beside the lakeside laboratory.",
+      "Empty a bottled bug onto it.",
+      "Bottled bug · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #29",
+      "Busca la tierra blanda junto al laboratorio del lago.",
+      "Suelta sobre ella un insecto embotellado.",
+      "Insecto embotellado · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-030",
+    "category": "skulltula",
+    "area": "Lake Hylia",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-30",
+    "pt": [
+      "Skulltula Dourada #30",
+      "Na ponta sul do lago, procure a pequena saliência na falésia.",
+      "Passe pelo buraco estreito com Link criança.",
+      "Nenhum item especial listado"
+    ],
+    "en": [
+      "Gold Skulltula #30",
+      "At the lake’s far south end, spot the small cliff ledge.",
+      "Crawl through its narrow opening as child Link.",
+      "No special item listed"
+    ],
+    "es": [
+      "Skulltula dorada #30",
+      "En el extremo sur del lago, busca la pequeña cornisa del acantilado.",
+      "Atraviesa el hueco estrecho con Link niño.",
+      "Sin objeto especial indicado"
+    ]
+  },
+  {
+    "id": "gs-031",
+    "category": "skulltula",
+    "area": "Lake Hylia",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-31",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #31",
+      "Visite o laboratório do lago quando escurecer.",
+      "Use o bumerangue na aranha do lado de fora.",
+      "Bumerangue · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #31",
+      "Go to the lakeside laboratory after sunset.",
+      "Use the boomerang on the spider outside.",
+      "Boomerang · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #31",
+      "Ve al laboratorio del lago al anochecer.",
+      "Usa el bumerán contra la araña de fuera.",
+      "Bumerán · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-032",
+    "category": "skulltula",
+    "area": "Lake Hylia",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-32",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #32",
+      "Vá à ilha central do lago e localize o tronco morto.",
+      "Use o Longshot para chegar ao alto do tronco.",
+      "Longshot · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #32",
+      "Head to the lake’s central island and find the dead tree trunk.",
+      "Use the Longshot to reach the top.",
+      "Longshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #32",
+      "Ve a la isla central del lago y localiza el tronco seco.",
+      "Usa el supergancho para llegar a la parte alta.",
+      "Supergancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-033",
+    "category": "skulltula",
+    "area": "Lost Woods",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-33",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #33",
+      "A partir da entrada da floresta, tome duas saídas à esquerda, passando pela clareira do Skull Kid.",
+      "Solte um inseto sobre a terra fofa da segunda área.",
+      "Inseto em frasco · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #33",
+      "Take two left exits from the forest entrance via Skull Kid’s clearing.",
+      "Let a bug loose over the soil in the second area.",
+      "Bottled bug · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #33",
+      "Desde la entrada del bosque, gira dos veces a la izquierda pasando por el claro de Skull Kid.",
+      "Suelta un insecto sobre la tierra del segundo recinto.",
+      "Insecto embotellado · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-034",
+    "category": "skulltula",
+    "area": "Lost Woods",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-34",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #34",
+      "Siga direita, esquerda, direita, esquerda e esquerda até os dois mercadores Deku.",
+      "Solte um inseto no terreno macio da clareira.",
+      "Inseto em frasco · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #34",
+      "Take right, left, right, left and left to the two Business Scrubs.",
+      "Release a bug on the clearing’s soft soil.",
+      "Bottled bug · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #34",
+      "Ve a la derecha, izquierda, derecha, izquierda e izquierda hasta los dos mercaderes deku.",
+      "Suelta un insecto sobre la tierra blanda del claro.",
+      "Insecto embotellado · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-035",
+    "category": "skulltula",
+    "area": "Lost Woods",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-35",
+    "pt": [
+      "Skulltula Dourada #35",
+      "Volte à clareira dos mercadores Deku.",
+      "Plante um feijão mágico quando criança e use a planta para subir quando adulto.",
+      "Feijão mágico · Plantar na infância"
+    ],
+    "en": [
+      "Gold Skulltula #35",
+      "Return to the Business Scrub clearing.",
+      "Plant a Magic Bean as a child, then ride it up as an adult.",
+      "Magic Bean · Plant as a child"
+    ],
+    "es": [
+      "Skulltula dorada #35",
+      "Vuelve al claro de los mercaderes deku.",
+      "Planta una judía mágica de niño y úsala para subir de adulto.",
+      "Judía mágica · Planta de niño"
+    ]
+  },
+  {
+    "id": "gs-036",
+    "category": "skulltula",
+    "area": "Death Mountain Trail",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-36",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #36",
+      "Procure a terra fofa ao lado da entrada da Caverna dos Dodongos.",
+      "Solte um inseto do frasco no ponto.",
+      "Inseto em frasco · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #36",
+      "Find the soft soil beside Dodongo’s Cavern.",
+      "Release a bottled bug over it.",
+      "Bottled bug · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #36",
+      "Busca la tierra blanda junto a la entrada de la Cueva de los Dodongos.",
+      "Suelta allí un insecto embotellado.",
+      "Insecto embotellado · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-037",
+    "category": "skulltula",
+    "area": "Death Mountain Trail",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-37",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #37",
+      "Suba a trilha a partir de Kakariko e ache uma parede rachada.",
+      "Exploda a rocha com uma bomba e entre.",
+      "Bombas · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #37",
+      "Head up the trail from Kakariko and look for cracked rock.",
+      "Open the wall with a bomb and go inside.",
+      "Bombs · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #37",
+      "Sube por el sendero desde Kakariko y busca la roca agrietada.",
+      "Abre la pared con una bomba y entra.",
+      "Bombas · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-038",
+    "category": "skulltula",
+    "area": "Death Mountain Trail",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-38",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #38",
+      "No topo da montanha, procure o local de Biggoron.",
+      "Desça e quebre a pedra escura à esquerda com o Martelo Megaton.",
+      "Martelo Megaton · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #38",
+      "Start at Biggoron’s spot on the summit.",
+      "Drop to the dark rock on the left and break it with the Megaton Hammer.",
+      "Megaton Hammer · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #38",
+      "Empieza en el lugar de Biggoron, en la cima.",
+      "Baja hasta la roca oscura de la izquierda y rómpela con el martillo.",
+      "Martillo Megatón · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-039",
+    "category": "skulltula",
+    "area": "Death Mountain Trail",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-39",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #39",
+      "Vá à entrada da Cidade dos Gorons.",
+      "Esmague a pedra escura ao lado da porta com o martelo.",
+      "Martelo Megaton · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #39",
+      "Go to the Goron City doorway.",
+      "Smash the dark boulder by the door with the hammer.",
+      "Megaton Hammer · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #39",
+      "Ve a la entrada de la Ciudad Goron.",
+      "Rompe la roca oscura junto a la puerta con el martillo.",
+      "Martillo Megatón · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-040",
+    "category": "skulltula",
+    "area": "Dodongo's Cavern",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-40",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #40",
+      "Tome a porta sudeste do salão central da caverna.",
+      "No corredor, atraia um Baby Dodongo até a rachadura na parede direita para que a explosão abra o caminho. Uma bomba também serve.",
+      "Bomba ou Baby Dodongo · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #40",
+      "Take the south-east door from the cavern’s main hall.",
+      "Lure a Baby Dodongo to the crack on the right so its blast clears it. A bomb also works.",
+      "Bomb or Baby Dodongo · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #40",
+      "Cruza la puerta sureste de la sala central.",
+      "Atrae a un dodongo bebé hasta la grieta de la derecha para abrirla con su explosión. Una bomba también sirve.",
+      "Bomba o dodongo bebé · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-041",
+    "category": "skulltula",
+    "area": "Dodongo's Cavern",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-41",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #41",
+      "Suba na sala da escadaria e contorne o alto até a grade.",
+      "Acerte a aranha com o estilingue e escale para recolher o selo.",
+      "Estilingue · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #41",
+      "Climb the staircase chamber and go round the upper level to the grille.",
+      "Shoot the spider with the slingshot and climb up for the token.",
+      "Slingshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #41",
+      "Sube por la sala de la gran escalinata y rodea el nivel superior hasta la reja.",
+      "Dispara con el tirachinas y trepa para recoger la ficha.",
+      "Tirachinas · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-042",
+    "category": "skulltula",
+    "area": "Dodongo's Cavern",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-42",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #42",
+      "Perto do topo, localize a sala circular com dois Dodongos antes de explodir os olhos da estátua.",
+      "Passe atrás do pilar central.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #42",
+      "Near the top, find the round room with two Dodongos before bombing the statue’s eyes.",
+      "Look behind the central pillar.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #42",
+      "Cerca de la parte alta, busca la cámara circular con dos dodongos antes de bombardear los ojos de la estatua.",
+      "Mira detrás de la columna central.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-043",
+    "category": "skulltula",
+    "area": "Dodongo's Cavern",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-43",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #43",
+      "Atravesse a boca da estátua e siga até a outra sala circular.",
+      "Derrote os Baby Dodongos e Armos e examine a parede.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #43",
+      "Go through the statue’s mouth to the next round chamber.",
+      "Clear the Baby Dodongos and Armos, then check the wall.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #43",
+      "Atraviesa la boca de la estatua y ve a la siguiente cámara circular.",
+      "Vence a los dodongos bebé y a los Armos, y mira la pared.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-044",
+    "category": "skulltula",
+    "area": "Dodongo's Cavern",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-44",
+    "pt": [
+      "Skulltula Dourada #44",
+      "De adulto, volte ao corredor da parede rachada.",
+      "Invoque Pierre com a Canção do Espantalho e use o gancho para subir à saliência.",
+      "Canção do Espantalho, Gancho"
+    ],
+    "en": [
+      "Gold Skulltula #44",
+      "Return as an adult to the passage with the cracked wall.",
+      "Call Pierre with the Scarecrow’s Song and Hookshot to the raised ledge.",
+      "Scarecrow’s Song, Hookshot"
+    ],
+    "es": [
+      "Skulltula dorada #44",
+      "Regresa de adulto al pasillo de la pared agrietada.",
+      "Llama a Pierre con la Canción del Espantapájaros y usa el gancho para subir.",
+      "Canción del Espantapájaros, Gancho"
+    ]
+  },
+  {
+    "id": "gs-045",
+    "category": "skulltula",
+    "area": "Goron City",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-45",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #45",
+      "Atravesse a sala de pedras da Cidade dos Gorons usando bombas.",
+      "No fundo, role contra a caixa de madeira perto dos dois baús.",
+      "Bombas · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #45",
+      "Bomb through the Goron City boulder room.",
+      "At the back, roll into the wooden crate near the two chests.",
+      "Bombs · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #45",
+      "Despeja con bombas la sala de las rocas de la Ciudad Goron.",
+      "Al fondo, rueda contra la caja cerca de los dos cofres.",
+      "Bombas · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-046",
+    "category": "skulltula",
+    "area": "Goron City",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-46",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #46",
+      "Da entrada da Cidade dos Gorons, avance para o norte e olhe para trás.",
+      "Use o gancho para atingir a aranha no teto.",
+      "Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #46",
+      "From the Goron City entrance, walk north and turn back.",
+      "Hookshot the spider overhead.",
+      "Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #46",
+      "Desde la entrada de la Ciudad Goron, avanza al norte y date la vuelta.",
+      "Apunta con el gancho a la araña del techo.",
+      "Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-047",
+    "category": "skulltula",
+    "area": "Death Mountain Crater",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-47",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #47",
+      "No topo da montanha, entre na cratera à direita da caverna da fada.",
+      "Quebre as caixas do lado esquerdo.",
+      "Cuidado com o calor da cratera · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #47",
+      "At the summit, enter the crater opening to the right of the fairy cave.",
+      "Break the crates on the left.",
+      "Mind the crater heat · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #47",
+      "En la cima, entra en el cráter por la abertura a la derecha de la cueva del hada.",
+      "Rompe las cajas que quedan a la izquierda.",
+      "Atención al calor del cráter · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-048",
+    "category": "skulltula",
+    "area": "Death Mountain Crater",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-48",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #48",
+      "Ache a terra fofa perto da entrada do Templo do Fogo.",
+      "Como criança, solte um inseto no monte.",
+      "Inseto em frasco · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #48",
+      "Find the soft soil near the Fire Temple entrance.",
+      "Release a bug on the mound as child Link.",
+      "Bottled bug · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #48",
+      "Busca la tierra blanda cerca de la entrada del Templo del Fuego.",
+      "De niño, suelta un insecto sobre el montículo.",
+      "Insecto embotellado · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-049",
+    "category": "skulltula",
+    "area": "Zora's River",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-49",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #49",
+      "Localize o vendedor de feijões mágicos no rio Zora.",
+      "Solte um inseto na terra fofa perto dele.",
+      "Inseto em frasco · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #49",
+      "Find the Magic Bean seller on Zora’s River.",
+      "Let a bug out over the soft soil by him.",
+      "Bottled bug · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #49",
+      "Busca al vendedor de judías mágicas en el río Zora.",
+      "Suelta un insecto sobre la tierra blanda que tiene al lado.",
+      "Insecto embotellado · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-050",
+    "category": "skulltula",
+    "area": "Zora's River",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-50",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #50",
+      "À noite, vá até o final do rio.",
+      "Mire com o bumerangue na lateral da plataforma.",
+      "Bumerangue · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #50",
+      "Go to the far end of the river after dark.",
+      "Aim the boomerang at the platform’s side.",
+      "Boomerang · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #50",
+      "Ve al final del río de noche.",
+      "Apunta con el bumerán al lateral de la plataforma.",
+      "Bumerán · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-051",
+    "category": "skulltula",
+    "area": "Zora's River",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-51",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #51",
+      "À noite, procure a parte alta do paredão perto do trecho baixo do rio.",
+      "Use o gancho mirando de baixo para cima.",
+      "Gancho · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #51",
+      "After dark, look high up the cliff near the lower river.",
+      "Aim the Hookshot up at the spider.",
+      "Hookshot · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #51",
+      "De noche, mira lo alto del risco cerca del tramo bajo del río.",
+      "Apunta hacia arriba con el gancho.",
+      "Gancho · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-052",
+    "category": "skulltula",
+    "area": "Zora's River",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-52",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #52",
+      "Vá à nascente do rio, perto da entrada do Domínio Zora, à noite.",
+      "Observe o alto das pedras e use o gancho.",
+      "Gancho · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #52",
+      "Visit the river source by the Domain entrance at night.",
+      "Search the high rocks with your Hookshot ready.",
+      "Hookshot · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #52",
+      "Ve al nacimiento del río, cerca de la entrada de la Región de los Zora, de noche.",
+      "Mira arriba en las rocas y usa el gancho.",
+      "Gancho · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-053",
+    "category": "skulltula",
+    "area": "Zora's Domain",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-53",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #53",
+      "Quando o Domínio Zora estiver congelado, vá à sala do trono.",
+      "Mire o gancho na parte alta da parede próxima.",
+      "Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #53",
+      "Visit the throne room once Zora’s Domain is frozen.",
+      "Hookshot the spider high up nearby.",
+      "Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #53",
+      "Ve a la sala del trono cuando se congele la Región de los Zora.",
+      "Usa el gancho contra la araña que está cerca, en alto.",
+      "Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-054",
+    "category": "skulltula",
+    "area": "Zora's Fountain",
+    "era": "both",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-54",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #54",
+      "Caminhe até a extremidade sul da Fonte Zora.",
+      "Role contra a árvore fina para fazer cair a aranha.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #54",
+      "Walk to the south end of Zora’s Fountain.",
+      "Roll into the thin tree to dislodge the spider.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #54",
+      "Ve al extremo sur de la Fuente de los Zora.",
+      "Rueda contra el árbol delgado para tirar a la araña.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-055",
+    "category": "skulltula",
+    "area": "Zora's Fountain",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-55",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #55",
+      "Visite as ruínas ao sul de Jabu-Jabu à noite.",
+      "Suba nelas e mire o bumerangue na aranha do paredão.",
+      "Bumerangue · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #55",
+      "Visit the ruins south of Jabu-Jabu after dark.",
+      "Climb the ruins and aim the boomerang at the cliff spider.",
+      "Boomerang · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #55",
+      "Ve a las ruinas al sur de Jabu-Jabu de noche.",
+      "Sube y apunta con el bumerán a la araña del risco.",
+      "Bumerán · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-056",
+    "category": "skulltula",
+    "area": "Zora's Fountain",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-56",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #56",
+      "No fundo da Fonte Zora, erga a pedra gigante com as Manoplas de Prata.",
+      "Suba pelo caminho e use a Lente da Verdade para ver as aranhas invisíveis até chegar à dourada.",
+      "Manoplas de Prata, Lente da Verdade · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #56",
+      "Lift the huge boulder at the back of Zora’s Fountain with the Silver Gauntlets.",
+      "Use the Lens of Truth to spot invisible spiders on the climb to the gold one.",
+      "Silver Gauntlets, Lens of Truth · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #56",
+      "Levanta la roca enorme al fondo de la Fuente de los Zora con los guantes de plata.",
+      "Usa la Lupa de la Verdad para ver las arañas invisibles durante la subida hasta la dorada.",
+      "Guantes de plata, Lupa de la Verdad · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-057",
+    "category": "skulltula",
+    "area": "Jabu-Jabu's Belly",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-57",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #57",
+      "No B1, ache o botão que eleva a água na rota de Ruto.",
+      "Suba pelas trepadeiras até a plataforma à esquerda.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #57",
+      "On B1, find the water-level switch along Ruto’s route.",
+      "Climb the vines to the platform on the left.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #57",
+      "En el sótano 1, busca el interruptor que sube el agua en la ruta de Ruto.",
+      "Trepa por las enredaderas hasta la plataforma izquierda.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-058",
+    "category": "skulltula",
+    "area": "Jabu-Jabu's Belly",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-58",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #58",
+      "Vá ao B1 pela sala onde Ruto cai.",
+      "Encontre uma saliência perto da parede norte e use o bumerangue.",
+      "Bumerangue · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #58",
+      "Reach B1 through the room where Ruto falls.",
+      "Find a ledge near the north wall and retrieve the token with the boomerang.",
+      "Boomerang · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #58",
+      "Llega al sótano 1 por la sala donde cae Ruto.",
+      "Busca una cornisa cerca de la pared norte y recoge la ficha con el bumerán.",
+      "Bumerán · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-059",
+    "category": "skulltula",
+    "area": "Jabu-Jabu's Belly",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-59",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #59",
+      "Na mesma sala em que Ruto cai, ache o túnel a noroeste.",
+      "Use o bumerangue mirando no teto do túnel.",
+      "Bumerangue · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #59",
+      "In the room where Ruto falls, locate the north-west tunnel.",
+      "Aim the boomerang at its ceiling.",
+      "Boomerang · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #59",
+      "En la sala donde cae Ruto, localiza el túnel del noroeste.",
+      "Apunta con el bumerán hacia su techo.",
+      "Bumerán · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-060",
+    "category": "skulltula",
+    "area": "Jabu-Jabu's Belly",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-60",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #60",
+      "No caminho do chefe, procure o pilar alto com trepadeiras.",
+      "Use o bumerangue ou acerte a aranha com o estilingue e suba.",
+      "Bumerangue ou estilingue · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #60",
+      "On the boss route, find the tall vine-covered pillar.",
+      "Use the boomerang, or shoot the spider with the slingshot and climb up.",
+      "Boomerang or slingshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #60",
+      "De camino al jefe, busca la columna alta cubierta de enredaderas.",
+      "Usa el bumerán o dispara con el tirachinas y sube.",
+      "Bumerán o tirachinas · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-061",
+    "category": "skulltula",
+    "area": "Castle Town & Hyrule Castle",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-61",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #61",
+      "Saia da cidade para os arredores do castelo na era adulta e mantenha-se à direita.",
+      "À noite, use o gancho na aranha no alto das ruínas.",
+      "Gancho · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #61",
+      "From Castle Town in the adult era, enter the castle grounds and keep right.",
+      "At night, Hookshot the spider on the ruins above.",
+      "Hookshot · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #61",
+      "Desde la ciudad en la era adulta, entra en los terrenos del castillo y ve a la derecha.",
+      "De noche, usa el gancho contra la araña en lo alto de las ruinas.",
+      "Gancho · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-062",
+    "category": "skulltula",
+    "area": "Sacred Forest Meadow",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-62",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #62",
+      "Atravesse o labirinto do Prado Sagrado até o trecho alto.",
+      "Mire o gancho na parede do lado direito.",
+      "Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #62",
+      "Follow the maze in the Sacred Forest Meadow to its upper end.",
+      "Aim the Hookshot at the wall on the right.",
+      "Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #62",
+      "Recorre el laberinto de la Pradera Sagrada hasta la parte alta.",
+      "Apunta con el gancho a la pared derecha.",
+      "Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-063",
+    "category": "skulltula",
+    "area": "Forest Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-63",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #63",
+      "Logo na entrada do Templo da Floresta, procure as trepadeiras à direita.",
+      "Use o gancho olhando para o topo.",
+      "Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #63",
+      "At the Forest Temple entrance, check the vines on the right.",
+      "Point the Hookshot above them.",
+      "Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #63",
+      "En la entrada del Templo del Bosque, mira las enredaderas de la derecha.",
+      "Apunta arriba con el gancho.",
+      "Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-064",
+    "category": "skulltula",
+    "area": "Forest Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-64",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #64",
+      "Entre no salão central do primeiro andar do templo.",
+      "Use o gancho na aranha na parede do fundo.",
+      "Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #64",
+      "Enter the temple’s main chamber on 1F.",
+      "Use the Hookshot on the far wall.",
+      "Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #64",
+      "Entra en la sala central de la planta baja del templo.",
+      "Usa el gancho en la pared del fondo.",
+      "Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-065",
+    "category": "skulltula",
+    "area": "Forest Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-65",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #65",
+      "Depois da chave do chefe, desça ao primeiro andar para sair numa saliência no lado oeste.",
+      "Contorne a quina e mire o gancho na parede sul.",
+      "Gancho · Chave do chefe · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #65",
+      "After the Boss Key, drop back to 1F and step out onto the western ledge.",
+      "Follow it round the corner and Hookshot the south wall.",
+      "Hookshot · Boss Key · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #65",
+      "Tras la Llave del Jefe, baja a la planta baja y sal por la cornisa oeste.",
+      "Rodea la esquina y usa el gancho en la pared sur.",
+      "Gancho · Llave del jefe · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-066",
+    "category": "skulltula",
+    "area": "Forest Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-66",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #66",
+      "No corredor de piso quadriculado do primeiro andar, saia pela porta direita.",
+      "Toque a Canção do Espantalho olhando para cima e use Pierre para alcançar a saliência.",
+      "Canção do Espantalho · Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #66",
+      "Leave the chequered 1F corridor by the right door.",
+      "Play the Scarecrow’s Song and use Pierre to reach the ledge above.",
+      "Scarecrow’s Song · Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #66",
+      "Sal del pasillo ajedrezado de la planta baja por la puerta derecha.",
+      "Toca la Canción del Espantapájaros y usa a Pierre para alcanzar la cornisa.",
+      "Canción del Espantapájaros · Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-067",
+    "category": "skulltula",
+    "area": "Forest Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-67",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #67",
+      "Entre na última sala antes do chefe.",
+      "Gire o pilar até abrir o nicho mais ao sul.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #67",
+      "Enter the final room before the boss.",
+      "Rotate the pillar to open the southernmost recess.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #67",
+      "Entra en la última sala antes del jefe.",
+      "Gira la columna hasta abrir el nicho más al sur.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-068",
+    "category": "skulltula",
+    "area": "Fire Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-68",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #68",
+      "Na sala grande de lava do primeiro andar, vá para o norte.",
+      "Toque a Canção do Tempo para abrir o acesso nordeste e desvie dos ladrilhos voadores.",
+      "Canção do Tempo · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #68",
+      "In the large lava chamber on 1F, move north.",
+      "Play the Song of Time to open the north-east passage and dodge the flying tiles inside.",
+      "Song of Time · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #68",
+      "En la gran cámara de lava de la planta baja, ve al norte.",
+      "Toca la Canción del Tiempo para abrir el paso noreste y esquiva las baldosas voladoras.",
+      "Canción del Tiempo · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-069",
+    "category": "skulltula",
+    "area": "Fire Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-69",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #69",
+      "Na sala das pedras rolantes do terceiro andar, vá à parede nordeste.",
+      "Abra o nicho com uma bomba.",
+      "Bombas · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #69",
+      "In the rolling-boulder room on 3F, find the north-east wall.",
+      "Bomb it to open the recess.",
+      "Bombs · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #69",
+      "En la sala de rocas rodantes de la tercera planta, busca la pared noreste.",
+      "Usa una bomba para abrir el hueco.",
+      "Bombas · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-070",
+    "category": "skulltula",
+    "area": "Fire Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-70",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #70",
+      "Na sala das pedras rolantes, procure o ponto onde Navi indica Pierre.",
+      "Toque a Canção do Espantalho, suba com o gancho, pegue o elevador e escale as trepadeiras.",
+      "Canção do Espantalho, Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #70",
+      "In the boulder room, look for the spot where Navi indicates Pierre.",
+      "Play the Scarecrow’s Song, Hookshot up, ride the lift and climb the vines.",
+      "Scarecrow’s Song, Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #70",
+      "En la sala de rocas, busca el lugar donde Navi indica a Pierre.",
+      "Toca la Canción del Espantapájaros, sube con el gancho, toma el ascensor y trepa por las enredaderas.",
+      "Canción del Espantapájaros, Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-071",
+    "category": "skulltula",
+    "area": "Fire Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-71",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #71",
+      "Suba ao quinto andar, à sala do Martelo Megaton.",
+      "Examine as paredes e use o gancho.",
+      "Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #71",
+      "Climb to the Megaton Hammer room on 5F.",
+      "Look along the walls and use the Hookshot.",
+      "Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #71",
+      "Sube a la quinta planta, a la sala del Martillo Megatón.",
+      "Mira las paredes y usa el gancho.",
+      "Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-072",
+    "category": "skulltula",
+    "area": "Fire Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-72",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #72",
+      "Volte ao primeiro andar e abra o caminho para a sala noroeste com o martelo.",
+      "Desvie dos ladrilhos e vença o Like Like para alcançar a aranha.",
+      "Martelo Megaton · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #72",
+      "Return to 1F and use the hammer to open the north-west room.",
+      "Dodge the tiles and defeat the Like Like to reach the spider.",
+      "Megaton Hammer · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #72",
+      "Vuelve a la planta baja y abre con el martillo la sala noroeste.",
+      "Esquiva las baldosas y vence al Like Like para llegar a la araña.",
+      "Martillo Megatón · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-073",
+    "category": "skulltula",
+    "area": "Ice Cavern",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-73",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #73",
+      "Ache a sala em que uma lâmina gira pela caverna.",
+      "Mire o gancho na aranha da parede.",
+      "Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #73",
+      "Find the cavern chamber where the blade spins.",
+      "Aim the Hookshot at the spider on the wall.",
+      "Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #73",
+      "Busca la sala de la cuchilla giratoria.",
+      "Apunta con el gancho a la araña en la pared.",
+      "Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-074",
+    "category": "skulltula",
+    "area": "Ice Cavern",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-74",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #74",
+      "Siga a passagem leste da caverna até o fim.",
+      "Use o gancho na parede do fundo.",
+      "Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #74",
+      "Follow the east passage all the way.",
+      "Use the Hookshot on the far wall.",
+      "Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #74",
+      "Sigue el pasillo este hasta el fondo.",
+      "Usa el gancho en la pared final.",
+      "Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-075",
+    "category": "skulltula",
+    "area": "Ice Cavern",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-75",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #75",
+      "Entre na sala do bloco deslizante.",
+      "Mire no teto com o gancho.",
+      "Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #75",
+      "Enter the sliding-block room.",
+      "Look up at the ceiling and use the Hookshot.",
+      "Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #75",
+      "Entra en la sala del bloque deslizante.",
+      "Apunta al techo con el gancho.",
+      "Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-076",
+    "category": "skulltula",
+    "area": "Lake Hylia",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-76",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #76",
+      "Visite a piscina dentro do laboratório do lago.",
+      "Equipe as Botas de Ferro, afunde e role para quebrar a caixa de madeira.",
+      "Botas de Ferro · Túnica Zora recomendada · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #76",
+      "Visit the pool inside the Lakeside Laboratory.",
+      "Put on the Iron Boots, sink and roll into the wooden crate.",
+      "Iron Boots · Zora Tunic recommended · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #76",
+      "Ve a la piscina del laboratorio del lago.",
+      "Equipa las botas de hierro, baja al fondo y rueda contra la caja de madera.",
+      "Botas de hierro · Túnica zora recomendada · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-077",
+    "category": "skulltula",
+    "area": "Water Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-77",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #77",
+      "Na coluna central, eleve a água até o segundo piso para levantar o bloco flutuante.",
+      "Desça na abertura com as Botas de Ferro, acione o interruptor e suba para a sala seguinte. Use o gancho na parede.",
+      "Botas de Ferro, Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #77",
+      "Inside the central column, raise the water to the second floor to lift the floating block.",
+      "Sink through the opening with the Iron Boots, hit the switch and surface in the next room. Hookshot the wall spider.",
+      "Iron Boots, Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #77",
+      "En la columna central, sube el agua al segundo piso para levantar el bloque flotante.",
+      "Baja por el hueco con las botas de hierro, activa el interruptor y sube a la sala siguiente. Usa el gancho en la pared.",
+      "Botas de hierro, Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-078",
+    "category": "skulltula",
+    "area": "Water Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-78",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #78",
+      "Com água baixa, entre na coluna central do templo.",
+      "Use o Longshot no alvo alto do teto e procure a aranha dali.",
+      "Longshot · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #78",
+      "With the water low, go inside the central column.",
+      "Longshot the high target and look for the spider from there.",
+      "Longshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #78",
+      "Con el agua baja, entra en la columna central.",
+      "Usa el supergancho en la diana alta del techo y busca la araña desde allí.",
+      "Supergancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-079",
+    "category": "skulltula",
+    "area": "Water Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-79",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #79",
+      "Eleve a água até o segundo piso. Com as botas, baixe ao primeiro e siga a leste até o local de Ruto.",
+      "Volte à superfície e lance um Bombchu na parede rachada.",
+      "Botas de Ferro, Bombchu · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #79",
+      "Raise the water to 2F, sink to 1F with the boots and go east to Ruto’s chamber.",
+      "Surface and send a Bombchu into the cracked wall.",
+      "Iron Boots, Bombchu · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #79",
+      "Sube el agua al segundo piso, baja al primero con las botas y ve al este, donde estaba Ruto.",
+      "Sal a la superficie y lanza un bombchu contra la pared agrietada.",
+      "Botas de hierro, Bombchu · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-080",
+    "category": "skulltula",
+    "area": "Water Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-80",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #80",
+      "Após Dark Link, entre no trecho de redemoinhos com as Botas de Ferro.",
+      "No meio do caminho, use o gancho submerso na aranha da parede.",
+      "Botas de Ferro, Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #80",
+      "After Dark Link, enter the whirlpool channel in the Iron Boots.",
+      "Halfway along, use the Hookshot underwater on the wall spider.",
+      "Iron Boots, Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #80",
+      "Tras Link Oscuro, entra en los remolinos con las botas de hierro.",
+      "A medio camino, usa el gancho bajo el agua contra la araña de la pared.",
+      "Botas de hierro, Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-081",
+    "category": "skulltula",
+    "area": "Water Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-81",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #81",
+      "Pouco antes da chave do chefe, localize o corredor da cascata.",
+      "Evite as pedras rolantes e mire o gancho atrás da água.",
+      "Botas de Ferro, Gancho · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #81",
+      "Near the Boss Key, find the short waterfall passage.",
+      "Avoid rolling rocks and Hookshot behind the falling water.",
+      "Iron Boots, Hookshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #81",
+      "Poco antes de la llave del jefe, busca el pasillo de la cascada.",
+      "Esquiva las rocas y usa el gancho detrás del agua.",
+      "Botas de hierro, Gancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-082",
+    "category": "skulltula",
+    "area": "Bottom of the Well",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-82",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #82",
+      "Do salão central do primeiro andar do poço, pegue a saída nordeste e depois vire para o sul.",
+      "Vença o Like Like e recupere o selo com o bumerangue.",
+      "Bumerangue · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #82",
+      "From the well’s central 1F hub, go north-east and then south.",
+      "Clear the Like Like and boomerang the token off the wall.",
+      "Boomerang · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #82",
+      "Desde la sala central del pozo, toma la salida noreste y luego ve al sur.",
+      "Vence al Like Like y recoge la ficha de la pared con el bumerán.",
+      "Bumerán · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-083",
+    "category": "skulltula",
+    "area": "Bottom of the Well",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-83",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #83",
+      "Leve uma chave pequena à porta leste trancada do salão central.",
+      "Revele a plataforma com a Lente da Verdade e use o bumerangue depois da curva.",
+      "Bumerangue, Lente da Verdade · Chave pequena · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #83",
+      "Bring a Small Key to the central chamber’s eastern locked door.",
+      "Reveal the platform with the Lens of Truth and boomerang the spider round the corner.",
+      "Boomerang, Lens of Truth · Small Key · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #83",
+      "Lleva una llave pequeña a la puerta este cerrada de la sala central.",
+      "Revela la plataforma con la Lupa de la Verdad y usa el bumerán tras la curva.",
+      "Bumerán, Lupa de la Verdad · Llave pequeña · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-084",
+    "category": "skulltula",
+    "area": "Bottom of the Well",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-84",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #84",
+      "No salão central do poço, leve uma chave pequena à porta oeste.",
+      "Abra a sala e mire o bumerangue na parede do fundo.",
+      "Bumerangue · Chave pequena · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #84",
+      "In the central well chamber, bring a Small Key to the western door.",
+      "Unlock it and aim the boomerang at the back wall.",
+      "Boomerang · Small Key · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #84",
+      "En la sala central del pozo, lleva una llave pequeña a la puerta oeste.",
+      "Ábrela y apunta con el bumerán a la pared del fondo.",
+      "Bumerán · Llave pequeña · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-085",
+    "category": "skulltula",
+    "area": "Shadow Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-85",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #85",
+      "No B3, a partir da caverna com guilhotinas, vá a leste pela plataforma invisível.",
+      "Na sala da lâmina, vença os inimigos para acessar a aranha e os baús.",
+      "Lente da Verdade · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #85",
+      "On B3, cross east from the guillotine cavern on the invisible platform.",
+      "Clear the enemies in the blade room to reach the spider and chests.",
+      "Lens of Truth · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #85",
+      "En el sótano 3, cruza al este de la caverna de las guillotinas por la plataforma invisible.",
+      "Vence a los enemigos de la sala de la cuchilla para llegar a la araña y los cofres.",
+      "Lupa de la Verdad · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-086",
+    "category": "skulltula",
+    "area": "Shadow Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-86",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #86",
+      "No B3, use o bloco como abrigo na sala dos espinhos que caem.",
+      "Suba ao nível da chave pequena e busque o canto oposto com o Longshot.",
+      "Longshot · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #86",
+      "On B3, shelter under the block in the falling-spike room.",
+      "Climb to the Small Key level and target the opposite corner with the Longshot.",
+      "Longshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #86",
+      "En el sótano 3, usa el bloque como refugio en la sala de los pinchos.",
+      "Sube al nivel de la llave pequeña y usa el supergancho en el rincón opuesto.",
+      "Supergancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-087",
+    "category": "skulltula",
+    "area": "Shadow Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-87",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #87",
+      "Atravesse o corredor dos ventiladores com cuidado.",
+      "Mire o Longshot para baixo, entre as plataformas.",
+      "Longshot · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #87",
+      "Cross the fan corridor carefully.",
+      "Look down between the platforms and use the Longshot.",
+      "Longshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #87",
+      "Atraviesa con cuidado el pasillo de los ventiladores.",
+      "Mira abajo entre las plataformas y usa el supergancho.",
+      "Supergancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-088",
+    "category": "skulltula",
+    "area": "Shadow Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-88",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #88",
+      "Antes da balsa, encontre o elevador.",
+      "Invoque Pierre com a Canção do Espantalho e use o Longshot para subir.",
+      "Canção do Espantalho, Longshot · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #88",
+      "Before the ferry, find the lift.",
+      "Call Pierre with the Scarecrow’s Song and ascend with the Longshot.",
+      "Scarecrow’s Song, Longshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #88",
+      "Antes del transbordador, localiza el ascensor.",
+      "Llama a Pierre con la Canción del Espantapájaros y sube con el supergancho.",
+      "Canción del Espantapájaros, Supergancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-089",
+    "category": "skulltula",
+    "area": "Shadow Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-89",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #89",
+      "Após a travessia de balsa, entre na sala a oeste no B1.",
+      "Jogue uma bomba em cada caveira giratória até encontrar a aranha.",
+      "Bombas · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #89",
+      "After the ferry crossing, go into the west room on B1.",
+      "Bomb the spinning skulls until you find the spider.",
+      "Bombs · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #89",
+      "Tras cruzar en el transbordador, entra en la sala oeste del sótano 1.",
+      "Lanza bombas a las calaveras giratorias hasta encontrar a la araña.",
+      "Bombas · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-090",
+    "category": "skulltula",
+    "area": "Gerudo's Fortress",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-90",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #90",
+      "À noite, percorra o campo de arco e flecha a cavalo até a outra ponta.",
+      "Mire o Longshot na aranha junto ao alvo.",
+      "Longshot · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #90",
+      "At night, walk to the far end of the horseback archery range.",
+      "Use the Longshot on the spider by the target.",
+      "Longshot · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #90",
+      "De noche, ve al extremo del campo de tiro con arco a caballo.",
+      "Usa el supergancho contra la araña junto a la diana.",
+      "Supergancho · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-091",
+    "category": "skulltula",
+    "area": "Gerudo's Fortress",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-91",
+    "night": true,
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #91",
+      "Escale até o topo da Fortaleza Gerudo depois de escurecer.",
+      "Examine a parede e use o Longshot.",
+      "Longshot · À noite · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #91",
+      "Reach Gerudo Fortress’s highest roof after dark.",
+      "Check the wall and use the Longshot.",
+      "Longshot · At night · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #91",
+      "Sube a la azotea más alta de la Fortaleza Gerudo de noche.",
+      "Mira la pared y usa el supergancho.",
+      "Supergancho · De noche · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-092",
+    "category": "skulltula",
+    "area": "Haunted Wasteland",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-92",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #92",
+      "Siga as bandeiras pelo deserto até uma pequena construção.",
+      "Desça pela escada no interior e observe a parede.",
+      "Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #92",
+      "Follow the desert flags to a small structure.",
+      "Climb down its ladder and check the wall.",
+      "Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #92",
+      "Sigue las banderas del desierto hasta una construcción pequeña.",
+      "Baja por la escalera interior y mira la pared.",
+      "Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-093",
+    "category": "skulltula",
+    "area": "Desert Colossus",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-93",
+    "pt": [
+      "Skulltula Dourada #93",
+      "Vá de criança ao solo macio perto da porta do Templo do Espírito.",
+      "Solte um inseto do frasco no canteiro.",
+      "Inseto em frasco"
+    ],
+    "en": [
+      "Gold Skulltula #93",
+      "As a child, find the soft soil by the Spirit Temple doors.",
+      "Release a bottled bug over it.",
+      "Bottled bug"
+    ],
+    "es": [
+      "Skulltula dorada #93",
+      "De niño, busca la tierra blanda junto a las puertas del Templo del Espíritu.",
+      "Suelta allí un insecto embotellado.",
+      "Insecto embotellado"
+    ]
+  },
+  {
+    "id": "gs-094",
+    "category": "skulltula",
+    "area": "Desert Colossus",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-94",
+    "pt": [
+      "Skulltula Dourada #94",
+      "Plante um feijão junto à entrada do templo quando criança.",
+      "Volte adulto e deixe a planta levar você à plataforma.",
+      "Feijão mágico · Plantar na infância"
+    ],
+    "en": [
+      "Gold Skulltula #94",
+      "Plant a bean by the temple entrance as a child.",
+      "Return as an adult and ride the plant to the platform.",
+      "Magic Bean · Plant as a child"
+    ],
+    "es": [
+      "Skulltula dorada #94",
+      "Planta una judía cerca de la entrada del templo de niño.",
+      "Vuelve de adulto y sube a la planta hasta la plataforma.",
+      "Judía mágica · Planta de niño"
+    ]
+  },
+  {
+    "id": "gs-095",
+    "category": "skulltula",
+    "area": "Desert Colossus",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-95",
+    "ageInferred": true,
+    "pt": [
+      "Skulltula Dourada #95",
+      "Vá para a borda norte do Colosso do Deserto.",
+      "Mire o Longshot no paredão.",
+      "Longshot · Era estimada pelo acesso"
+    ],
+    "en": [
+      "Gold Skulltula #95",
+      "Walk to the northern edge of the Desert Colossus.",
+      "Aim the Longshot at the cliff face.",
+      "Longshot · Era inferred from access"
+    ],
+    "es": [
+      "Skulltula dorada #95",
+      "Ve al extremo norte del Coloso del Desierto.",
+      "Apunta con el supergancho al risco.",
+      "Supergancho · Era inferida según el acceso"
+    ]
+  },
+  {
+    "id": "gs-096",
+    "category": "skulltula",
+    "area": "Spirit Temple",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-96",
+    "pt": [
+      "Skulltula Dourada #96",
+      "Após passar pela abertura estreita como criança, tome a porta direita.",
+      "Use o bumerangue na grade no alto à direita.",
+      "Bumerangue"
+    ],
+    "en": [
+      "Gold Skulltula #96",
+      "After the child-sized crawlspace, take the right door.",
+      "Boomerang the high grille on your right.",
+      "Boomerang"
+    ],
+    "es": [
+      "Skulltula dorada #96",
+      "Tras pasar por la abertura como niño, toma la puerta derecha.",
+      "Usa el bumerán en la reja de arriba a la derecha.",
+      "Bumerán"
+    ]
+  },
+  {
+    "id": "gs-097",
+    "category": "skulltula",
+    "area": "Spirit Temple",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-97",
+    "pt": [
+      "Skulltula Dourada #97",
+      "Na grande sala da estátua do segundo andar, vá ao canto nordeste no nível do chão.",
+      "Contorne a estátua para verificar atrás dela.",
+      "Nenhum item especial listado"
+    ],
+    "en": [
+      "Gold Skulltula #97",
+      "In the large statue chamber on 2F, head to the north-east corner at ground level.",
+      "Walk round the statue and look behind it.",
+      "No special item listed"
+    ],
+    "es": [
+      "Skulltula dorada #97",
+      "En la gran cámara de la estatua de la segunda planta, ve a la esquina noreste a nivel del suelo.",
+      "Rodea la estatua y mira detrás.",
+      "Sin objeto especial indicado"
+    ]
+  },
+  {
+    "id": "gs-098",
+    "category": "skulltula",
+    "area": "Spirit Temple",
+    "era": "child",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-98",
+    "pt": [
+      "Skulltula Dourada #98",
+      "No corredor que antecede Iron Knuckle, vire-se para o caminho que acabou de percorrer.",
+      "Olhe para cima e use o bumerangue.",
+      "Bumerangue"
+    ],
+    "en": [
+      "Gold Skulltula #98",
+      "In the passage before Iron Knuckle, turn to face the way you came.",
+      "Look above you and throw the boomerang.",
+      "Boomerang"
+    ],
+    "es": [
+      "Skulltula dorada #98",
+      "En el pasillo previo a Iron Knuckle, gira hacia el camino recorrido.",
+      "Mira arriba y lanza el bumerán.",
+      "Bumerán"
+    ]
+  },
+  {
+    "id": "gs-099",
+    "category": "skulltula",
+    "area": "Spirit Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-99",
+    "pt": [
+      "Skulltula Dourada #99",
+      "Na sala das pedras rolantes, procure o nicho com o bloco do tempo.",
+      "Toque a Canção do Tempo para liberar a passagem.",
+      "Canção do Tempo"
+    ],
+    "en": [
+      "Gold Skulltula #99",
+      "In the rolling-boulder room, find the recess with a Time Block.",
+      "Play the Song of Time to clear the way.",
+      "Song of Time"
+    ],
+    "es": [
+      "Skulltula dorada #99",
+      "En la sala de las rocas rodantes, localiza el nicho con el Bloque del Tiempo.",
+      "Toca la Canción del Tiempo para abrir paso.",
+      "Canción del Tiempo"
+    ]
+  },
+  {
+    "id": "gs-100",
+    "category": "skulltula",
+    "area": "Spirit Temple",
+    "era": "adult",
+    "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-100",
+    "pt": [
+      "Skulltula Dourada #100",
+      "Na sala da estátua, procure a plataforma noroeste no terceiro andar.",
+      "Invoque Pierre com a Canção do Espantalho e suba com o Longshot.",
+      "Canção do Espantalho, Longshot"
+    ],
+    "en": [
+      "Gold Skulltula #100",
+      "In the statue chamber, locate the north-west platform on 3F.",
+      "Call Pierre with the Scarecrow’s Song and Longshot up.",
+      "Scarecrow’s Song, Longshot"
+    ],
+    "es": [
+      "Skulltula dorada #100",
+      "En la cámara de la estatua, localiza la plataforma noroeste de la tercera planta.",
+      "Llama a Pierre con la Canción del Espantapájaros y sube con el supergancho.",
+      "Canción del Espantapájaros, Supergancho"
+    ]
+  }
+]

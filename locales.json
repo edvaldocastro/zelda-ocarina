@@ -1,0 +1,247 @@
+{
+  "explore": [
+    "Explorar",
+    "Explore",
+    "Explorar"
+  ],
+  "map": [
+    "Atlas",
+    "Atlas",
+    "Atlas"
+  ],
+  "favourites": [
+    "Favoritos",
+    "Favourites",
+    "Favoritos"
+  ],
+  "hero": [
+    "Atlas de Hyrule",
+    "Atlas of Hyrule",
+    "Atlas de Hyrule"
+  ],
+  "intro": [
+    "Guia de Ocarina of Time para Nintendo Switch 2. Explore segredos, encontre colecionáveis e acompanhe seu progresso.",
+    "An Ocarina of Time guide for Nintendo Switch 2. Explore secrets, find collectibles and track your progress.",
+    "Una guía de Ocarina of Time para Nintendo Switch 2. Explora secretos, encuentra coleccionables y sigue tu progreso."
+  ],
+  "skulltula": [
+    "Skulltulas Douradas",
+    "Gold Skulltulas",
+    "Skulltulas doradas"
+  ],
+  "heart": [
+    "Pedaços de Coração",
+    "Pieces of Heart",
+    "Piezas de corazón"
+  ],
+  "quest": [
+    "Missões opcionais",
+    "Side quests",
+    "Misiones secundarias"
+  ],
+  "secret": [
+    "Segredos",
+    "Secrets",
+    "Secretos"
+  ],
+  "upgrade": [
+    "Melhorias",
+    "Upgrades",
+    "Mejoras"
+  ],
+  "equipment": [
+    "Equipamentos",
+    "Equipment",
+    "Equipo"
+  ],
+  "all": [
+    "Tudo",
+    "All",
+    "Todo"
+  ],
+  "other": [
+    "Outros locais",
+    "Other locations",
+    "Otros lugares"
+  ],
+  "category": [
+    "Categoria",
+    "Category",
+    "Categoría"
+  ],
+  "where": [
+    "Local",
+    "Location",
+    "Lugar"
+  ],
+  "era": [
+    "Era de Link",
+    "Link’s era",
+    "Era de Link"
+  ],
+  "child": [
+    "Criança",
+    "Child",
+    "Niño"
+  ],
+  "adult": [
+    "Adulto",
+    "Adult",
+    "Adulto"
+  ],
+  "both": [
+    "Ambas",
+    "Both",
+    "Ambas"
+  ],
+  "unknown": [
+    "A confirmar",
+    "Unverified",
+    "Por confirmar"
+  ],
+  "progress": [
+    "Progresso",
+    "Progress",
+    "Progreso"
+  ],
+  "done": [
+    "Concluído",
+    "Completed",
+    "Completado"
+  ],
+  "pending": [
+    "Por fazer",
+    "Remaining",
+    "Pendiente"
+  ],
+  "search": [
+    "Buscar por nome, região ou dica",
+    "Search by name, area or hint",
+    "Buscar por nombre, zona o pista"
+  ],
+  "clear": [
+    "Limpar filtros",
+    "Clear filters",
+    "Borrar filtros"
+  ],
+  "none": [
+    "Nenhum resultado com esses filtros.",
+    "No results match these filters.",
+    "Ningún resultado coincide con estos filtros."
+  ],
+  "view": [
+    "Abrir ficha",
+    "Open guide",
+    "Abrir ficha"
+  ],
+  "back": [
+    "Voltar à lista",
+    "Back to results",
+    "Volver a la lista"
+  ],
+  "spoiler": [
+    "Ocultar soluções",
+    "Hide solutions",
+    "Ocultar soluciones"
+  ],
+  "reveal": [
+    "Mostrar solução",
+    "Show solution",
+    "Mostrar solución"
+  ],
+  "arrival": [
+    "Como chegar",
+    "How to get there",
+    "Cómo llegar"
+  ],
+  "action": [
+    "O que fazer",
+    "What to do",
+    "Qué hacer"
+  ],
+  "requires": [
+    "Requisitos",
+    "Requirements",
+    "Requisitos"
+  ],
+  "source": [
+    "Fonte",
+    "Source",
+    "Fuente"
+  ],
+  "mark": [
+    "Marcar como concluído",
+    "Mark as completed",
+    "Marcar como completado"
+  ],
+  "undo": [
+    "Reabrir ficha",
+    "Mark as remaining",
+    "Marcar como pendiente"
+  ],
+  "save": [
+    "Salvar nos favoritos",
+    "Save to favourites",
+    "Guardar en favoritos"
+  ],
+  "remove": [
+    "Remover dos favoritos",
+    "Remove from favourites",
+    "Quitar de favoritos"
+  ],
+  "more": [
+    "Mostrar mais",
+    "Show more",
+    "Mostrar más"
+  ],
+  "atlasNote": [
+    "Mapa esquemático. Selecione uma região para ver os pontos e as instruções de localização. As posições representam regiões do jogo.",
+    "Schematic map. Select a region to see the locations and directions. Positions represent areas in the game.",
+    "Mapa esquemático. Selecciona una región para ver los lugares y las indicaciones. Las posiciones representan zonas del juego."
+  ],
+  "night": [
+    "À noite",
+    "At night",
+    "De noche"
+  ],
+  "fans": [
+    "Guia independente de fãs para o remake de Nintendo Switch 2.",
+    "Independent fan guide for the Nintendo Switch 2 remake.",
+    "Guía independiente de fans para el remake de Nintendo Switch 2."
+  ],
+  "storage": [
+    "O progresso fica neste navegador.",
+    "Progress is saved in this browser.",
+    "El progreso se guarda en este navegador."
+  ],
+  "storageFail": [
+    "O navegador bloqueou o salvamento. O progresso vale apenas nesta sessão.",
+    "The browser blocked storage. Progress is available for this session only.",
+    "El navegador bloqueó el almacenamiento. El progreso solo se conserva durante esta sesión."
+  ],
+  "official": [
+    "Edição oficial Nintendo",
+    "Nintendo release",
+    "Edición oficial de Nintendo"
+  ],
+  "language": [
+    "Idioma",
+    "Language",
+    "Idioma"
+  ],
+  "entries": [
+    "Fichas encontradas",
+    "Entries found",
+    "Fichas encontradas"
+  ],
+  "allCount": [
+    "Fichas concluídas",
+    "Entries completed",
+    "Fichas completadas"
+  ],
+  "index": [
+    "Número do guia",
+    "Guide number",
+    "Número de la guía"
+  ]
+}
