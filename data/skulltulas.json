@@ -10,19 +10,22 @@
       "Skulltula Dourada #1",
       "Contorne a loja dos Kokiri e ache a terra fofa.",
       "Solte um inseto do frasco no canteiro.",
-      "Inseto em frasco · Era estimada pelo acesso"
+      "Inseto em frasco · Era estimada pelo acesso",
+      "O canteiro fica do lado do riacho. Espere a aranha sair do chão, derrote-a com a espada e recolha a ficha onde ela cair."
     ],
     "en": [
       "Gold Skulltula #1",
       "Circle behind the Kokiri Shop to the soft soil.",
       "Let a bottled bug out over the mound.",
-      "Bottled bug · Era inferred from access"
+      "Bottled bug · Era inferred from access",
+      "The patch is on the stream side. Let the spider emerge, defeat it with your sword and pick up the token where it drops."
     ],
     "es": [
       "Skulltula dorada #1",
       "Rodea la tienda kokiri hasta el suelo blando.",
       "Suelta allí un insecto de una botella.",
-      "Insecto embotellado · Era inferida según el acceso"
+      "Insecto embotellado · Era inferida según el acceso",
+      "El bancal queda del lado del arroyo. Deja que salga la araña, derrótala con la espada y recoge el símbolo donde caiga."
     ]
   },
   {
@@ -37,46 +40,52 @@
       "Skulltula Dourada #2",
       "Vá à casa das gêmeas no sudeste, depois de escurecer.",
       "Mire o gancho na aranha da parede.",
-      "Gancho · À noite · Era estimada pelo acesso"
+      "Gancho · À noite · Era estimada pelo acesso",
+      "A casa tem dois picos no telhado e fica perto do caminho para a Árvore Deku. Mire alto na parede dos fundos. Dispare de novo para puxar a ficha."
     ],
     "en": [
       "Gold Skulltula #2",
       "After sunset, walk to the Twins’ House in the south-east.",
       "Target the spider on its wall with the Hookshot.",
-      "Hookshot · At night · Era inferred from access"
+      "Hookshot · At night · Era inferred from access",
+      "The twin-peaked roof is near the path to the Great Deku Tree. Aim high on the rear wall and fire again to reel in the token."
     ],
     "es": [
       "Skulltula dorada #2",
       "Al anochecer, ve a la casa de las gemelas, al sureste.",
       "Apunta con el gancho a la araña en la pared.",
-      "Gancho · De noche · Era inferida según el acceso"
+      "Gancho · De noche · Era inferida según el acceso",
+      "La casa tiene un tejado de dos picos y queda cerca del camino al Gran Árbol Deku. Apunta alto en la pared trasera y vuelve a disparar para recoger el símbolo."
     ]
   },
   {
     "id": "gs-003",
     "category": "skulltula",
     "area": "Kokiri Forest",
-    "era": "both",
+    "era": "child",
     "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-3",
     "night": true,
-    "ageInferred": true,
+    "ageInferred": false,
     "pt": [
       "Skulltula Dourada #3",
       "Ao anoitecer, siga até a casa mais a oeste.",
       "Confira a parede dos fundos.",
-      "À noite · Era estimada pelo acesso"
+      "Link criança · À noite",
+      "Suba até a casa dos Irmãos Sabichões, perto da área de treino. Contorne o tronco e derrube a aranha com a espada, ao alcance de Link criança."
     ],
     "en": [
       "Gold Skulltula #3",
       "Wait for dark, then head to the westernmost house.",
       "Search the outside wall at the back.",
-      "At night · Era inferred from access"
+      "Child Link · At night",
+      "Go uphill to the Know-It-All Brothers’ house by the training ground. Circle its trunk and knock down the spider within child Link’s sword range."
     ],
     "es": [
       "Skulltula dorada #3",
       "Espera a que anochezca y ve a la casa más occidental.",
       "Revisa la pared exterior de atrás.",
-      "De noche · Era inferida según el acceso"
+      "Link niño · De noche",
+      "Sube a la casa de los Hermanos Sabelotodo, cerca de la zona de entrenamiento. Rodea el tronco y derriba con la espada a la araña, al alcance de Link niño."
     ]
   },
   {
@@ -90,19 +99,22 @@
       "Skulltula Dourada #4",
       "Encontre a sala da bússola dentro da árvore.",
       "Faça as plataformas subirem e alcance a parede do lado esquerdo.",
-      "Era estimada pelo acesso"
+      "Era estimada pelo acesso",
+      "Acione o interruptor do piso e use as plataformas para alcançar o nicho lateral esquerdo. Corte a aranha atrás do baú pequeno e toque na ficha."
     ],
     "en": [
       "Gold Skulltula #4",
       "Enter the dungeon’s compass chamber.",
       "Raise the platforms and cross to the wall on your left.",
-      "Era inferred from access"
+      "Era inferred from access",
+      "Step on the floor switch and use the platforms to reach the left-hand alcove. Strike the spider behind the small chest and touch the token."
     ],
     "es": [
       "Skulltula dorada #4",
       "Entra en la sala de la brújula.",
       "Eleva las plataformas y llega a la pared izquierda.",
-      "Era inferida según el acceso"
+      "Era inferida según el acceso",
+      "Pisa el interruptor del suelo y usa las plataformas hasta el hueco de la izquierda. Golpea a la araña tras el cofre pequeño y toca el símbolo."
     ]
   },
   {
@@ -116,19 +128,22 @@
       "Skulltula Dourada #5",
       "Atravesse a teia do salão central e caia no porão.",
       "Vire para as trepadeiras de subida e mire logo acima com o estilingue.",
-      "Estilingue · Era estimada pelo acesso"
+      "Estilingue · Era estimada pelo acesso",
+      "A aranha fica nas trepadeiras acima da água do B1. Depois de acertá-la, suba pela mesma parede até tocar na ficha."
     ],
     "en": [
       "Gold Skulltula #5",
       "Drop through the central chamber’s web to the basement.",
       "Face the return vines and shoot the spider overhead with the slingshot.",
-      "Slingshot · Era inferred from access"
+      "Slingshot · Era inferred from access",
+      "The spider sits on the vines above the B1 pool. After hitting it, scale that same wall to touch the token."
     ],
     "es": [
       "Skulltula dorada #5",
       "Déjate caer por la telaraña de la sala central al sótano.",
       "Mira a las enredaderas de subida y dispara arriba con el tirachinas.",
-      "Tirachinas · Era inferida según el acceso"
+      "Tirachinas · Era inferida según el acceso",
+      "La araña está en las enredaderas sobre el estanque de B1. Tras acertarle, trepa por la misma pared hasta tocar el símbolo."
     ]
   },
   {
@@ -142,19 +157,22 @@
       "Skulltula Dourada #6",
       "No porão, localize a grade ao lado da tocha e da teia.",
       "Alcance a aranha com um golpe em salto ou com o estilingue.",
-      "Estilingue opcional · Era estimada pelo acesso"
+      "Estilingue opcional · Era estimada pelo acesso",
+      "Use a plataforma redonda no canal de água do B1 para alinhar o estilingue com a grade. Vá até a ficha depois que a aranha cair."
     ],
     "en": [
       "Gold Skulltula #6",
       "Find the basement grille beside a torch and a web.",
       "Use a jump attack or the slingshot on the spider.",
-      "Slingshot optional · Era inferred from access"
+      "Slingshot optional · Era inferred from access",
+      "Use the round platform in the B1 water channel to line up a shot at the grate. Move to the token after the spider drops."
     ],
     "es": [
       "Skulltula dorada #6",
       "Localiza la reja del sótano junto a la antorcha y la telaraña.",
       "Usa un salto de ataque o el tirachinas.",
-      "Tirachinas opcional · Era inferida según el acceso"
+      "Tirachinas opcional · Era inferida según el acceso",
+      "Usa la plataforma redonda del canal de B1 para apuntar a la rejilla. Acércate al símbolo tras derribar a la araña."
     ]
   },
   {
@@ -168,19 +186,22 @@
       "Skulltula Dourada #7",
       "Na sala em que caem três larvas de Gohma, siga para a esquerda.",
       "Queime a teia e atravesse o túnel até as trepadeiras.",
-      "Vareta Deku, Estilingue · Era estimada pelo acesso"
+      "Vareta Deku, Estilingue · Era estimada pelo acesso",
+      "Acenda o graveto na tocha. Após atravessar a abertura, acerte a Skulltula grande pelas costas quando ela girar. Use o estilingue na dourada e suba pelas trepadeiras para pegar a ficha."
     ],
     "en": [
       "Gold Skulltula #7",
       "Go left in the chamber where three Gohma larvae drop down.",
       "Burn the web and crawl through to the vines.",
-      "Deku Stick, Slingshot · Era inferred from access"
+      "Deku Stick, Slingshot · Era inferred from access",
+      "Light the stick at the torch. Beyond the opening, hit the large Skulltula's back when it turns. Shoot the gold one and climb the vines to its token."
     ],
     "es": [
       "Skulltula dorada #7",
       "Ve a la izquierda donde caen tres larvas de Gohma.",
       "Quema la telaraña y atraviesa el túnel hasta las enredaderas.",
-      "Palo deku, Tirachinas · Era inferida según el acceso"
+      "Palo deku, Tirachinas · Era inferida según el acceso",
+      "Enciende la vara en la antorcha. Tras pasar la abertura, golpea a la Skulltula grande por detrás al girar. Dispara a la dorada y trepa por las enredaderas hasta el símbolo."
     ]
   },
   {
@@ -194,19 +215,22 @@
       "Skulltula Dourada #8",
       "Saia da floresta Kokiri e procure a árvore isolada a oeste.",
       "Role contra o tronco para derrubar a aranha.",
-      "Era estimada pelo acesso · Se não aparecer de dia, volte à noite."
+      "Era estimada pelo acesso · Se não aparecer de dia, volte à noite.",
+      "Quando a aranha cair da árvore do Campo, derrote-a no gramado e pegue a ficha antes de seguir para o rancho."
     ],
     "en": [
       "Gold Skulltula #8",
       "Leave Kokiri Forest and head west to the isolated tree.",
       "Roll into the trunk to dislodge the spider.",
-      "Era inferred from access · If it does not appear by day, try after dark."
+      "Era inferred from access · If it does not appear by day, try after dark.",
+      "When the spider falls from the field tree, defeat it on the grass and grab the token before heading towards the ranch."
     ],
     "es": [
       "Skulltula dorada #8",
       "Sal del Bosque Kokiri y ve al árbol aislado al oeste.",
       "Rueda contra el tronco para tirar a la araña.",
-      "Era inferida según el acceso · Si no aparece de día, vuelve de noche."
+      "Era inferida según el acceso · Si no aparece de día, vuelve de noche.",
+      "Cuando la araña caiga del árbol de la llanura, derrótala en el césped y recoge el símbolo antes de ir al rancho."
     ]
   },
   {
@@ -219,19 +243,22 @@
       "Skulltula Dourada #9",
       "Procure o solo rachado a sudeste do rancho Lon Lon.",
       "Abra com uma bomba e derrote a aranha comum ainda criança. Volte adulto e quebre a caixa.",
-      "Bombas · Visite nas duas eras"
+      "Bombas · Visite nas duas eras",
+      "Marque a posição da gruta na primeira visita. Volte à mesma câmara com Link adulto, quebre a caixa de madeira e recolha a ficha da aranha dourada."
     ],
     "en": [
       "Gold Skulltula #9",
       "Look for the cracked ground south-east of Lon Lon Ranch.",
       "Bomb the opening and clear the ordinary spider as a child. Return as an adult and smash the crate.",
-      "Bombs · Visit in both eras"
+      "Bombs · Visit in both eras",
+      "Remember the grotto during the first visit. Return to the same chamber as adult Link, break the wooden box and collect the gold spider's token."
     ],
     "es": [
       "Skulltula dorada #9",
       "Busca el suelo agrietado al sureste del Rancho Lon Lon.",
       "Ábrelo con una bomba y vence a la araña normal de niño. Regresa de adulto y rompe la caja.",
-      "Bombas · Visita en ambas eras"
+      "Bombas · Visita en ambas eras",
+      "Recuerda la gruta en la primera visita. Vuelve a la misma cámara con Link adulto, rompe la caja de madera y recoge el símbolo de la araña dorada."
     ]
   },
   {
@@ -245,19 +272,22 @@
       "Skulltula Dourada #10",
       "Busque outra rachadura no solo mais ao sul do rancho.",
       "Abra o buraco com uma bomba, desça, vença a aranha maior e examine o alto da parede.",
-      "Bombas · Se o selo ficar fora do alcance, use um item de longo alcance. · Era estimada pelo acesso"
+      "Bombas · Se o selo ficar fora do alcance, use um item de longo alcance. · Era estimada pelo acesso",
+      "No fundo da gruta, olhe para cima depois de lidar com a Skulltula grande. A dourada fica acima do nível do chão. Use o bumerangue ou o gancho apropriado para sua era se não alcançar a ficha."
     ],
     "en": [
       "Gold Skulltula #10",
       "Find the second cracked patch farther south of the ranch.",
       "Bomb the opening, drop in, clear the large spider and inspect the upper wall.",
-      "Bombs · Use a ranged item if the token is out of reach. · Era inferred from access"
+      "Bombs · Use a ranged item if the token is out of reach. · Era inferred from access",
+      "Once the large Skulltula is dealt with, tilt the camera upwards. The gold one is above floor level. Use the boomerang or your era's Hookshot if the token is out of reach."
     ],
     "es": [
       "Skulltula dorada #10",
       "Busca otra grieta más al sur del rancho.",
       "Ábrela con una bomba, baja, vence a la araña grande y mira arriba en la pared.",
-      "Bombas · Usa un objeto a distancia si no alcanzas la ficha. · Era inferida según el acceso"
+      "Bombas · Usa un objeto a distancia si no alcanzas la ficha. · Era inferida según el acceso",
+      "Una vez derrotada la Skulltula grande, levanta la cámara. La dorada está en alto. Usa el bumerán o el gancho de tu era si el símbolo queda fuera de alcance."
     ]
   },
   {
@@ -271,19 +301,22 @@
       "Skulltula Dourada #11",
       "Entre na guarita perto da ponte levadiça.",
       "Passe pelos potes até o fundo e role contra a caixa que se mexe.",
-      "Era estimada pelo acesso"
+      "Era estimada pelo acesso",
+      "No fundo do posto há duas caixas entre os potes. Role contra a que se mexe, derrote a aranha que sai e pegue a ficha no chão."
     ],
     "en": [
       "Gold Skulltula #11",
       "Enter the guardhouse by the drawbridge.",
       "Walk past the pots and roll into the crate that moves.",
-      "Era inferred from access"
+      "Era inferred from access",
+      "There are two boxes among the pots at the back. Roll into the shaking one, defeat the spider and take its token from the floor."
     ],
     "es": [
       "Skulltula dorada #11",
       "Entra en la guardia junto al puente levadizo.",
       "Pasa los cántaros y rueda contra la caja que se mueve.",
-      "Era inferida según el acceso"
+      "Era inferida según el acceso",
+      "Al fondo hay dos cajas entre las vasijas. Rueda contra la que se mueve, derrota a la araña y recoge el símbolo del suelo."
     ]
   },
   {
@@ -297,19 +330,22 @@
       "Skulltula Dourada #12",
       "Na rota para Talon, encontre as plantas que descem para o fosso.",
       "Role contra a árvore à direita delas.",
-      "Era estimada pelo acesso"
+      "Era estimada pelo acesso",
+      "Use as trepadeiras do fosso como referência. Role contra a árvore à direita delas, acerte a aranha que cair e recolha a ficha ao pé do tronco."
     ],
     "en": [
       "Gold Skulltula #12",
       "On the way to Talon, find the vines leading down to the moat.",
       "Roll into the tree to their right.",
-      "Era inferred from access"
+      "Era inferred from access",
+      "Use the moat vines as a landmark. Roll into the tree to their right, defeat the fallen spider and grab the token at the base of the trunk."
     ],
     "es": [
       "Skulltula dorada #12",
       "De camino a Talon, busca las plantas que bajan al foso.",
       "Rueda contra el árbol que tienen a la derecha.",
-      "Era inferida según el acceso"
+      "Era inferida según el acceso",
+      "Usa las enredaderas del foso como referencia. Rueda contra el árbol a su derecha, derrota a la araña que cae y recoge el símbolo al pie del tronco."
     ]
   },
   {
@@ -323,19 +359,22 @@
       "Skulltula Dourada #13",
       "Localize a árvore solitária antes do ponto em que Talon dorme.",
       "Toque a Canção das Tempestades junto às flores e desça pelo buraco.",
-      "Canção das Tempestades · Era estimada pelo acesso"
+      "Canção das Tempestades · Era estimada pelo acesso",
+      "A música abre a gruta onde há a planta colorida no chão. Desça pela abertura, encontre a aranha na câmara e recolha a ficha antes de sair."
     ],
     "en": [
       "Gold Skulltula #13",
       "Locate the lone tree before Talon’s sleeping spot.",
       "Play the Song of Storms by the flowers and drop into the opening.",
-      "Song of Storms · Era inferred from access"
+      "Song of Storms · Era inferred from access",
+      "The song opens a grotto at the coloured plant on the ground. Drop in, find the spider in the chamber and collect the token before leaving."
     ],
     "es": [
       "Skulltula dorada #13",
       "Busca el árbol solitario antes de donde duerme Talon.",
       "Toca la Canción de la Tormenta junto a las flores y baja por el agujero.",
-      "Canción de la Tormenta · Era inferida según el acceso"
+      "Canción de la Tormenta · Era inferida según el acceso",
+      "La canción abre una gruta en la planta de colores del suelo. Baja, localiza a la araña en la cámara y recoge el símbolo antes de salir."
     ]
   },
   {
@@ -350,19 +389,22 @@
       "Skulltula Dourada #14",
       "Passe pela obra no centro de Kakariko durante a noite.",
       "Dê a volta na estrutura para achar a aranha.",
-      "À noite · Era estimada pelo acesso"
+      "À noite · Era estimada pelo acesso",
+      "Contorne a obra na praça central em vez de entrar nas casas vizinhas. Examine a face externa da estrutura e recolha a ficha no canteiro após derrotar a aranha."
     ],
     "en": [
       "Gold Skulltula #14",
       "Visit Kakariko’s central construction site at night.",
       "Walk round the structure to spot the spider.",
-      "At night · Era inferred from access"
+      "At night · Era inferred from access",
+      "Walk around the construction in the central square. Check the outside face of the frame and collect the token on the site after defeating the spider."
     ],
     "es": [
       "Skulltula dorada #14",
       "Ve a la obra del centro de Kakariko de noche.",
       "Rodéala para encontrar a la araña.",
-      "De noche · Era inferida según el acceso"
+      "De noche · Era inferida según el acceso",
+      "Rodea la obra de la plaza central. Examina la parte exterior de la estructura y recoge el símbolo en la obra tras derrotar a la araña."
     ]
   },
   {
@@ -377,19 +419,22 @@
       "Skulltula Dourada #15",
       "À noite, localize a Casa das Skulltulas em Kakariko.",
       "Examine a fachada perto da porta.",
-      "À noite · Era estimada pelo acesso"
+      "À noite · Era estimada pelo acesso",
+      "Fique do lado de fora da Casa das Skulltulas. A dourada desta ficha está na fachada, onde você pode acertá-la antes de entrar para trocar fichas."
     ],
     "en": [
       "Gold Skulltula #15",
       "Find the House of Skulltula in Kakariko after dark.",
       "Check its front wall near the entrance.",
-      "At night · Era inferred from access"
+      "At night · Era inferred from access",
+      "Stay outside the House of Skulltula. This spider is on its façade, so you can defeat it and collect the token before going in to claim rewards."
     ],
     "es": [
       "Skulltula dorada #15",
       "Busca la Casa de las Skulltulas de Kakariko de noche.",
       "Mira la fachada cerca de la puerta.",
-      "De noche · Era inferida según el acceso"
+      "De noche · Era inferida según el acceso",
+      "Quédate fuera de la Casa de las Skulltulas. Esta araña está en la fachada. Derrótala y recoge el símbolo antes de entrar a canjear premios."
     ]
   },
   {
@@ -404,19 +449,22 @@
       "Skulltula Dourada #16",
       "Entre em Kakariko à noite e localize a árvore solitária da entrada.",
       "Role contra o tronco.",
-      "À noite · Era estimada pelo acesso"
+      "À noite · Era estimada pelo acesso",
+      "Use a árvore isolada da parte baixa da vila, perto da entrada do Campo de Hyrule. Role contra o tronco e recolha a ficha no chão depois de derrotar a aranha."
     ],
     "en": [
       "Gold Skulltula #16",
       "Enter Kakariko after dark and find the isolated tree by the gate.",
       "Roll into its trunk.",
-      "At night · Era inferred from access"
+      "At night · Era inferred from access",
+      "Use the lone tree low in the village near the Hyrule Field entrance. Roll into the trunk and collect the token on the ground once the spider is down."
     ],
     "es": [
       "Skulltula dorada #16",
       "Entra en Kakariko de noche y localiza el árbol aislado junto a la entrada.",
       "Rueda contra el tronco.",
-      "De noche · Era inferida según el acceso"
+      "De noche · Era inferida según el acceso",
+      "Busca el árbol aislado en la parte baja de la aldea, junto a la entrada de la Llanura de Hyrule. Rueda contra el tronco y recoge el símbolo del suelo tras derrotar a la araña."
     ]
   },
   {
@@ -431,19 +479,22 @@
       "Skulltula Dourada #17",
       "Vá à torre de vigia perto do portão da montanha à noite.",
       "Mire com o estilingue na escada da torre e suba pelo token.",
-      "Estilingue · À noite · Era estimada pelo acesso"
+      "Estilingue · À noite · Era estimada pelo acesso",
+      "Mire na escada a partir da base da torre. Depois do disparo, suba até a ficha que ficou no caminho, sem precisar chegar ao topo."
     ],
     "en": [
       "Gold Skulltula #17",
       "At night, walk to the watchtower by the mountain gate.",
       "Shoot the spider on the ladder with the slingshot, then climb for the token.",
-      "Slingshot · At night · Era inferred from access"
+      "Slingshot · At night · Era inferred from access",
+      "Aim at the ladder from the foot of the tower. Once you have shot the spider, climb to the token partway up the ladder."
     ],
     "es": [
       "Skulltula dorada #17",
       "De noche, ve a la torre de vigilancia cerca de la puerta de la montaña.",
       "Usa el tirachinas en la escalera y sube por la ficha.",
-      "Tirachinas · De noche · Era inferida según el acceso"
+      "Tirachinas · De noche · Era inferida según el acceso",
+      "Apunta a la escalera desde la base de la torre. Tras disparar a la araña, sube hasta el símbolo a media altura."
     ]
   },
   {
@@ -458,19 +509,22 @@
       "Skulltula Dourada #18",
       "Suba até a casa a noroeste de Kakariko, junto ao portão da trilha.",
       "À noite, examine a parede lateral.",
-      "À noite · Era estimada pelo acesso"
+      "À noite · Era estimada pelo acesso",
+      "Pare junto à última casa antes da saída para a montanha. Dê a volta pelo lado da parede onde a aranha está presa e recolha a ficha antes de deixar a vila."
     ],
     "en": [
       "Gold Skulltula #18",
       "Head to the north-west house by the trail gate.",
       "Check its side wall after dark.",
-      "At night · Era inferred from access"
+      "At night · Era inferred from access",
+      "Stop at the last house before the mountain exit. Go round to the side wall holding the spider and pick up the token before leaving the village."
     ],
     "es": [
       "Skulltula dorada #18",
       "Ve a la casa del noroeste, junto a la puerta del sendero.",
       "De noche, revisa la pared lateral.",
-      "De noche · Era inferida según el acceso"
+      "De noche · Era inferida según el acceso",
+      "Detente en la última casa antes de la salida hacia la montaña. Rodea hasta la pared lateral con la araña y recoge el símbolo antes de salir de la aldea."
     ]
   },
   {
@@ -485,19 +539,22 @@
       "Skulltula Dourada #19",
       "Use o gancho nas trepadeiras à esquerda da casa de Impa para chegar ao telhado.",
       "À noite, mire na aranha do paredão vizinho.",
-      "Gancho · À noite · Era estimada pelo acesso"
+      "Gancho · À noite · Era estimada pelo acesso",
+      "Use o telhado de Impa como plataforma de tiro e mire no paredão vizinho. Após derrubar a dourada, atire o gancho novamente na ficha sem saltar do telhado."
     ],
     "en": [
       "Gold Skulltula #19",
       "Hookshot to the vines left of Impa’s house to gain the roof.",
       "At night, target the spider on the nearby cliff.",
-      "Hookshot · At night · Era inferred from access"
+      "Hookshot · At night · Era inferred from access",
+      "Use Impa’s roof as a firing position and aim at the adjacent cliff. After knocking down the spider, fire the Hookshot again to reel in the token from the roof."
     ],
     "es": [
       "Skulltula dorada #19",
       "Engánchate a las enredaderas a la izquierda de la casa de Impa para subir al tejado.",
       "De noche, apunta a la araña del risco cercano.",
-      "Gancho · De noche · Era inferida según el acceso"
+      "Gancho · De noche · Era inferida según el acceso",
+      "Usa el tejado de Impa como plataforma para apuntar al acantilado vecino. Tras derribar a la araña, vuelve a disparar el gancho al símbolo desde el tejado."
     ]
   },
   {
@@ -511,46 +568,52 @@
       "Skulltula Dourada #20",
       "Vire à esquerda assim que passar pela entrada do cemitério.",
       "Solte um inseto do frasco sobre o monte de terra.",
-      "Inseto em frasco · Era estimada pelo acesso"
+      "Inseto em frasco · Era estimada pelo acesso",
+      "Procure o solo solto no lado esquerdo junto ao muro. Solte o inseto bem em cima da terra, derrote a aranha que sair e pegue a ficha."
     ],
     "en": [
       "Gold Skulltula #20",
       "Take the first left inside the graveyard.",
       "Release a bottled bug onto the mound of soil.",
-      "Bottled bug · Era inferred from access"
+      "Bottled bug · Era inferred from access",
+      "Check the loose soil along the left wall. Let the bug out directly over the patch, defeat the spider that emerges and take the token."
     ],
     "es": [
       "Skulltula dorada #20",
       "Gira a la izquierda al entrar en el cementerio.",
       "Suelta un insecto embotellado sobre el montículo.",
-      "Insecto embotellado · Era inferida según el acceso"
+      "Insecto embotellado · Era inferida según el acceso",
+      "Busca la tierra suelta junto al muro de la izquierda. Suelta el insecto justo sobre el bancal, derrota a la araña que sale y recoge el símbolo."
     ]
   },
   {
     "id": "gs-021",
     "category": "skulltula",
     "area": "Kakariko Graveyard",
-    "era": "child",
+    "era": "both",
     "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-21",
     "night": true,
-    "ageInferred": true,
+    "ageInferred": false,
     "pt": [
       "Skulltula Dourada #21",
       "À noite, vá aos fundos da cabana de Dampé.",
-      "Arremesse o bumerangue para pegar o selo.",
-      "Bumerangue · À noite · Era estimada pelo acesso"
+      "Com Link criança, use o bumerangue. Com Link adulto, use o gancho.",
+      "Bumerangue ou gancho · À noite",
+      "Contorne a cabana até ficar de frente para a parede dos fundos. Mire na dourada e depois na ficha para trazê-la de volta."
     ],
     "en": [
       "Gold Skulltula #21",
       "Go behind Dampé’s hut after dark.",
-      "Throw the boomerang to retrieve the token.",
-      "Boomerang · At night · Era inferred from access"
+      "Use the Boomerang as child Link or the Hookshot as adult Link.",
+      "Boomerang or Hookshot · At night",
+      "Circle the hut until you face the rear wall. Aim at the spider and then at the token to bring it back."
     ],
     "es": [
       "Skulltula dorada #21",
       "De noche, ve detrás de la cabaña de Dampé.",
-      "Lanza el bumerán para recuperar la ficha.",
-      "Bumerán · De noche · Era inferida según el acceso"
+      "Usa el bumerán con Link niño o el gancho con Link adulto.",
+      "Bumerán o gancho · De noche",
+      "Rodea la cabaña hasta quedar frente a la pared trasera. Apunta a la araña y luego al símbolo para traerlo de vuelta."
     ]
   },
   {
@@ -564,19 +627,22 @@
       "Skulltula Dourada #22",
       "Entre no rancho à noite e observe o prédio à esquerda.",
       "Recupere o selo com o bumerangue ou o gancho, conforme a era.",
-      "Bumerangue ou gancho, conforme a era · À noite"
+      "Bumerangue ou gancho, conforme a era · À noite",
+      "Observe a lateral do primeiro prédio à esquerda depois da entrada. Acerte a aranha e faça outro disparo na ficha se ela ficar alta demais."
     ],
     "en": [
       "Gold Skulltula #22",
       "Enter the ranch after dark and check the building on your left.",
       "Retrieve the token with the boomerang or Hookshot for your era.",
-      "Boomerang or Hookshot, depending on the era · At night"
+      "Boomerang or Hookshot, depending on the era · At night",
+      "Check the side of the first building on the left after the entrance. Hit the spider and take a second shot at the token if it stays out of reach."
     ],
     "es": [
       "Skulltula dorada #22",
       "Entra en el rancho de noche y mira el edificio de la izquierda.",
       "Recoge la ficha con el bumerán o el gancho según tu era.",
-      "Bumerán o gancho según la era · De noche"
+      "Bumerán o gancho según la era · De noche",
+      "Mira la pared lateral del primer edificio a la izquierda tras la entrada. Golpea a la araña y apunta otra vez al símbolo si queda fuera de alcance."
     ]
   },
   {
@@ -591,19 +657,22 @@
       "Skulltula Dourada #23",
       "À noite, entre no depósito do rancho que abriga um Pedaço de Coração.",
       "Procure a aranha nas trepadeiras e use o bumerangue.",
-      "Bumerangue · À noite · Era estimada pelo acesso"
+      "Bumerangue · À noite · Era estimada pelo acesso",
+      "Dentro do depósito do Pedaço de Coração, levante a câmera para as trepadeiras. Use o bumerangue duas vezes se a ficha continuar presa lá em cima."
     ],
     "en": [
       "Gold Skulltula #23",
       "Visit the ranch storage shed that holds a Heart Piece at night.",
       "Find the spider on the vines and use the boomerang.",
-      "Boomerang · At night · Era inferred from access"
+      "Boomerang · At night · Era inferred from access",
+      "Inside the Heart Piece storehouse, look up at the vines. Use the boomerang a second time if the token remains high up."
     ],
     "es": [
       "Skulltula dorada #23",
       "Entra de noche en el almacén del rancho donde hay una Pieza de Corazón.",
       "Busca la araña en las enredaderas y usa el bumerán.",
-      "Bumerán · De noche · Era inferida según el acceso"
+      "Bumerán · De noche · Era inferida según el acceso",
+      "En el almacén de la pieza de corazón, levanta la cámara hacia las enredaderas. Usa el bumerán una segunda vez si el símbolo queda arriba."
     ]
   },
   {
@@ -617,19 +686,22 @@
       "Skulltula Dourada #24",
       "Siga pelo caminho à esquerda da entrada, contornando os prédios até o jardim.",
       "Role contra a árvore fina.",
-      "Era estimada pelo acesso"
+      "Era estimada pelo acesso",
+      "Procure a árvore fina no jardim atrás dos prédios. Role contra o tronco, elimine a aranha que sair e pegue a ficha junto à árvore."
     ],
     "en": [
       "Gold Skulltula #24",
       "From the gate, follow the left path round the buildings to the garden.",
       "Roll into the slender tree.",
-      "Era inferred from access"
+      "Era inferred from access",
+      "Find the slim tree in the garden behind the buildings. Roll into it, dispatch the spider that emerges and grab the token by the trunk."
     ],
     "es": [
       "Skulltula dorada #24",
       "Desde la entrada, sigue el sendero izquierdo alrededor de los edificios hasta el jardín.",
       "Rueda contra el árbol delgado.",
-      "Era inferida según el acceso"
+      "Era inferida según el acceso",
+      "Busca el árbol delgado del jardín detrás de los edificios. Rueda contra el tronco, derrota a la araña que aparece y recoge el símbolo junto al árbol."
     ]
   },
   {
@@ -643,19 +715,22 @@
       "Skulltula Dourada #25",
       "Plane com um Cucco até a saliência da cachoeira onde uma Gerudo cuida de uma vaca.",
       "Solte um inseto na terra fofa à esquerda.",
-      "Inseto em frasco · Cucco para planar · Era estimada pelo acesso"
+      "Inseto em frasco · Cucco para planar · Era estimada pelo acesso",
+      "Pouse na plataforma da vaca perto da cachoeira. O canteiro fica à esquerda da Gerudo. Solte um inseto no local e recolha a ficha após derrotar a aranha."
     ],
     "en": [
       "Gold Skulltula #25",
       "Glide down with a Cucco to the waterfall ledge with a Gerudo tending a cow.",
       "Release a bug over the soft soil to the left.",
-      "Bottled bug · Cucco to glide · Era inferred from access"
+      "Bottled bug · Cucco to glide · Era inferred from access",
+      "Land near the cow beside the waterfall. The soil sits to the Gerudo’s left. Release a bug there and collect the token after defeating the spider."
     ],
     "es": [
       "Skulltula dorada #25",
       "Planea con un cuco hacia la cornisa de la cascada donde una gerudo cuida una vaca.",
       "Suelta un insecto en la tierra blanda de la izquierda.",
-      "Insecto embotellado · Cuco para planear · Era inferida según el acceso"
+      "Insecto embotellado · Cuco para planear · Era inferida según el acceso",
+      "Aterriza junto a la vaca cerca de la cascada. El bancal está a la izquierda de la gerudo. Suelta un insecto allí y recoge el símbolo tras derrotar a la araña."
     ]
   },
   {
@@ -670,19 +745,22 @@
       "Skulltula Dourada #26",
       "Ao entrar no vale à noite, desça abaixo da ponte de madeira.",
       "Use o bumerangue na aranha da parede.",
-      "Bumerangue · À noite · Era estimada pelo acesso"
+      "Bumerangue · À noite · Era estimada pelo acesso",
+      "Desça para uma saliência abaixo da ponte e vire de frente para o paredão. Derrube a aranha com o bumerangue e lance-o de novo se a ficha ficar na parede."
     ],
     "en": [
       "Gold Skulltula #26",
       "At the valley entrance after dark, drop below the wooden bridge.",
       "Use the boomerang on the spider on the wall.",
-      "Boomerang · At night · Era inferred from access"
+      "Boomerang · At night · Era inferred from access",
+      "Drop to a ledge below the bridge and face the cliff. Hit the spider with the boomerang and throw again if the token stays on the wall."
     ],
     "es": [
       "Skulltula dorada #26",
       "Al entrar en el valle de noche, baja bajo el puente de madera.",
       "Usa el bumerán contra la araña de la pared.",
-      "Bumerán · De noche · Era inferida según el acceso"
+      "Bumerán · De noche · Era inferida según el acceso",
+      "Baja al saliente bajo el puente y gírate hacia el acantilado. Usa el bumerán para derribar a la araña y lánzalo de nuevo si el símbolo queda en la pared."
     ]
   },
   {
@@ -697,19 +775,22 @@
       "Skulltula Dourada #27",
       "Visite os fundos da casa dos carpinteiros à noite.",
       "Use o Longshot na aranha da parede traseira.",
-      "Longshot · À noite · Era estimada pelo acesso"
+      "Longshot · À noite · Era estimada pelo acesso",
+      "Nesta visita procure nos fundos da casa. Acerte a aranha na parede com o Supergancho e use-o para trazer a ficha."
     ],
     "en": [
       "Gold Skulltula #27",
       "Visit the rear of the carpenters’ house after dark.",
       "Use the Longshot on the back wall.",
-      "Longshot · At night · Era inferred from access"
+      "Longshot · At night · Era inferred from access",
+      "On this visit, search the rear wall of the house. Hit the spider with the Longshot, then use it to bring the token to you."
     ],
     "es": [
       "Skulltula dorada #27",
       "Visita la parte trasera de la casa de los carpinteros de noche.",
       "Usa el supergancho en la pared de detrás.",
-      "Supergancho · De noche · Era inferida según el acceso"
+      "Supergancho · De noche · Era inferida según el acceso",
+      "En esta visita, busca en la pared de atrás de la casa. Golpea a la araña con el supergancho y úsalo para atraer el símbolo."
     ]
   },
   {
@@ -723,19 +804,22 @@
       "Skulltula Dourada #28",
       "Caminhe para o sul da casa dos carpinteiros.",
       "Mire com o Longshot nas rochas altas.",
-      "Longshot · Era estimada pelo acesso"
+      "Longshot · Era estimada pelo acesso",
+      "A partir da casa, siga ao sul e olhe para as pedras acima de Link. Acerte a dourada à distância e mire novamente na ficha."
     ],
     "en": [
       "Gold Skulltula #28",
       "Walk south of the carpenters’ house.",
       "Aim the Longshot at the rocks above.",
-      "Longshot · Era inferred from access"
+      "Longshot · Era inferred from access",
+      "Travel south from the house and look up at the rocks. Hit the gold spider at range and aim again for the token."
     ],
     "es": [
       "Skulltula dorada #28",
       "Ve al sur de la casa de los carpinteros.",
       "Apunta con el supergancho a las rocas de arriba.",
-      "Supergancho · Era inferida según el acceso"
+      "Supergancho · Era inferida según el acceso",
+      "Ve hacia el sur desde la casa y mira las rocas por encima de Link. Golpea a la araña a distancia y vuelve a apuntar al símbolo."
     ]
   },
   {
@@ -749,19 +833,22 @@
       "Skulltula Dourada #29",
       "Ache o monte de terra perto do laboratório do lago.",
       "Solte ali um inseto que estiver no frasco.",
-      "Inseto em frasco · Era estimada pelo acesso"
+      "Inseto em frasco · Era estimada pelo acesso",
+      "Examine o chão junto ao laboratório. Solte o inseto sobre a faixa de terra macia e recolha a ficha após derrotar a aranha no local."
     ],
     "en": [
       "Gold Skulltula #29",
       "Find the soil patch beside the lakeside laboratory.",
       "Empty a bottled bug onto it.",
-      "Bottled bug · Era inferred from access"
+      "Bottled bug · Era inferred from access",
+      "Check the ground beside the laboratory. Release the bug over the exposed patch and take the token after beating the spider locally."
     ],
     "es": [
       "Skulltula dorada #29",
       "Busca la tierra blanda junto al laboratorio del lago.",
       "Suelta sobre ella un insecto embotellado.",
-      "Insecto embotellado · Era inferida según el acceso"
+      "Insecto embotellado · Era inferida según el acceso",
+      "Revisa el suelo junto al laboratorio. Suelta el insecto sobre el bancal de tierra y recoge el símbolo tras derrotar a la araña allí."
     ]
   },
   {
@@ -772,21 +859,24 @@
     "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-30",
     "pt": [
       "Skulltula Dourada #30",
-      "Na ponta sul do lago, procure a pequena saliência na falésia.",
+      "Com Link criança, siga pela margem oeste do lago até o extremo sul. Procure a reentrância com potes e um barril. A abertura estreita fica na margem ao lado.",
       "Passe pelo buraco estreito com Link criança.",
-      "Nenhum item especial listado"
+      "Nenhum item especial listado",
+      "Entre agachado pela abertura estreita da saliência ao sul. Do lado de dentro, derrote a Skulltula e pegue a ficha antes de voltar pelo túnel."
     ],
     "en": [
       "Gold Skulltula #30",
-      "At the lake’s far south end, spot the small cliff ledge.",
+      "As child Link, follow the west shore all the way south to the recess with pots and a barrel. The narrow opening is on the adjoining shoreline.",
       "Crawl through its narrow opening as child Link.",
-      "No special item listed"
+      "No special item listed",
+      "Crawl through the narrow opening on the southern ledge. Defeat the spider inside and collect the token before crawling back out."
     ],
     "es": [
       "Skulltula dorada #30",
-      "En el extremo sur del lago, busca la pequeña cornisa del acantilado.",
+      "Con Link niño, sigue la orilla oeste hasta el extremo sur. Busca el recodo con vasijas y un barril. La abertura estrecha queda en la orilla contigua.",
       "Atraviesa el hueco estrecho con Link niño.",
-      "Sin objeto especial indicado"
+      "Sin objeto especial indicado",
+      "Gatea por la abertura estrecha del saliente sur. Dentro, derrota a la araña y recoge el símbolo antes de salir por el túnel."
     ]
   },
   {
@@ -799,21 +889,24 @@
     "ageInferred": true,
     "pt": [
       "Skulltula Dourada #31",
-      "Visite o laboratório do lago quando escurecer.",
+      "Depois de escurecer, pise na ponte atrás do laboratório. A aranha fica à direita, na torre redonda ao lado de um cano.",
       "Use o bumerangue na aranha do lado de fora.",
-      "Bumerangue · À noite · Era estimada pelo acesso"
+      "Bumerangue · À noite · Era estimada pelo acesso",
+      "Dê a volta por fora do laboratório à noite. Mire o bumerangue na lateral do prédio e depois na ficha, se ela continuar fora de alcance."
     ],
     "en": [
       "Gold Skulltula #31",
-      "Go to the lakeside laboratory after sunset.",
+      "After sunset, step onto the bridge behind the laboratory. The spider is on the round tower to your right, next to a pipe.",
       "Use the boomerang on the spider outside.",
-      "Boomerang · At night · Era inferred from access"
+      "Boomerang · At night · Era inferred from access",
+      "Circle the outside of the laboratory at night. Aim the boomerang at the building’s side, then at the token if it remains out of reach."
     ],
     "es": [
       "Skulltula dorada #31",
-      "Ve al laboratorio del lago al anochecer.",
+      "Al anochecer, cruza al puente tras el laboratorio. La araña está a tu derecha en la torre redonda, al lado de una tubería.",
       "Usa el bumerán contra la araña de fuera.",
-      "Bumerán · De noche · Era inferida según el acceso"
+      "Bumerán · De noche · Era inferida según el acceso",
+      "Rodea el laboratorio por fuera de noche. Apunta el bumerán a la pared lateral y luego al símbolo si queda fuera de alcance."
     ]
   },
   {
@@ -827,20 +920,24 @@
       "Skulltula Dourada #32",
       "Vá à ilha central do lago e localize o tronco morto.",
       "Use o Longshot para chegar ao alto do tronco.",
-      "Longshot · Era estimada pelo acesso"
+      "Supergancho · À noite",
+      "Use o Supergancho para subir pelo tronco seco da ilha central. Procure a aranha na parte superior e confira se pegou a ficha antes de descer."
     ],
     "en": [
       "Gold Skulltula #32",
       "Head to the lake’s central island and find the dead tree trunk.",
       "Use the Longshot to reach the top.",
-      "Longshot · Era inferred from access"
+      "Longshot · At night",
+      "Use the Longshot to reach the dead trunk on the central island. Find the spider at the top and make sure you collect its token before descending."
     ],
     "es": [
       "Skulltula dorada #32",
       "Ve a la isla central del lago y localiza el tronco seco.",
       "Usa el supergancho para llegar a la parte alta.",
-      "Supergancho · Era inferida según el acceso"
-    ]
+      "Supergancho · De noche",
+      "Usa el supergancho para subir al tronco seco de la isla central. Busca a la araña en la parte superior y recoge el símbolo antes de bajar."
+    ],
+    "night": true
   },
   {
     "id": "gs-033",
@@ -853,19 +950,22 @@
       "Skulltula Dourada #33",
       "A partir da entrada da floresta, tome duas saídas à esquerda, passando pela clareira do Skull Kid.",
       "Solte um inseto sobre a terra fofa da segunda área.",
-      "Inseto em frasco · Era estimada pelo acesso"
+      "Inseto em frasco · Era estimada pelo acesso",
+      "Depois de passar por Skull Kid, procure terra solta sob o caminho da ponte para o Campo. Solte o inseto, derrote a aranha e recolha a ficha no chão."
     ],
     "en": [
       "Gold Skulltula #33",
       "Take two left exits from the forest entrance via Skull Kid’s clearing.",
       "Let a bug loose over the soil in the second area.",
-      "Bottled bug · Era inferred from access"
+      "Bottled bug · Era inferred from access",
+      "Past Skull Kid, look for loose soil below the bridge path to the field. Release the bug, defeat the spider and collect the token on the ground."
     ],
     "es": [
       "Skulltula dorada #33",
       "Desde la entrada del bosque, gira dos veces a la izquierda pasando por el claro de Skull Kid.",
       "Suelta un insecto sobre la tierra del segundo recinto.",
-      "Insecto embotellado · Era inferida según el acceso"
+      "Insecto embotellado · Era inferida según el acceso",
+      "Tras pasar junto a Skull Kid, busca la tierra suelta bajo el camino del puente a la llanura. Suelta el insecto, derrota a la araña y recoge el símbolo del suelo."
     ]
   },
   {
@@ -879,19 +979,22 @@
       "Skulltula Dourada #34",
       "Siga direita, esquerda, direita, esquerda e esquerda até os dois mercadores Deku.",
       "Solte um inseto no terreno macio da clareira.",
-      "Inseto em frasco · Era estimada pelo acesso"
+      "Inseto em frasco · Era estimada pelo acesso",
+      "Na clareira dos mercadores Deku, use o solo macio perto de um deles. Solte o inseto e pegue a ficha no nível do chão após derrotar a aranha."
     ],
     "en": [
       "Gold Skulltula #34",
       "Take right, left, right, left and left to the two Business Scrubs.",
       "Release a bug on the clearing’s soft soil.",
-      "Bottled bug · Era inferred from access"
+      "Bottled bug · Era inferred from access",
+      "In the Business Scrub clearing, use the soft soil near one of the Scrubs. Release the bug and take the token at ground level after defeating the spider."
     ],
     "es": [
       "Skulltula dorada #34",
       "Ve a la derecha, izquierda, derecha, izquierda e izquierda hasta los dos mercaderes deku.",
       "Suelta un insecto sobre la tierra blanda del claro.",
-      "Insecto embotellado · Era inferida según el acceso"
+      "Insecto embotellado · Era inferida según el acceso",
+      "En el claro de los mercaderes Deku, busca la tierra blanda junto a uno de ellos. Suelta el insecto y recoge el símbolo a ras de suelo tras derrotar a la araña."
     ]
   },
   {
@@ -904,19 +1007,22 @@
       "Skulltula Dourada #35",
       "Volte à clareira dos mercadores Deku.",
       "Plante um feijão mágico quando criança e use a planta para subir quando adulto.",
-      "Feijão mágico · Plantar na infância"
+      "Feijão mágico · Plantar na infância",
+      "Para voltar à clareira, faça direita, esquerda, direita, esquerda e esquerda a partir da entrada. Suba na planta adulta e procure a aranha na plataforma elevada."
     ],
     "en": [
       "Gold Skulltula #35",
       "Return to the Business Scrub clearing.",
       "Plant a Magic Bean as a child, then ride it up as an adult.",
-      "Magic Bean · Plant as a child"
+      "Magic Bean · Plant as a child",
+      "To revisit the clearing, take right, left, right, left and left from the entrance. Board the grown plant and look for the spider on the higher platform."
     ],
     "es": [
       "Skulltula dorada #35",
       "Vuelve al claro de los mercaderes deku.",
       "Planta una judía mágica de niño y úsala para subir de adulto.",
-      "Judía mágica · Planta de niño"
+      "Judía mágica · Planta de niño",
+      "Para volver al claro, sigue derecha, izquierda, derecha, izquierda e izquierda desde la entrada. Sube a la planta crecida y busca a la araña en la plataforma elevada."
     ]
   },
   {
@@ -930,19 +1036,22 @@
       "Skulltula Dourada #36",
       "Procure a terra fofa ao lado da entrada da Caverna dos Dodongos.",
       "Solte um inseto do frasco no ponto.",
-      "Inseto em frasco · Era estimada pelo acesso"
+      "Inseto em frasco · Era estimada pelo acesso",
+      "O canteiro fica do lado de fora da caverna. Solte o inseto no solo à beira da trilha e termine a coleta antes de entrar na masmorra."
     ],
     "en": [
       "Gold Skulltula #36",
       "Find the soft soil beside Dodongo’s Cavern.",
       "Release a bottled bug over it.",
-      "Bottled bug · Era inferred from access"
+      "Bottled bug · Era inferred from access",
+      "The patch is outside the cavern. Release the bug over the trail-side soil and finish collecting before entering the dungeon."
     ],
     "es": [
       "Skulltula dorada #36",
       "Busca la tierra blanda junto a la entrada de la Cueva de los Dodongos.",
       "Suelta allí un insecto embotellado.",
-      "Insecto embotellado · Era inferida según el acceso"
+      "Insecto embotellado · Era inferida según el acceso",
+      "El bancal está fuera de la cueva. Suelta el insecto en la tierra junto al sendero y completa la recogida antes de entrar en la mazmorra."
     ]
   },
   {
@@ -955,20 +1064,23 @@
     "pt": [
       "Skulltula Dourada #37",
       "Suba a trilha a partir de Kakariko e ache uma parede rachada.",
-      "Exploda a rocha com uma bomba e entre.",
-      "Bombas · Era estimada pelo acesso"
+      "Use uma bomba na rachadura para revelar a aranha.",
+      "Bombas · Era estimada pelo acesso",
+      "Guarde uma bomba para o trecho inicial acima de Kakariko. Detone a rachadura na parede da trilha, derrote a aranha revelada e recolha a ficha."
     ],
     "en": [
       "Gold Skulltula #37",
       "Head up the trail from Kakariko and look for cracked rock.",
-      "Open the wall with a bomb and go inside.",
-      "Bombs · Era inferred from access"
+      "Bomb the crack to expose the spider.",
+      "Bombs · Era inferred from access",
+      "Save a bomb for the lower trail above Kakariko. Blast the crack in the trail wall, defeat the exposed spider and collect its token."
     ],
     "es": [
       "Skulltula dorada #37",
       "Sube por el sendero desde Kakariko y busca la roca agrietada.",
-      "Abre la pared con una bomba y entra.",
-      "Bombas · Era inferida según el acceso"
+      "Usa una bomba en la grieta para revelar a la araña.",
+      "Bombas · Era inferida según el acceso",
+      "Guarda una bomba para el primer tramo sobre Kakariko. Haz estallar la grieta de la pared, derrota a la araña revelada y recoge el símbolo."
     ]
   },
   {
@@ -982,19 +1094,22 @@
       "Skulltula Dourada #38",
       "No topo da montanha, procure o local de Biggoron.",
       "Desça e quebre a pedra escura à esquerda com o Martelo Megaton.",
-      "Martelo Megaton · Era estimada pelo acesso"
+      "Martelo Megaton · Era estimada pelo acesso",
+      "Desça do cume pelo lado do pedregulho escuro à esquerda. Bata nele com o Martelo Megaton e recolha a ficha após derrotar a aranha que sair."
     ],
     "en": [
       "Gold Skulltula #38",
       "Start at Biggoron’s spot on the summit.",
       "Drop to the dark rock on the left and break it with the Megaton Hammer.",
-      "Megaton Hammer · Era inferred from access"
+      "Megaton Hammer · Era inferred from access",
+      "Below the summit, head for the dark boulder on the left. Smash it with the Megaton Hammer and collect the token after beating the spider inside."
     ],
     "es": [
       "Skulltula dorada #38",
       "Empieza en el lugar de Biggoron, en la cima.",
       "Baja hasta la roca oscura de la izquierda y rómpela con el martillo.",
-      "Martillo Megatón · Era inferida según el acceso"
+      "Martillo Megatón · Era inferida según el acceso",
+      "Baja de la cumbre hacia la roca oscura de la izquierda. Rómpela con el martillo Megatón y recoge el símbolo tras derrotar a la araña que sale."
     ]
   },
   {
@@ -1008,19 +1123,22 @@
       "Skulltula Dourada #39",
       "Vá à entrada da Cidade dos Gorons.",
       "Esmague a pedra escura ao lado da porta com o martelo.",
-      "Martelo Megaton · Era estimada pelo acesso"
+      "Martelo Megaton · Era estimada pelo acesso",
+      "Use o martelo na pedra escura junto à porta de entrada da Cidade Goron. Termine a coleta do lado de fora antes de cruzar a porta."
     ],
     "en": [
       "Gold Skulltula #39",
       "Go to the Goron City doorway.",
       "Smash the dark boulder by the door with the hammer.",
-      "Megaton Hammer · Era inferred from access"
+      "Megaton Hammer · Era inferred from access",
+      "Use the hammer on the dark stone beside the Goron City doorway. Collect the token outside before crossing the threshold."
     ],
     "es": [
       "Skulltula dorada #39",
       "Ve a la entrada de la Ciudad Goron.",
       "Rompe la roca oscura junto a la puerta con el martillo.",
-      "Martillo Megatón · Era inferida según el acceso"
+      "Martillo Megatón · Era inferida según el acceso",
+      "Usa el martillo en la roca oscura junto a la entrada de la Ciudad Goron. Recoge el símbolo fuera antes de cruzar la puerta."
     ]
   },
   {
@@ -1034,45 +1152,51 @@
       "Skulltula Dourada #40",
       "Tome a porta sudeste do salão central da caverna.",
       "No corredor, atraia um Baby Dodongo até a rachadura na parede direita para que a explosão abra o caminho. Uma bomba também serve.",
-      "Bomba ou Baby Dodongo · Era estimada pelo acesso"
+      "Bomba ou Baby Dodongo · Era estimada pelo acesso",
+      "Quando a parede ceder, entre no nicho, confira se há Keese e derrote a Skulltula dourada presa na parede antes de recolher a ficha."
     ],
     "en": [
       "Gold Skulltula #40",
       "Take the south-east door from the cavern’s main hall.",
       "Lure a Baby Dodongo to the crack on the right so its blast clears it. A bomb also works.",
-      "Bomb or Baby Dodongo · Era inferred from access"
+      "Bomb or Baby Dodongo · Era inferred from access",
+      "Once the wall gives way, enter the recess, watch for Keese and defeat the gold spider on the wall before collecting the token."
     ],
     "es": [
       "Skulltula dorada #40",
       "Cruza la puerta sureste de la sala central.",
       "Atrae a un dodongo bebé hasta la grieta de la derecha para abrirla con su explosión. Una bomba también sirve.",
-      "Bomba o dodongo bebé · Era inferida según el acceso"
+      "Bomba o dodongo bebé · Era inferida según el acceso",
+      "Cuando ceda la pared, entra en el hueco, vigila a los Keese y derrota a la araña dorada de la pared antes de recoger el símbolo."
     ]
   },
   {
     "id": "gs-041",
     "category": "skulltula",
     "area": "Dodongo's Cavern",
-    "era": "child",
+    "era": "both",
     "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-41",
-    "ageInferred": true,
+    "ageInferred": false,
     "pt": [
       "Skulltula Dourada #41",
       "Suba na sala da escadaria e contorne o alto até a grade.",
-      "Acerte a aranha com o estilingue e escale para recolher o selo.",
-      "Estilingue · Era estimada pelo acesso"
+      "Derrube as aranhas com o estilingue, o arco ou o gancho e suba pela grade até a ficha.",
+      "Estilingue (criança), ou arco ou gancho (adulto)",
+      "Na sala das Flores-Bomba, complete a fileira no espaço vazio para baixar a escada. Suba e procure a tela que pode ser escalada antes da porta do fundo. Derrote as aranhas antes de subir à ficha."
     ],
     "en": [
       "Gold Skulltula #41",
       "Climb the staircase chamber and go round the upper level to the grille.",
-      "Shoot the spider with the slingshot and climb up for the token.",
-      "Slingshot · Era inferred from access"
+      "Shoot the spiders with the slingshot, bow or Hookshot and climb the mesh to the token.",
+      "Slingshot (child), or bow or Hookshot (adult)",
+      "In the Bomb Flower room, fill the gap in the row to lower the stairs. Go up and find the climbable mesh before the far door. Clear the spiders before climbing for the token."
     ],
     "es": [
       "Skulltula dorada #41",
       "Sube por la sala de la gran escalinata y rodea el nivel superior hasta la reja.",
-      "Dispara con el tirachinas y trepa para recoger la ficha.",
-      "Tirachinas · Era inferida según el acceso"
+      "Derriba a las arañas con el tirachinas, el arco o el gancho y trepa por la rejilla hasta el símbolo.",
+      "Tirachinas (niño), o arco o gancho (adulto)",
+      "En la sala de las flores bomba, llena el hueco de la fila para bajar la escalera. Sube y busca la rejilla escalable antes de la puerta del fondo. Derrota a las arañas antes de trepar al símbolo."
     ]
   },
   {
@@ -1086,19 +1210,22 @@
       "Skulltula Dourada #42",
       "Perto do topo, localize a sala circular com dois Dodongos antes de explodir os olhos da estátua.",
       "Passe atrás do pilar central.",
-      "Era estimada pelo acesso"
+      "Bombas",
+      "Perto da sala da Bolsa de Bombas, abra as paredes rachadas com bombas até encontrar a câmara dos Dodongos. Contorne o pilar central para alcançar a dourada."
     ],
     "en": [
       "Gold Skulltula #42",
       "Near the top, find the round room with two Dodongos before bombing the statue’s eyes.",
       "Look behind the central pillar.",
-      "Era inferred from access"
+      "Bombs",
+      "Near the Bomb Bag room, blast the cracked walls on the way to the Dodongo chamber. Circle the central pillar to reach the gold spider."
     ],
     "es": [
       "Skulltula dorada #42",
       "Cerca de la parte alta, busca la cámara circular con dos dodongos antes de bombardear los ojos de la estatua.",
       "Mira detrás de la columna central.",
-      "Era inferida según el acceso"
+      "Bombas",
+      "Cerca de la sala de la bolsa de bombas, explota las paredes agrietadas hasta llegar a la cámara de los Dodongos. Rodea el pilar central para alcanzar a la araña dorada."
     ]
   },
   {
@@ -1112,19 +1239,22 @@
       "Skulltula Dourada #43",
       "Atravesse a boca da estátua e siga até a outra sala circular.",
       "Derrote os Baby Dodongos e Armos e examine a parede.",
-      "Era estimada pelo acesso"
+      "Bombas para abrir a parede da sala do Armos",
+      "Depois da sala dos Keese de fogo, use os blocos para alcançar as vigas e desça atrás da cerca. Abra a parede rachada e procure a ficha na sala do Armos."
     ],
     "en": [
       "Gold Skulltula #43",
       "Go through the statue’s mouth to the next round chamber.",
       "Clear the Baby Dodongos and Armos, then check the wall.",
-      "Era inferred from access"
+      "Bombs to open the wall by the Armos room",
+      "Past the Fire Keese room, use the blocks to reach the beams and drop behind the fence. Open the cracked wall and find the token in the Armos room."
     ],
     "es": [
       "Skulltula dorada #43",
       "Atraviesa la boca de la estatua y ve a la siguiente cámara circular.",
       "Vence a los dodongos bebé y a los Armos, y mira la pared.",
-      "Era inferida según el acceso"
+      "Bombas para abrir el muro de la sala del Armos",
+      "Tras la sala de los Keese de fuego, usa los bloques para alcanzar las vigas y baja detrás de la valla. Abre la pared agrietada y busca el símbolo en la sala del Armos."
     ]
   },
   {
@@ -1137,19 +1267,22 @@
       "Skulltula Dourada #44",
       "De adulto, volte ao corredor da parede rachada.",
       "Invoque Pierre com a Canção do Espantalho e use o gancho para subir à saliência.",
-      "Canção do Espantalho, Gancho"
+      "Canção do Espantalho, Gancho",
+      "No começo do corredor, fique abaixo da prateleira alta e toque a canção para chamar Pierre. Atravesse com o gancho e pegue a ficha no patamar."
     ],
     "en": [
       "Gold Skulltula #44",
       "Return as an adult to the passage with the cracked wall.",
       "Call Pierre with the Scarecrow’s Song and Hookshot to the raised ledge.",
-      "Scarecrow’s Song, Hookshot"
+      "Scarecrow’s Song, Hookshot",
+      "Near the start of the corridor, stand below the high ledge and summon Pierre with the song. Hookshot over and collect the token on the ledge."
     ],
     "es": [
       "Skulltula dorada #44",
       "Regresa de adulto al pasillo de la pared agrietada.",
       "Llama a Pierre con la Canción del Espantapájaros y usa el gancho para subir.",
-      "Canción del Espantapájaros, Gancho"
+      "Canción del Espantapájaros, Gancho",
+      "Al inicio del pasillo, ponte bajo la plataforma alta e invoca a Pierre con la canción. Cruza con el gancho y recoge el símbolo en la plataforma."
     ]
   },
   {
@@ -1163,19 +1296,22 @@
       "Skulltula Dourada #45",
       "Atravesse a sala de pedras da Cidade dos Gorons usando bombas.",
       "No fundo, role contra a caixa de madeira perto dos dois baús.",
-      "Bombas · Era estimada pelo acesso"
+      "Bombas · Era estimada pelo acesso",
+      "Depois de passar pelo labirinto de pedras, use os dois baús como referência. Role na caixa ao lado deles, derrote a aranha e pegue a ficha."
     ],
     "en": [
       "Gold Skulltula #45",
       "Bomb through the Goron City boulder room.",
       "At the back, roll into the wooden crate near the two chests.",
-      "Bombs · Era inferred from access"
+      "Bombs · Era inferred from access",
+      "After getting through the rock maze, use the pair of chests as your landmark. Roll into the nearby crate, beat the spider and pick up the token."
     ],
     "es": [
       "Skulltula dorada #45",
       "Despeja con bombas la sala de las rocas de la Ciudad Goron.",
       "Al fondo, rueda contra la caja cerca de los dos cofres.",
-      "Bombas · Era inferida según el acceso"
+      "Bombas · Era inferida según el acceso",
+      "Tras cruzar el laberinto de rocas, usa los dos cofres como referencia. Rueda contra la caja cercana, derrota a la araña y recoge el símbolo."
     ]
   },
   {
@@ -1189,19 +1325,22 @@
       "Skulltula Dourada #46",
       "Da entrada da Cidade dos Gorons, avance para o norte e olhe para trás.",
       "Use o gancho para atingir a aranha no teto.",
-      "Gancho · Era estimada pelo acesso"
+      "Gancho · Era estimada pelo acesso",
+      "No lado norte, volte a câmera em direção à entrada e olhe para o teto. Atire o gancho na aranha e novamente na ficha."
     ],
     "en": [
       "Gold Skulltula #46",
       "From the Goron City entrance, walk north and turn back.",
       "Hookshot the spider overhead.",
-      "Hookshot · Era inferred from access"
+      "Hookshot · Era inferred from access",
+      "On the north side, turn the camera towards the entrance and look at the ceiling. Fire the Hookshot at the spider and then at the token."
     ],
     "es": [
       "Skulltula dorada #46",
       "Desde la entrada de la Ciudad Goron, avanza al norte y date la vuelta.",
       "Apunta con el gancho a la araña del techo.",
-      "Gancho · Era inferida según el acceso"
+      "Gancho · Era inferida según el acceso",
+      "En el lado norte, gira la cámara hacia la entrada y mira al techo. Dispara el gancho contra la araña y luego contra el símbolo."
     ]
   },
   {
@@ -1215,19 +1354,22 @@
       "Skulltula Dourada #47",
       "No topo da montanha, entre na cratera à direita da caverna da fada.",
       "Quebre as caixas do lado esquerdo.",
-      "Cuidado com o calor da cratera · Era estimada pelo acesso"
+      "Cuidado com o calor da cratera · Era estimada pelo acesso",
+      "Assim que entrar pelo cume, fique perto da saída e quebre as duas caixas à esquerda. Pegue a ficha antes que o calor obrigue você a sair."
     ],
     "en": [
       "Gold Skulltula #47",
       "At the summit, enter the crater opening to the right of the fairy cave.",
       "Break the crates on the left.",
-      "Mind the crater heat · Era inferred from access"
+      "Mind the crater heat · Era inferred from access",
+      "Entering from the summit, stay close to the exit and break the two crates on the left. Collect the token before the heat forces you out."
     ],
     "es": [
       "Skulltula dorada #47",
       "En la cima, entra en el cráter por la abertura a la derecha de la cueva del hada.",
       "Rompe las cajas que quedan a la izquierda.",
-      "Atención al calor del cráter · Era inferida según el acceso"
+      "Atención al calor del cráter · Era inferida según el acceso",
+      "Al entrar desde la cumbre, quédate cerca de la salida y rompe las dos cajas a la izquierda. Recoge el símbolo antes de que el calor te obligue a salir."
     ]
   },
   {
@@ -1241,19 +1383,22 @@
       "Skulltula Dourada #48",
       "Ache a terra fofa perto da entrada do Templo do Fogo.",
       "Como criança, solte um inseto no monte.",
-      "Inseto em frasco · Era estimada pelo acesso"
+      "Inseto em frasco · Era estimada pelo acesso",
+      "A área de terra ao lado da entrada do Templo do Fogo é o alvo. Com Link criança, solte um inseto, derrote a dourada e pegue a ficha sem se demorar no calor."
     ],
     "en": [
       "Gold Skulltula #48",
       "Find the soft soil near the Fire Temple entrance.",
       "Release a bug on the mound as child Link.",
-      "Bottled bug · Era inferred from access"
+      "Bottled bug · Era inferred from access",
+      "Aim for the soft patch by the Fire Temple entrance. As child Link, release the bug, defeat the spider and grab the token before lingering in the heat."
     ],
     "es": [
       "Skulltula dorada #48",
       "Busca la tierra blanda cerca de la entrada del Templo del Fuego.",
       "De niño, suelta un insecto sobre el montículo.",
-      "Insecto embotellado · Era inferida según el acceso"
+      "Insecto embotellado · Era inferida según el acceso",
+      "Busca el bancal junto a la entrada del Templo del Fuego. Con Link niño, suelta el insecto, derrota a la araña y recoge el símbolo sin demorarte con el calor."
     ]
   },
   {
@@ -1267,19 +1412,22 @@
       "Skulltula Dourada #49",
       "Localize o vendedor de feijões mágicos no rio Zora.",
       "Solte um inseto na terra fofa perto dele.",
-      "Inseto em frasco · Era estimada pelo acesso"
+      "Inseto em frasco · Era estimada pelo acesso",
+      "O canteiro fica ao lado do vendedor, perto da grade. Solte o inseto sobre a terra macia e termine a coleta antes de subir o rio."
     ],
     "en": [
       "Gold Skulltula #49",
       "Find the Magic Bean seller on Zora’s River.",
       "Let a bug out over the soft soil by him.",
-      "Bottled bug · Era inferred from access"
+      "Bottled bug · Era inferred from access",
+      "The patch lies beside the seller near the gate. Release the bug over the soft soil and collect the token before continuing upriver."
     ],
     "es": [
       "Skulltula dorada #49",
       "Busca al vendedor de judías mágicas en el río Zora.",
       "Suelta un insecto sobre la tierra blanda que tiene al lado.",
-      "Insecto embotellado · Era inferida según el acceso"
+      "Insecto embotellado · Era inferida según el acceso",
+      "El bancal está junto al vendedor, cerca de la verja. Suelta el insecto sobre la tierra blanda y recoge el símbolo antes de remontar el río."
     ]
   },
   {
@@ -1294,19 +1442,22 @@
       "Skulltula Dourada #50",
       "À noite, vá até o final do rio.",
       "Mire com o bumerangue na lateral da plataforma.",
-      "Bumerangue · À noite · Era estimada pelo acesso"
+      "Bumerangue · À noite · Era estimada pelo acesso",
+      "No fim da subida, observe a face vertical da plataforma. Use o bumerangue para derrubar a aranha e depois recuperar a ficha."
     ],
     "en": [
       "Gold Skulltula #50",
       "Go to the far end of the river after dark.",
       "Aim the boomerang at the platform’s side.",
-      "Boomerang · At night · Era inferred from access"
+      "Boomerang · At night · Era inferred from access",
+      "At the top of the route, inspect the platform’s vertical face. Knock down the spider with the boomerang and then retrieve the token with it."
     ],
     "es": [
       "Skulltula dorada #50",
       "Ve al final del río de noche.",
       "Apunta con el bumerán al lateral de la plataforma.",
-      "Bumerán · De noche · Era inferida según el acceso"
+      "Bumerán · De noche · Era inferida según el acceso",
+      "Al final de la subida, mira la cara vertical de la plataforma. Derriba a la araña con el bumerán y después recupera el símbolo con él."
     ]
   },
   {
@@ -1321,19 +1472,22 @@
       "Skulltula Dourada #51",
       "À noite, procure a parte alta do paredão perto do trecho baixo do rio.",
       "Use o gancho mirando de baixo para cima.",
-      "Gancho · À noite · Era estimada pelo acesso"
+      "Gancho · À noite · Era estimada pelo acesso",
+      "Suba pelas trepadeiras junto à água até o platô das grutas. Da borda do platô, mire no alto do paredão e puxe a ficha com o gancho."
     ],
     "en": [
       "Gold Skulltula #51",
       "After dark, look high up the cliff near the lower river.",
       "Aim the Hookshot up at the spider.",
-      "Hookshot · At night · Era inferred from access"
+      "Hookshot · At night · Era inferred from access",
+      "Climb the vines by the water to the grotto plateau. From its edge, aim high up the cliff and pull the token back with the Hookshot."
     ],
     "es": [
       "Skulltula dorada #51",
       "De noche, mira lo alto del risco cerca del tramo bajo del río.",
       "Apunta hacia arriba con el gancho.",
-      "Gancho · De noche · Era inferida según el acceso"
+      "Gancho · De noche · Era inferida según el acceso",
+      "Trepa por las enredaderas junto al agua hasta la meseta de las grutas. Desde el borde, apunta a lo alto de la roca y atrae el símbolo con el gancho."
     ]
   },
   {
@@ -1348,19 +1502,22 @@
       "Skulltula Dourada #52",
       "Vá à nascente do rio, perto da entrada do Domínio Zora, à noite.",
       "Observe o alto das pedras e use o gancho.",
-      "Gancho · À noite · Era estimada pelo acesso"
+      "Gancho · À noite · Era estimada pelo acesso",
+      "Pare na última ponte antes da cachoeira. Olhe para o paredão acima da ponte e use o gancho também na ficha."
     ],
     "en": [
       "Gold Skulltula #52",
       "Visit the river source by the Domain entrance at night.",
       "Search the high rocks with your Hookshot ready.",
-      "Hookshot · At night · Era inferred from access"
+      "Hookshot · At night · Era inferred from access",
+      "Stand on the last bridge before the waterfall. Look at the cliff directly above the bridge and use the Hookshot again to reel in the token."
     ],
     "es": [
       "Skulltula dorada #52",
       "Ve al nacimiento del río, cerca de la entrada de la Región de los Zora, de noche.",
       "Mira arriba en las rocas y usa el gancho.",
-      "Gancho · De noche · Era inferida según el acceso"
+      "Gancho · De noche · Era inferida según el acceso",
+      "Ponte en el último puente antes de la cascada. Mira al paredón encima del puente y vuelve a usar el gancho para atraer el símbolo."
     ]
   },
   {
@@ -1374,45 +1531,52 @@
       "Skulltula Dourada #53",
       "Quando o Domínio Zora estiver congelado, vá à sala do trono.",
       "Mire o gancho na parte alta da parede próxima.",
-      "Gancho · Era estimada pelo acesso"
+      "Gancho · À noite",
+      "Passe pelo corredor do andar do rei até a galeria do antigo jogo de mergulho. Olhe à esquerda, para a coluna no alto da cascata congelada. Puxe a ficha com o gancho."
     ],
     "en": [
       "Gold Skulltula #53",
       "Visit the throne room once Zora’s Domain is frozen.",
       "Hookshot the spider high up nearby.",
-      "Hookshot · Era inferred from access"
+      "Hookshot · At night",
+      "Take the passage from the king’s floor to the former diving gallery. Look left to the column above the frozen waterfall and reel in the token with the Hookshot."
     ],
     "es": [
       "Skulltula dorada #53",
       "Ve a la sala del trono cuando se congele la Región de los Zora.",
       "Usa el gancho contra la araña que está cerca, en alto.",
-      "Gancho · Era inferida según el acceso"
-    ]
+      "Gancho · De noche",
+      "Ve por el corredor del piso del rey hasta la galería del antiguo juego de buceo. Mira a la izquierda hacia la columna sobre la cascada helada y atrae el símbolo con el gancho."
+    ],
+    "night": true
   },
   {
     "id": "gs-054",
     "category": "skulltula",
     "area": "Zora's Fountain",
-    "era": "both",
+    "era": "child",
     "source": "https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2#gold-skulltula-54",
-    "ageInferred": true,
+    "ageInferred": false,
     "pt": [
       "Skulltula Dourada #54",
       "Caminhe até a extremidade sul da Fonte Zora.",
       "Role contra a árvore fina para fazer cair a aranha.",
-      "Era estimada pelo acesso"
+      "Link criança",
+      "Da tigela diante de Jabu-Jabu, siga a margem de terra para a direita. Role contra o pinheiro no canto sudeste, perto da parede da fonte da fada, e pegue a ficha da aranha."
     ],
     "en": [
       "Gold Skulltula #54",
       "Walk to the south end of Zora’s Fountain.",
       "Roll into the thin tree to dislodge the spider.",
-      "Era inferred from access"
+      "Child Link",
+      "From the offering bowl in front of Jabu-Jabu, follow the shore to the right. Roll into the pine in the south-east corner by the fairy fountain wall and collect the spider’s token."
     ],
     "es": [
       "Skulltula dorada #54",
       "Ve al extremo sur de la Fuente de los Zora.",
       "Rueda contra el árbol delgado para tirar a la araña.",
-      "Era inferida según el acceso"
+      "Link niño",
+      "Desde el recipiente frente a Jabu-Jabu, sigue la orilla hacia la derecha. Rueda contra el pino del sureste junto al muro de la fuente del hada y recoge el símbolo."
     ]
   },
   {
@@ -1427,19 +1591,22 @@
       "Skulltula Dourada #55",
       "Visite as ruínas ao sul de Jabu-Jabu à noite.",
       "Suba nelas e mire o bumerangue na aranha do paredão.",
-      "Bumerangue · À noite · Era estimada pelo acesso"
+      "Bumerangue · À noite · Era estimada pelo acesso",
+      "Use o arco de pedra parcialmente submerso como plataforma. De cima do arco, mire para o paredão de trepadeiras e recupere a ficha com o bumerangue."
     ],
     "en": [
       "Gold Skulltula #55",
       "Visit the ruins south of Jabu-Jabu after dark.",
       "Climb the ruins and aim the boomerang at the cliff spider.",
-      "Boomerang · At night · Era inferred from access"
+      "Boomerang · At night · Era inferred from access",
+      "Use the partly submerged stone arch as a platform. From the top, aim at the vine-covered cliff and retrieve the token with the boomerang."
     ],
     "es": [
       "Skulltula dorada #55",
       "Ve a las ruinas al sur de Jabu-Jabu de noche.",
       "Sube y apunta con el bumerán a la araña del risco.",
-      "Bumerán · De noche · Era inferida según el acceso"
+      "Bumerán · De noche · Era inferida según el acceso",
+      "Usa el arco de piedra semisumergido como plataforma. Desde arriba, apunta al muro con enredaderas y recupera el símbolo con el bumerán."
     ]
   },
   {
@@ -1453,20 +1620,24 @@
       "Skulltula Dourada #56",
       "No fundo da Fonte Zora, erga a pedra gigante com as Manoplas de Prata.",
       "Suba pelo caminho e use a Lente da Verdade para ver as aranhas invisíveis até chegar à dourada.",
-      "Manoplas de Prata, Lente da Verdade · Era estimada pelo acesso"
+      "Luvas de Prata e Gancho · À noite · Lente da Verdade ajuda na caverna",
+      "Atravesse a caverna do extremo sudeste, evitando as aranhas invisíveis, e suba pelas trepadeiras até a saliência externa. À noite, olhe acima da boca da caverna e recupere a ficha com o gancho."
     ],
     "en": [
       "Gold Skulltula #56",
       "Lift the huge boulder at the back of Zora’s Fountain with the Silver Gauntlets.",
       "Use the Lens of Truth to spot invisible spiders on the climb to the gold one.",
-      "Silver Gauntlets, Lens of Truth · Era inferred from access"
+      "Silver Gauntlets and Hookshot · At night · Lens of Truth helps in the cave",
+      "Go through the cave at the south-east end, avoiding the invisible spiders, and climb the vines to the outside ledge. At night, look just above the cave mouth and use the Hookshot to get the token."
     ],
     "es": [
       "Skulltula dorada #56",
       "Levanta la roca enorme al fondo de la Fuente de los Zora con los guantes de plata.",
       "Usa la Lupa de la Verdad para ver las arañas invisibles durante la subida hasta la dorada.",
-      "Guantes de plata, Lupa de la Verdad · Era inferida según el acceso"
-    ]
+      "Guanteletes de Plata y gancho · De noche · La lente de la verdad ayuda en la cueva",
+      "Cruza la cueva del extremo sureste, evita las arañas invisibles y trepa por las enredaderas al saliente exterior. De noche, mira sobre la boca de la cueva y usa el gancho para recoger el símbolo."
+    ],
+    "night": true
   },
   {
     "id": "gs-057",
@@ -1479,19 +1650,22 @@
       "Skulltula Dourada #57",
       "No B1, ache o botão que eleva a água na rota de Ruto.",
       "Suba pelas trepadeiras até a plataforma à esquerda.",
-      "Era estimada pelo acesso"
+      "Era estimada pelo acesso",
+      "Deixe Ruto no interruptor para manter a água alta. Nade até as trepadeiras e suba ao nicho acima da borda dos três potes. Derrote a aranha e recolha a ficha."
     ],
     "en": [
       "Gold Skulltula #57",
       "On B1, find the water-level switch along Ruto’s route.",
       "Climb the vines to the platform on the left.",
-      "Era inferred from access"
+      "Era inferred from access",
+      "Leave Ruto on the switch to keep the water up. Swim to the vines and climb to the recess above the ledge with three pots. Defeat the spider and collect the token."
     ],
     "es": [
       "Skulltula dorada #57",
       "En el sótano 1, busca el interruptor que sube el agua en la ruta de Ruto.",
       "Trepa por las enredaderas hasta la plataforma izquierda.",
-      "Era inferida según el acceso"
+      "Era inferida según el acceso",
+      "Deja a Ruto en el interruptor para mantener el agua elevada. Nada hasta las enredaderas y sube al hueco sobre el saliente de las tres vasijas. Derrota a la araña y recoge el símbolo."
     ]
   },
   {
@@ -1505,19 +1679,22 @@
       "Skulltula Dourada #58",
       "Vá ao B1 pela sala onde Ruto cai.",
       "Encontre uma saliência perto da parede norte e use o bumerangue.",
-      "Bumerangue · Era estimada pelo acesso"
+      "Bumerangue · Era estimada pelo acesso",
+      "Quando o tentáculo verde sair, caia pelo buraco que ele bloqueava. A dourada desta ficha é a mais baixa das duas. Mire o bumerangue manualmente se a mira automática não travar."
     ],
     "en": [
       "Gold Skulltula #58",
       "Reach B1 through the room where Ruto falls.",
       "Find a ledge near the north wall and retrieve the token with the boomerang.",
-      "Boomerang · Era inferred from access"
+      "Boomerang · Era inferred from access",
+      "When the green tentacle retracts, drop through the hole it covered. This is the lower of the two spiders. Aim the boomerang manually if the lock-on does not work."
     ],
     "es": [
       "Skulltula dorada #58",
       "Llega al sótano 1 por la sala donde cae Ruto.",
       "Busca una cornisa cerca de la pared norte y recoge la ficha con el bumerán.",
-      "Bumerán · Era inferida según el acceso"
+      "Bumerán · Era inferida según el acceso",
+      "Cuando se retire el tentáculo verde, baja por el agujero que tapaba. Esta araña es la más baja de las dos. Apunta el bumerán de forma manual si la fijación de blanco falla."
     ]
   },
   {
@@ -1531,19 +1708,22 @@
       "Skulltula Dourada #59",
       "Na mesma sala em que Ruto cai, ache o túnel a noroeste.",
       "Use o bumerangue mirando no teto do túnel.",
-      "Bumerangue · Era estimada pelo acesso"
+      "Bumerangue · Era estimada pelo acesso",
+      "No mesmo B1 acessível pelo buraco do tentáculo verde, olhe para a parte alta do túnel noroeste. Mire manualmente e lance de novo para trazer a ficha."
     ],
     "en": [
       "Gold Skulltula #59",
       "In the room where Ruto falls, locate the north-west tunnel.",
       "Aim the boomerang at its ceiling.",
-      "Boomerang · Era inferred from access"
+      "Boomerang · Era inferred from access",
+      "In the same B1 section reached through the green tentacle’s hole, look up in the north-west tunnel. Aim manually and throw again to bring the token back."
     ],
     "es": [
       "Skulltula dorada #59",
       "En la sala donde cae Ruto, localiza el túnel del noroeste.",
       "Apunta con el bumerán hacia su techo.",
-      "Bumerán · Era inferida según el acceso"
+      "Bumerán · Era inferida según el acceso",
+      "En la misma zona de B1 a la que se llega por el agujero del tentáculo verde, mira arriba en el túnel noroeste. Apunta a mano y vuelve a lanzar para atraer el símbolo."
     ]
   },
   {
@@ -1557,19 +1737,22 @@
       "Skulltula Dourada #60",
       "No caminho do chefe, procure o pilar alto com trepadeiras.",
       "Use o bumerangue ou acerte a aranha com o estilingue e suba.",
-      "Bumerangue ou estilingue · Era estimada pelo acesso"
+      "Bumerangue ou estilingue · Era estimada pelo acesso",
+      "Na rota de Barinade, procure a coluna de trepadeiras que leva ao interruptor de cristal. Se usar o estilingue, escale a coluna depois de atirar para alcançar a ficha."
     ],
     "en": [
       "Gold Skulltula #60",
       "On the boss route, find the tall vine-covered pillar.",
       "Use the boomerang, or shoot the spider with the slingshot and climb up.",
-      "Boomerang or slingshot · Era inferred from access"
+      "Boomerang or slingshot · Era inferred from access",
+      "On the way to Barinade, find the vine pillar leading towards the crystal switch. If using the slingshot, climb after shooting to reach the token."
     ],
     "es": [
       "Skulltula dorada #60",
       "De camino al jefe, busca la columna alta cubierta de enredaderas.",
       "Usa el bumerán o dispara con el tirachinas y sube.",
-      "Bumerán o tirachinas · Era inferida según el acceso"
+      "Bumerán o tirachinas · Era inferida según el acceso",
+      "De camino a Barinade, busca la columna con enredaderas que lleva al interruptor de cristal. Si usas el tirachinas, trepa después del disparo para alcanzar el símbolo."
     ]
   },
   {
@@ -1584,19 +1767,22 @@
       "Skulltula Dourada #61",
       "Saia da cidade para os arredores do castelo na era adulta e mantenha-se à direita.",
       "À noite, use o gancho na aranha no alto das ruínas.",
-      "Gancho · À noite · Era estimada pelo acesso"
+      "Gancho · À noite · Era estimada pelo acesso",
+      "Da transição para as ruínas do castelo na era adulta, encoste no lado direito e olhe para cima. Dispare o gancho na dourada e depois na ficha."
     ],
     "en": [
       "Gold Skulltula #61",
       "From Castle Town in the adult era, enter the castle grounds and keep right.",
       "At night, Hookshot the spider on the ruins above.",
-      "Hookshot · At night · Era inferred from access"
+      "Hookshot · At night · Era inferred from access",
+      "After entering the adult-era castle ruins, keep right and look upwards. Fire the Hookshot at the spider and then at the token."
     ],
     "es": [
       "Skulltula dorada #61",
       "Desde la ciudad en la era adulta, entra en los terrenos del castillo y ve a la derecha.",
       "De noche, usa el gancho contra la araña en lo alto de las ruinas.",
-      "Gancho · De noche · Era inferida según el acceso"
+      "Gancho · De noche · Era inferida según el acceso",
+      "Al entrar en las ruinas del castillo en la era adulta, mantente a la derecha y mira hacia arriba. Dispara el gancho a la araña y después al símbolo."
     ]
   },
   {
@@ -1610,19 +1796,22 @@
       "Skulltula Dourada #62",
       "Atravesse o labirinto do Prado Sagrado até o trecho alto.",
       "Mire o gancho na parede do lado direito.",
-      "Gancho · Era estimada pelo acesso"
+      "Gancho · Era estimada pelo acesso",
+      "Ao chegar ao trecho alto do labirinto, vire para a parede da direita. Use o gancho para derrotar e recuperar a ficha do mesmo ponto."
     ],
     "en": [
       "Gold Skulltula #62",
       "Follow the maze in the Sacred Forest Meadow to its upper end.",
       "Aim the Hookshot at the wall on the right.",
-      "Hookshot · Era inferred from access"
+      "Hookshot · Era inferred from access",
+      "At the upper end of the maze, face the right-hand wall. Defeat the spider and retrieve the token with the Hookshot from the same spot."
     ],
     "es": [
       "Skulltula dorada #62",
       "Recorre el laberinto de la Pradera Sagrada hasta la parte alta.",
       "Apunta con el gancho a la pared derecha.",
-      "Gancho · Era inferida según el acceso"
+      "Gancho · Era inferida según el acceso",
+      "Al llegar a la parte alta del laberinto, mira la pared derecha. Derrota a la araña y recupera el símbolo con el gancho desde el mismo lugar."
     ]
   },
   {
@@ -1636,19 +1825,22 @@
       "Skulltula Dourada #63",
       "Logo na entrada do Templo da Floresta, procure as trepadeiras à direita.",
       "Use o gancho olhando para o topo.",
-      "Gancho · Era estimada pelo acesso"
+      "Gancho · Era estimada pelo acesso",
+      "Passe pelos Wolfos da primeira sala. Use as trepadeiras da direita até o galho próximo ao baú da Chave Pequena, de onde dá para mirar o gancho e pegar a ficha."
     ],
     "en": [
       "Gold Skulltula #63",
       "At the Forest Temple entrance, check the vines on the right.",
       "Point the Hookshot above them.",
-      "Hookshot · Era inferred from access"
+      "Hookshot · Era inferred from access",
+      "Clear the Wolfos in the first room. Climb the vines on the right to the branch near the Small Key chest, where you can aim and collect the token with the Hookshot."
     ],
     "es": [
       "Skulltula dorada #63",
       "En la entrada del Templo del Bosque, mira las enredaderas de la derecha.",
       "Apunta arriba con el gancho.",
-      "Gancho · Era inferida según el acceso"
+      "Gancho · Era inferida según el acceso",
+      "Supera a los Wolfos de la primera sala. Trepa por las enredaderas de la derecha a la rama junto al cofre de la llave pequeña. Usa el gancho para recoger el símbolo."
     ]
   },
   {
@@ -1662,19 +1854,22 @@
       "Skulltula Dourada #64",
       "Entre no salão central do primeiro andar do templo.",
       "Use o gancho na aranha na parede do fundo.",
-      "Gancho · Era estimada pelo acesso"
+      "Gancho · Era estimada pelo acesso",
+      "Na sala das quatro tochas e do elevador, atravesse e suba a escada em frente. A dourada fica alta à direita da porta. Puxe a ficha com outro disparo."
     ],
     "en": [
       "Gold Skulltula #64",
       "Enter the temple’s main chamber on 1F.",
       "Use the Hookshot on the far wall.",
-      "Hookshot · Era inferred from access"
+      "Hookshot · Era inferred from access",
+      "Cross the four-torch elevator hall and climb the stairs opposite. The gold spider is high to the right of the door. Fire again to reel in the token."
     ],
     "es": [
       "Skulltula dorada #64",
       "Entra en la sala central de la planta baja del templo.",
       "Usa el gancho en la pared del fondo.",
-      "Gancho · Era inferida según el acceso"
+      "Gancho · Era inferida según el acceso",
+      "Cruza el vestíbulo de las cuatro antorchas y el ascensor y sube la escalera de enfrente. La dorada está arriba a la derecha de la puerta. Vuelve a disparar para recoger el símbolo."
     ]
   },
   {
@@ -1688,19 +1883,22 @@
       "Skulltula Dourada #65",
       "Depois da chave do chefe, desça ao primeiro andar para sair numa saliência no lado oeste.",
       "Contorne a quina e mire o gancho na parede sul.",
-      "Gancho · Chave do chefe · Era estimada pelo acesso"
+      "Gancho · Chave do chefe · Era estimada pelo acesso",
+      "Do buraco da sala da Chave do Chefe, avance pela sala da água até a passarela do pátio oeste. Perto da porta, desça para a pedra coberta de musgo e mire na parede alta."
     ],
     "en": [
       "Gold Skulltula #65",
       "After the Boss Key, drop back to 1F and step out onto the western ledge.",
       "Follow it round the corner and Hookshot the south wall.",
-      "Hookshot · Boss Key · Era inferred from access"
+      "Hookshot · Boss Key · Era inferred from access",
+      "From the Boss Key room’s hole, pass through the water room to the west courtyard walkway. Near the door, drop to the mossy platform and aim high on the wall."
     ],
     "es": [
       "Skulltula dorada #65",
       "Tras la Llave del Jefe, baja a la planta baja y sal por la cornisa oeste.",
       "Rodea la esquina y usa el gancho en la pared sur.",
-      "Gancho · Llave del jefe · Era inferida según el acceso"
+      "Gancho · Llave del jefe · Era inferida según el acceso",
+      "Desde el agujero de la sala de la llave del jefe, pasa por la zona de agua a la pasarela del patio oeste. Junto a la puerta, baja a la plataforma con musgo y apunta a lo alto de la pared."
     ]
   },
   {
@@ -1714,19 +1912,22 @@
       "Skulltula Dourada #66",
       "No corredor de piso quadriculado do primeiro andar, saia pela porta direita.",
       "Toque a Canção do Espantalho olhando para cima e use Pierre para alcançar a saliência.",
-      "Canção do Espantalho · Gancho · Era estimada pelo acesso"
+      "Canção do Espantalho · Gancho · Era estimada pelo acesso",
+      "Procure o patamar abaixo da varanda sobre a porta de vidro colorido. Chame Pierre ali, suba com o gancho e recolha a ficha na varanda."
     ],
     "en": [
       "Gold Skulltula #66",
       "Leave the chequered 1F corridor by the right door.",
       "Play the Scarecrow’s Song and use Pierre to reach the ledge above.",
-      "Scarecrow’s Song · Hookshot · Era inferred from access"
+      "Scarecrow’s Song · Hookshot · Era inferred from access",
+      "Find the landing below the balcony over the stained-glass door. Call Pierre there, Hookshot up and collect the token on the balcony."
     ],
     "es": [
       "Skulltula dorada #66",
       "Sal del pasillo ajedrezado de la planta baja por la puerta derecha.",
       "Toca la Canción del Espantapájaros y usa a Pierre para alcanzar la cornisa.",
-      "Canción del Espantapájaros · Gancho · Era inferida según el acceso"
+      "Canción del Espantapájaros · Gancho · Era inferida según el acceso",
+      "Busca el rellano bajo el balcón de la puerta con vidriera. Llama a Pierre allí, sube con el gancho y recoge el símbolo en el balcón."
     ]
   },
   {
@@ -1740,19 +1941,22 @@
       "Skulltula Dourada #67",
       "Entre na última sala antes do chefe.",
       "Gire o pilar até abrir o nicho mais ao sul.",
-      "Era estimada pelo acesso"
+      "Era estimada pelo acesso",
+      "Com as quatro irmãs Poe derrotadas, desça pelo elevador central. No porão, explore o nicho sul e use o gancho se a dourada estiver alta na parede."
     ],
     "en": [
       "Gold Skulltula #67",
       "Enter the final room before the boss.",
       "Rotate the pillar to open the southernmost recess.",
-      "Era inferred from access"
+      "Era inferred from access",
+      "With all four Poe Sisters defeated, take the central lift down. In the basement, search the southern alcove and use the Hookshot if the spider is high on the wall."
     ],
     "es": [
       "Skulltula dorada #67",
       "Entra en la última sala antes del jefe.",
       "Gira la columna hasta abrir el nicho más al sur.",
-      "Era inferida según el acceso"
+      "Era inferida según el acceso",
+      "Tras derrotar a las cuatro hermanas Poe, baja por el ascensor central. En el sótano, busca el hueco del sur y usa el gancho si la araña está alta en la pared."
     ]
   },
   {
@@ -1766,19 +1970,22 @@
       "Skulltula Dourada #68",
       "Na sala grande de lava do primeiro andar, vá para o norte.",
       "Toque a Canção do Tempo para abrir o acesso nordeste e desvie dos ladrilhos voadores.",
-      "Canção do Tempo · Era estimada pelo acesso"
+      "Canção do Tempo · Era estimada pelo acesso",
+      "Toque a canção na laje gravada diante do bloco. Suba até a porta, proteja-se das lajotas que voam, derrote o Like Like e pegue a ficha na parede da sala."
     ],
     "en": [
       "Gold Skulltula #68",
       "In the large lava chamber on 1F, move north.",
       "Play the Song of Time to open the north-east passage and dodge the flying tiles inside.",
-      "Song of Time · Era inferred from access"
+      "Song of Time · Era inferred from access",
+      "Play the song on the engraved slab facing the block. Climb to the door, guard against flying floor tiles, defeat the Like Like and collect the token from the room wall."
     ],
     "es": [
       "Skulltula dorada #68",
       "En la gran cámara de lava de la planta baja, ve al norte.",
       "Toca la Canción del Tiempo para abrir el paso noreste y esquiva las baldosas voladoras.",
-      "Canción del Tiempo · Era inferida según el acceso"
+      "Canción del Tiempo · Era inferida según el acceso",
+      "Toca la canción sobre la losa grabada frente al bloque. Sube a la puerta, protégete de las baldosas voladoras, derrota al Like Like y recoge el símbolo de la pared."
     ]
   },
   {
@@ -1792,19 +1999,22 @@
       "Skulltula Dourada #69",
       "Na sala das pedras rolantes do terceiro andar, vá à parede nordeste.",
       "Abra o nicho com uma bomba.",
-      "Bombas · Era estimada pelo acesso"
+      "Bombas · Era estimada pelo acesso",
+      "Siga a parede externa do labirinto até perto de uma cela Goron. Coloque a bomba contra a parte rachada. Entre no túnel e pegue a ficha depois de derrotar a aranha."
     ],
     "en": [
       "Gold Skulltula #69",
       "In the rolling-boulder room on 3F, find the north-east wall.",
       "Bomb it to open the recess.",
-      "Bombs · Era inferred from access"
+      "Bombs · Era inferred from access",
+      "Follow the maze’s outer wall to a Goron cell. Set a bomb against the cracked stretch. Enter the tunnel, defeat the spider and get the token."
     ],
     "es": [
       "Skulltula dorada #69",
       "En la sala de rocas rodantes de la tercera planta, busca la pared noreste.",
       "Usa una bomba para abrir el hueco.",
-      "Bombas · Era inferida según el acceso"
+      "Bombas · Era inferida según el acceso",
+      "Sigue el muro exterior del laberinto hasta una celda goron. Coloca una bomba contra la grieta. Entra en el túnel, derrota a la araña y recoge el símbolo."
     ]
   },
   {
@@ -1818,19 +2028,22 @@
       "Skulltula Dourada #70",
       "Na sala das pedras rolantes, procure o ponto onde Navi indica Pierre.",
       "Toque a Canção do Espantalho, suba com o gancho, pegue o elevador e escale as trepadeiras.",
-      "Canção do Espantalho, Gancho · Era estimada pelo acesso"
+      "Canção do Espantalho, Gancho · Era estimada pelo acesso",
+      "Volte ao labirinto pela saída superior da sala da parede de fogo. Chame Pierre a partir da plataforma, use o alvo do elevador e escale a grade para alcançar a ficha."
     ],
     "en": [
       "Gold Skulltula #70",
       "In the boulder room, look for the spot where Navi indicates Pierre.",
       "Play the Scarecrow’s Song, Hookshot up, ride the lift and climb the vines.",
-      "Scarecrow’s Song, Hookshot · Era inferred from access"
+      "Scarecrow’s Song, Hookshot · Era inferred from access",
+      "Return to the maze via the upper door of the fire-wall room. Call Pierre from the platform, use the lift target and climb the grate to reach the token."
     ],
     "es": [
       "Skulltula dorada #70",
       "En la sala de rocas, busca el lugar donde Navi indica a Pierre.",
       "Toca la Canción del Espantapájaros, sube con el gancho, toma el ascensor y trepa por las enredaderas.",
-      "Canción del Espantapájaros, Gancho · Era inferida según el acceso"
+      "Canción del Espantapájaros, Gancho · Era inferida según el acceso",
+      "Regresa al laberinto por la puerta superior de la sala del muro de fuego. Llama a Pierre desde la plataforma, usa el blanco del ascensor y trepa por la rejilla para alcanzar el símbolo."
     ]
   },
   {
@@ -1844,19 +2057,22 @@
       "Skulltula Dourada #71",
       "Suba ao quinto andar, à sala do Martelo Megaton.",
       "Examine as paredes e use o gancho.",
-      "Gancho · Era estimada pelo acesso"
+      "Gancho · Era estimada pelo acesso",
+      "No 5F, use como referência a sala superior com lava e baús. Ao entrar, olhe para a parede do lado direito e dispare o gancho para puxar a ficha."
     ],
     "en": [
       "Gold Skulltula #71",
       "Climb to the Megaton Hammer room on 5F.",
       "Look along the walls and use the Hookshot.",
-      "Hookshot · Era inferred from access"
+      "Hookshot · Era inferred from access",
+      "On 5F, use the upper lava room with chests as your landmark. Upon entry, check the right-hand wall and fire the Hookshot to reel in the token."
     ],
     "es": [
       "Skulltula dorada #71",
       "Sube a la quinta planta, a la sala del Martillo Megatón.",
       "Mira las paredes y usa el gancho.",
-      "Gancho · Era inferida según el acceso"
+      "Gancho · Era inferida según el acceso",
+      "En 5F, usa como referencia la sala superior con lava y cofres. Al entrar, mira la pared derecha y dispara el gancho para atraer el símbolo."
     ]
   },
   {
@@ -1870,19 +2086,22 @@
       "Skulltula Dourada #72",
       "Volte ao primeiro andar e abra o caminho para a sala noroeste com o martelo.",
       "Desvie dos ladrilhos e vença o Like Like para alcançar a aranha.",
-      "Martelo Megaton · Era estimada pelo acesso"
+      "Martelo Megaton · Era estimada pelo acesso",
+      "No corredor da entrada, quebre com o martelo os blocos que tapam a porta da rota da Chave do Chefe. Passe pela sala das lajotas, derrote o Like Like e recolha a ficha."
     ],
     "en": [
       "Gold Skulltula #72",
       "Return to 1F and use the hammer to open the north-west room.",
       "Dodge the tiles and defeat the Like Like to reach the spider.",
-      "Megaton Hammer · Era inferred from access"
+      "Megaton Hammer · Era inferred from access",
+      "In the entrance hall, smash the blocks barring the Boss Key route. Get past the flying tiles, defeat the Like Like and collect the token."
     ],
     "es": [
       "Skulltula dorada #72",
       "Vuelve a la planta baja y abre con el martillo la sala noroeste.",
       "Esquiva las baldosas y vence al Like Like para llegar a la araña.",
-      "Martillo Megatón · Era inferida según el acceso"
+      "Martillo Megatón · Era inferida según el acceso",
+      "En el vestíbulo, rompe con el martillo los bloques que tapan la ruta de la llave del jefe. Esquiva las baldosas, derrota al Like Like y recoge el símbolo."
     ]
   },
   {
@@ -1896,19 +2115,22 @@
       "Skulltula Dourada #73",
       "Ache a sala em que uma lâmina gira pela caverna.",
       "Mire o gancho na aranha da parede.",
-      "Gancho · Era estimada pelo acesso"
+      "Gancho · Era estimada pelo acesso",
+      "Na câmara redonda, encontre o canto de estalagmites onde há uma rupia prateada. Olhe acima do gelo e use o gancho para derrubar e puxar a ficha."
     ],
     "en": [
       "Gold Skulltula #73",
       "Find the cavern chamber where the blade spins.",
       "Aim the Hookshot at the spider on the wall.",
-      "Hookshot · Era inferred from access"
+      "Hookshot · Era inferred from access",
+      "In the round chamber, find the stalagmite corner with a Silver Rupee. Look up above the ice and use the Hookshot to hit the spider and retrieve the token."
     ],
     "es": [
       "Skulltula dorada #73",
       "Busca la sala de la cuchilla giratoria.",
       "Apunta con el gancho a la araña en la pared.",
-      "Gancho · Era inferida según el acceso"
+      "Gancho · Era inferida según el acceso",
+      "En la sala circular, busca el rincón de estalagmitas con una rupia plateada. Mira sobre el hielo y usa el gancho para derribar a la araña y atraer el símbolo."
     ]
   },
   {
@@ -1922,19 +2144,22 @@
       "Skulltula Dourada #74",
       "Siga a passagem leste da caverna até o fim.",
       "Use o gancho na parede do fundo.",
-      "Gancho · Era estimada pelo acesso"
+      "Gancho e Fogo Azul em um frasco",
+      "Encha um frasco com Fogo Azul e volte à sala da lâmina. Derreta o gelo da passagem leste e atravesse o corredor até a sala da bússola. Mire alto no fundo, junto ao gelo vermelho."
     ],
     "en": [
       "Gold Skulltula #74",
       "Follow the east passage all the way.",
       "Use the Hookshot on the far wall.",
-      "Hookshot · Era inferred from access"
+      "Hookshot and Blue Fire in a bottle",
+      "Fill a bottle with Blue Fire and return to the blade room. Melt the ice blocking the east passage and cross to the Compass room. Aim high at the back, beside the red ice."
     ],
     "es": [
       "Skulltula dorada #74",
       "Sigue el pasillo este hasta el fondo.",
       "Usa el gancho en la pared final.",
-      "Gancho · Era inferida según el acceso"
+      "Gancho y fuego azul en una botella",
+      "Llena una botella con fuego azul y vuelve a la sala de la cuchilla. Derrite el hielo del pasillo este y cruza hasta la sala de la brújula. Apunta alto al fondo, junto al hielo rojo."
     ]
   },
   {
@@ -1947,20 +2172,23 @@
     "pt": [
       "Skulltula Dourada #75",
       "Entre na sala do bloco deslizante.",
-      "Mire no teto com o gancho.",
-      "Gancho · Era estimada pelo acesso"
+      "Vire para a entrada e mire no alto da parede.",
+      "Gancho · Era estimada pelo acesso",
+      "Derrote os Keese de gelo e vire para a entrada da sala. Procure a aranha no alto à esquerda da porta, visível das colunas de pedra, e puxe a ficha com o gancho."
     ],
     "en": [
       "Gold Skulltula #75",
       "Enter the sliding-block room.",
-      "Look up at the ceiling and use the Hookshot.",
-      "Hookshot · Era inferred from access"
+      "Face the entrance and aim high on the wall.",
+      "Hookshot · Era inferred from access",
+      "Defeat the Ice Keese, then turn back towards the entrance. Look above and to the left of the door from the stone pillars and use the Hookshot to collect the token."
     ],
     "es": [
       "Skulltula dorada #75",
       "Entra en la sala del bloque deslizante.",
-      "Apunta al techo con el gancho.",
-      "Gancho · Era inferida según el acceso"
+      "Mira hacia la entrada y apunta a lo alto de la pared.",
+      "Gancho · Era inferida según el acceso",
+      "Derrota a los Keese de hielo y mira hacia la entrada. Busca a la araña arriba a la izquierda de la puerta desde las columnas de piedra y atrae el símbolo con el gancho."
     ]
   },
   {
@@ -1974,19 +2202,22 @@
       "Skulltula Dourada #76",
       "Visite a piscina dentro do laboratório do lago.",
       "Equipe as Botas de Ferro, afunde e role para quebrar a caixa de madeira.",
-      "Botas de Ferro · Túnica Zora recomendada · Era estimada pelo acesso"
+      "Botas de Ferro e Gancho · Túnica Zora recomendada",
+      "Já no fundo da piscina, role contra a caixa. Use o gancho debaixo d’água para atacar a Skulltula e recuperar a ficha antes de retirar as botas."
     ],
     "en": [
       "Gold Skulltula #76",
       "Visit the pool inside the Lakeside Laboratory.",
       "Put on the Iron Boots, sink and roll into the wooden crate.",
-      "Iron Boots · Zora Tunic recommended · Era inferred from access"
+      "Iron Boots and Hookshot · Zora Tunic recommended",
+      "At the bottom of the pool, roll into the crate. Use the Hookshot underwater to defeat the spider and collect the token before removing the boots."
     ],
     "es": [
       "Skulltula dorada #76",
       "Ve a la piscina del laboratorio del lago.",
       "Equipa las botas de hierro, baja al fondo y rueda contra la caja de madera.",
-      "Botas de hierro · Túnica zora recomendada · Era inferida según el acceso"
+      "Botas de hierro y gancho · Túnica Zora recomendada",
+      "En el fondo de la piscina, rueda contra la caja. Usa el gancho bajo el agua para derrotar a la araña y recoger el símbolo antes de quitarte las botas."
     ]
   },
   {
@@ -2000,19 +2231,22 @@
       "Skulltula Dourada #77",
       "Na coluna central, eleve a água até o segundo piso para levantar o bloco flutuante.",
       "Desça na abertura com as Botas de Ferro, acione o interruptor e suba para a sala seguinte. Use o gancho na parede.",
-      "Botas de Ferro, Gancho · Era estimada pelo acesso"
+      "Botas de Ferro, Gancho · Era estimada pelo acesso",
+      "Sob a coluna, mire com o gancho no cristal e derrote os inimigos que aparecerem. Retire as botas para subir ao patamar do baú, e mire a aranha ao lado da grade."
     ],
     "en": [
       "Gold Skulltula #77",
       "Inside the central column, raise the water to the second floor to lift the floating block.",
       "Sink through the opening with the Iron Boots, hit the switch and surface in the next room. Hookshot the wall spider.",
-      "Iron Boots, Hookshot · Era inferred from access"
+      "Iron Boots, Hookshot · Era inferred from access",
+      "Below the pillar, shoot the crystal and defeat the enemies that appear. Remove the boots to reach the chest ledge, then aim at the spider near the grate."
     ],
     "es": [
       "Skulltula dorada #77",
       "En la columna central, sube el agua al segundo piso para levantar el bloque flotante.",
       "Baja por el hueco con las botas de hierro, activa el interruptor y sube a la sala siguiente. Usa el gancho en la pared.",
-      "Botas de hierro, Gancho · Era inferida según el acceso"
+      "Botas de hierro, Gancho · Era inferida según el acceso",
+      "Bajo el pilar, dispara al cristal y derrota a los enemigos que aparezcan. Quítate las botas para subir al saliente del cofre y apunta a la araña junto a la reja."
     ]
   },
   {
@@ -2024,21 +2258,24 @@
     "ageInferred": true,
     "pt": [
       "Skulltula Dourada #78",
-      "Com água baixa, entre na coluna central do templo.",
+      "Com a água baixa ou no nível intermediário, entre na base da coluna central.",
       "Use o Longshot no alvo alto do teto e procure a aranha dali.",
-      "Longshot · Era estimada pelo acesso"
+      "Longshot · Era estimada pelo acesso",
+      "Entre pela porta na base da coluna. Mire o alvo que leva ao patamar intermediário e, de lá, procure a dourada no alto da parede. O Supergancho traz a ficha."
     ],
     "en": [
       "Gold Skulltula #78",
-      "With the water low, go inside the central column.",
+      "With water at the low or middle level, enter the base of the central pillar.",
       "Longshot the high target and look for the spider from there.",
-      "Longshot · Era inferred from access"
+      "Longshot · Era inferred from access",
+      "Enter through the door at the base of the pillar. Hook onto the target to reach the intermediate ledge, then look high on the wall. Reel in the token with the Longshot."
     ],
     "es": [
       "Skulltula dorada #78",
-      "Con el agua baja, entra en la columna central.",
+      "Con el agua al nivel bajo o intermedio, entra por la base del pilar central.",
       "Usa el supergancho en la diana alta del techo y busca la araña desde allí.",
-      "Supergancho · Era inferida según el acceso"
+      "Supergancho · Era inferida según el acceso",
+      "Entra por la puerta de la base del pilar. Engánchate al blanco para llegar a la plataforma intermedia y mira a lo alto de la pared. El supergancho atrae el símbolo."
     ]
   },
   {
@@ -2052,19 +2289,22 @@
       "Skulltula Dourada #79",
       "Eleve a água até o segundo piso. Com as botas, baixe ao primeiro e siga a leste até o local de Ruto.",
       "Volte à superfície e lance um Bombchu na parede rachada.",
-      "Botas de Ferro, Bombchu · Era estimada pelo acesso"
+      "Botas de Ferro, Bombchu · Era estimada pelo acesso",
+      "A passagem leste do 1F leva à sala onde você viu Ruto. Abra a parede rachada e procure a aranha no mosaico perto das escadas. Derrote-a e toque na ficha."
     ],
     "en": [
       "Gold Skulltula #79",
       "Raise the water to 2F, sink to 1F with the boots and go east to Ruto’s chamber.",
       "Surface and send a Bombchu into the cracked wall.",
-      "Iron Boots, Bombchu · Era inferred from access"
+      "Iron Boots, Bombchu · Era inferred from access",
+      "The 1F east passage leads to the room where you met Ruto. Open the cracked wall and find the spider on the mosaic by the stairs. Defeat it and touch the token."
     ],
     "es": [
       "Skulltula dorada #79",
       "Sube el agua al segundo piso, baja al primero con las botas y ve al este, donde estaba Ruto.",
       "Sal a la superficie y lanza un bombchu contra la pared agrietada.",
-      "Botas de hierro, Bombchu · Era inferida según el acceso"
+      "Botas de hierro, Bombchu · Era inferida según el acceso",
+      "El paso este de 1F lleva a la sala donde viste a Ruto. Abre la pared agrietada y busca a la araña en el mosaico junto a las escaleras. Derrótala y toca el símbolo."
     ]
   },
   {
@@ -2077,20 +2317,23 @@
     "pt": [
       "Skulltula Dourada #80",
       "Após Dark Link, entre no trecho de redemoinhos com as Botas de Ferro.",
-      "No meio do caminho, use o gancho submerso na aranha da parede.",
-      "Botas de Ferro, Gancho · Era estimada pelo acesso"
+      "Na metade do canal, use o Supergancho para acertar a aranha da parede.",
+      "Botas de Ferro e Supergancho",
+      "Depois do baú do Supergancho, desça pela passagem em grade até o rio subterrâneo. Com as botas, mantenha distância dos redemoinhos e mire para a parede rochosa na metade do trecho."
     ],
     "en": [
       "Gold Skulltula #80",
       "After Dark Link, enter the whirlpool channel in the Iron Boots.",
-      "Halfway along, use the Hookshot underwater on the wall spider.",
-      "Iron Boots, Hookshot · Era inferred from access"
+      "Halfway along the channel, use the Longshot on the wall spider.",
+      "Iron Boots and Longshot",
+      "Past the Longshot chest, drop through the grated passage into the underground river. With the boots on, keep clear of the whirlpools and aim at the rock wall halfway along."
     ],
     "es": [
       "Skulltula dorada #80",
       "Tras Link Oscuro, entra en los remolinos con las botas de hierro.",
-      "A medio camino, usa el gancho bajo el agua contra la araña de la pared.",
-      "Botas de hierro, Gancho · Era inferida según el acceso"
+      "A mitad del canal, usa el supergancho contra la araña de la pared.",
+      "Botas de hierro y supergancho",
+      "Tras el cofre del supergancho, baja por el paso con rejilla hasta el río subterráneo. Con las botas, evita los remolinos y apunta a la pared rocosa a mitad del recorrido."
     ]
   },
   {
@@ -2104,19 +2347,22 @@
       "Skulltula Dourada #81",
       "Pouco antes da chave do chefe, localize o corredor da cascata.",
       "Evite as pedras rolantes e mire o gancho atrás da água.",
-      "Botas de Ferro, Gancho · Era estimada pelo acesso"
+      "Botas de Ferro, Gancho · Era estimada pelo acesso",
+      "Proteja-se das pedras no corredor lateral, perto do Shell Blade. De lá, olhe para oeste em direção à queda d’água e use o gancho para puxar a ficha."
     ],
     "en": [
       "Gold Skulltula #81",
       "Near the Boss Key, find the short waterfall passage.",
       "Avoid rolling rocks and Hookshot behind the falling water.",
-      "Iron Boots, Hookshot · Era inferred from access"
+      "Iron Boots, Hookshot · Era inferred from access",
+      "Take cover from the boulders in the side passage near the Shell Blade. Aim west towards the waterfall and pull in the token with the Hookshot."
     ],
     "es": [
       "Skulltula dorada #81",
       "Poco antes de la llave del jefe, busca el pasillo de la cascada.",
       "Esquiva las rocas y usa el gancho detrás del agua.",
-      "Botas de hierro, Gancho · Era inferida según el acceso"
+      "Botas de hierro, Gancho · Era inferida según el acceso",
+      "Ponte a cubierto de las rocas en el pasillo lateral cerca del Shell Blade. Apunta al oeste hacia la cascada y atrae el símbolo con el gancho."
     ]
   },
   {
@@ -2130,19 +2376,22 @@
       "Skulltula Dourada #82",
       "Do salão central do primeiro andar do poço, pegue a saída nordeste e depois vire para o sul.",
       "Vença o Like Like e recupere o selo com o bumerangue.",
-      "Bumerangue · Era estimada pelo acesso"
+      "Bumerangue · Era estimada pelo acesso",
+      "Na sala ao sul da porta nordeste, mantenha distância do Like Like. Ao limpar a passagem, mire o bumerangue na parede e use-o de novo se a ficha ficar presa."
     ],
     "en": [
       "Gold Skulltula #82",
       "From the well’s central 1F hub, go north-east and then south.",
       "Clear the Like Like and boomerang the token off the wall.",
-      "Boomerang · Era inferred from access"
+      "Boomerang · Era inferred from access",
+      "In the room south of the north-east door, keep clear of the Like Like. Once the way is clear, aim the boomerang at the wall and throw again if the token stays there."
     ],
     "es": [
       "Skulltula dorada #82",
       "Desde la sala central del pozo, toma la salida noreste y luego ve al sur.",
       "Vence al Like Like y recoge la ficha de la pared con el bumerán.",
-      "Bumerán · Era inferida según el acceso"
+      "Bumerán · Era inferida según el acceso",
+      "En la sala al sur de la puerta noreste, mantente lejos del Like Like. Cuando despejes el paso, apunta el bumerán a la pared y vuelve a lanzarlo si el símbolo queda pegado."
     ]
   },
   {
@@ -2156,19 +2405,22 @@
       "Skulltula Dourada #83",
       "Leve uma chave pequena à porta leste trancada do salão central.",
       "Revele a plataforma com a Lente da Verdade e use o bumerangue depois da curva.",
-      "Bumerangue, Lente da Verdade · Chave pequena · Era estimada pelo acesso"
+      "Bumerangue, Lente da Verdade · Chave pequena · Era estimada pelo acesso",
+      "Atravesse a plataforma revelada pela Lente antes de contornar a esquina. Acerte a aranha e faça outro lançamento com o bumerangue para recuperar a ficha."
     ],
     "en": [
       "Gold Skulltula #83",
       "Bring a Small Key to the central chamber’s eastern locked door.",
       "Reveal the platform with the Lens of Truth and boomerang the spider round the corner.",
-      "Boomerang, Lens of Truth · Small Key · Era inferred from access"
+      "Boomerang, Lens of Truth · Small Key · Era inferred from access",
+      "Cross the platform revealed by the Lens before turning the corner. Hit the spider and throw the boomerang again to recover the token."
     ],
     "es": [
       "Skulltula dorada #83",
       "Lleva una llave pequeña a la puerta este cerrada de la sala central.",
       "Revela la plataforma con la Lupa de la Verdad y usa el bumerán tras la curva.",
-      "Bumerán, Lupa de la Verdad · Llave pequeña · Era inferida según el acceso"
+      "Bumerán, Lupa de la Verdad · Llave pequeña · Era inferida según el acceso",
+      "Cruza la plataforma revelada por la lente antes de girar la esquina. Golpea a la araña y vuelve a lanzar el bumerán para recuperar el símbolo."
     ]
   },
   {
@@ -2182,19 +2434,22 @@
       "Skulltula Dourada #84",
       "No salão central do poço, leve uma chave pequena à porta oeste.",
       "Abra a sala e mire o bumerangue na parede do fundo.",
-      "Bumerangue · Chave pequena · Era estimada pelo acesso"
+      "Bumerangue · Chave pequena · Era estimada pelo acesso",
+      "Gaste a chave na sala oeste a partir do centro do poço. Com a parede dos fundos à vista, lance o bumerangue na dourada e depois na ficha."
     ],
     "en": [
       "Gold Skulltula #84",
       "In the central well chamber, bring a Small Key to the western door.",
       "Unlock it and aim the boomerang at the back wall.",
-      "Boomerang · Small Key · Era inferred from access"
+      "Boomerang · Small Key · Era inferred from access",
+      "Spend the key on the west room off the well’s central hub. Once you can see the rear wall, throw the boomerang at the spider and then at the token."
     ],
     "es": [
       "Skulltula dorada #84",
       "En la sala central del pozo, lleva una llave pequeña a la puerta oeste.",
       "Ábrela y apunta con el bumerán a la pared del fondo.",
-      "Bumerán · Llave pequeña · Era inferida según el acceso"
+      "Bumerán · Llave pequeña · Era inferida según el acceso",
+      "Usa la llave en la sala oeste desde el centro del pozo. Cuando veas la pared del fondo, lanza el bumerán contra la araña y después contra el símbolo."
     ]
   },
   {
@@ -2208,19 +2463,22 @@
       "Skulltula Dourada #85",
       "No B3, a partir da caverna com guilhotinas, vá a leste pela plataforma invisível.",
       "Na sala da lâmina, vença os inimigos para acessar a aranha e os baús.",
-      "Lente da Verdade · Era estimada pelo acesso"
+      "Lente da Verdade · Era estimada pelo acesso",
+      "Use a Lente para ver a lâmina giratória. Derrote os Keese de fogo e o Like Like para abrir a sala menor. A dourada nessa parede fica ao alcance da espada."
     ],
     "en": [
       "Gold Skulltula #85",
       "On B3, cross east from the guillotine cavern on the invisible platform.",
       "Clear the enemies in the blade room to reach the spider and chests.",
-      "Lens of Truth · Era inferred from access"
+      "Lens of Truth · Era inferred from access",
+      "Use the Lens to see the spinning blade. Defeat the Fire Keese and the Like Like to open the smaller room. The spider on its wall is within sword reach."
     ],
     "es": [
       "Skulltula dorada #85",
       "En el sótano 3, cruza al este de la caverna de las guillotinas por la plataforma invisible.",
       "Vence a los enemigos de la sala de la cuchilla para llegar a la araña y los cofres.",
-      "Lupa de la Verdad · Era inferida según el acceso"
+      "Lupa de la Verdad · Era inferida según el acceso",
+      "Usa la lente para ver la cuchilla giratoria. Derrota a los Keese de fuego y al Like Like para abrir la sala pequeña. La araña de la pared está al alcance de la espada."
     ]
   },
   {
@@ -2234,19 +2492,22 @@
       "Skulltula Dourada #86",
       "No B3, use o bloco como abrigo na sala dos espinhos que caem.",
       "Suba ao nível da chave pequena e busque o canto oposto com o Longshot.",
-      "Longshot · Era estimada pelo acesso"
+      "Supergancho e Lente da Verdade",
+      "Revele o bloco escondido com a Lente, empurre-o sob os espinhos e suba pelo bloco. Do corredor superior das celas, mire o Supergancho no alto do canto oposto."
     ],
     "en": [
       "Gold Skulltula #86",
       "On B3, shelter under the block in the falling-spike room.",
       "Climb to the Small Key level and target the opposite corner with the Longshot.",
-      "Longshot · Era inferred from access"
+      "Longshot and Lens of Truth",
+      "Reveal the hidden block with the Lens, push it under the spikes and climb onto it. From the upper cell walkway, aim the Longshot high into the opposite corner."
     ],
     "es": [
       "Skulltula dorada #86",
       "En el sótano 3, usa el bloque como refugio en la sala de los pinchos.",
       "Sube al nivel de la llave pequeña y usa el supergancho en el rincón opuesto.",
-      "Supergancho · Era inferida según el acceso"
+      "Supergancho y lente de la verdad",
+      "Revela el bloque oculto con la lente, empújalo bajo los pinchos y sube. Desde la pasarela superior de las celdas, apunta el supergancho arriba en la esquina opuesta."
     ]
   },
   {
@@ -2260,19 +2521,22 @@
       "Skulltula Dourada #87",
       "Atravesse o corredor dos ventiladores com cuidado.",
       "Mire o Longshot para baixo, entre as plataformas.",
-      "Longshot · Era estimada pelo acesso"
+      "Supergancho · Botas de Ferro ajudam contra o vento",
+      "Calce as Botas de Ferro para firmar Link contra o vento. Na beira do fosso com grades, olhe para a parede abaixo e dispare para trazer a ficha."
     ],
     "en": [
       "Gold Skulltula #87",
       "Cross the fan corridor carefully.",
       "Look down between the platforms and use the Longshot.",
-      "Longshot · Era inferred from access"
+      "Longshot · Iron Boots help against the wind",
+      "Use the Iron Boots to steady Link against the wind. From the edge of the grated pit, look down its wall and fire to bring the token back."
     ],
     "es": [
       "Skulltula dorada #87",
       "Atraviesa con cuidado el pasillo de los ventiladores.",
       "Mira abajo entre las plataformas y usa el supergancho.",
-      "Supergancho · Era inferida según el acceso"
+      "Supergancho · Las botas de hierro ayudan contra el viento",
+      "Usa las botas de hierro para resistir al viento. Desde el borde del foso con rejillas, mira su pared hacia abajo y dispara para atraer el símbolo."
     ]
   },
   {
@@ -2286,19 +2550,22 @@
       "Skulltula Dourada #88",
       "Antes da balsa, encontre o elevador.",
       "Invoque Pierre com a Canção do Espantalho e use o Longshot para subir.",
-      "Canção do Espantalho, Longshot · Era estimada pelo acesso"
+      "Canção do Espantalho, Longshot · Era estimada pelo acesso",
+      "Mova o bloco da esquerda pelo sulco até alcançar a passarela de madeira. Toque a canção de lá, use o Supergancho em Pierre e recolha a ficha na borda gradeada."
     ],
     "en": [
       "Gold Skulltula #88",
       "Before the ferry, find the lift.",
       "Call Pierre with the Scarecrow’s Song and ascend with the Longshot.",
-      "Scarecrow’s Song, Longshot · Era inferred from access"
+      "Scarecrow’s Song, Longshot · Era inferred from access",
+      "Move the block on the left along the groove to reach the wooden walkway. Play the song there, Longshot to Pierre and collect the token on the grated ledge."
     ],
     "es": [
       "Skulltula dorada #88",
       "Antes del transbordador, localiza el ascensor.",
       "Llama a Pierre con la Canción del Espantapájaros y sube con el supergancho.",
-      "Canción del Espantapájaros, Supergancho · Era inferida según el acceso"
+      "Canción del Espantapájaros, Supergancho · Era inferida según el acceso",
+      "Mueve el bloque izquierdo por la ranura hasta la pasarela de madera. Toca la canción allí, usa el supergancho en Pierre y recoge el símbolo en el saliente con reja."
     ]
   },
   {
@@ -2312,19 +2579,22 @@
       "Skulltula Dourada #89",
       "Após a travessia de balsa, entre na sala a oeste no B1.",
       "Jogue uma bomba em cada caveira giratória até encontrar a aranha.",
-      "Bombas · Era estimada pelo acesso"
+      "Bombas · Era estimada pelo acesso",
+      "Na sala oeste, suba ao balcão pela escada. Jogue uma bomba para dentro das caveiras giratórias e confirme que pegou a ficha depois que a caveira correta explodir."
     ],
     "en": [
       "Gold Skulltula #89",
       "After the ferry crossing, go into the west room on B1.",
       "Bomb the spinning skulls until you find the spider.",
-      "Bombs · Era inferred from access"
+      "Bombs · Era inferred from access",
+      "In the west room, climb the ladder to the balcony. Drop a bomb into the spinning skulls and check that you collect the token when the correct one bursts."
     ],
     "es": [
       "Skulltula dorada #89",
       "Tras cruzar en el transbordador, entra en la sala oeste del sótano 1.",
       "Lanza bombas a las calaveras giratorias hasta encontrar a la araña.",
-      "Bombas · Era inferida según el acceso"
+      "Bombas · Era inferida según el acceso",
+      "En la sala oeste, sube por la escalera al balcón. Lanza una bomba dentro de las calaveras giratorias y recoge el símbolo al explotar la correcta."
     ]
   },
   {
@@ -2339,19 +2609,22 @@
       "Skulltula Dourada #90",
       "À noite, percorra o campo de arco e flecha a cavalo até a outra ponta.",
       "Mire o Longshot na aranha junto ao alvo.",
-      "Longshot · À noite · Era estimada pelo acesso"
+      "Longshot · À noite · Era estimada pelo acesso",
+      "No extremo do campo de arco a cavalo, olhe para a parte alta do alvo. Acerte a aranha com o Supergancho e mire novamente na ficha."
     ],
     "en": [
       "Gold Skulltula #90",
       "At night, walk to the far end of the horseback archery range.",
       "Use the Longshot on the spider by the target.",
-      "Longshot · At night · Era inferred from access"
+      "Longshot · At night · Era inferred from access",
+      "At the far end of the horseback range, look up at the target. Hit the spider with the Longshot and aim again for the token."
     ],
     "es": [
       "Skulltula dorada #90",
       "De noche, ve al extremo del campo de tiro con arco a caballo.",
       "Usa el supergancho contra la araña junto a la diana.",
-      "Supergancho · De noche · Era inferida según el acceso"
+      "Supergancho · De noche · Era inferida según el acceso",
+      "En el extremo del campo de tiro a caballo, mira a lo alto de la diana. Golpea a la araña con el supergancho y vuelve a apuntar al símbolo."
     ]
   },
   {
@@ -2366,19 +2639,22 @@
       "Skulltula Dourada #91",
       "Escale até o topo da Fortaleza Gerudo depois de escurecer.",
       "Examine a parede e use o Longshot.",
-      "Longshot · À noite · Era estimada pelo acesso"
+      "Longshot · À noite · Era estimada pelo acesso",
+      "Esta dourada fica acima dos caminhos baixos da fortaleza. Do telhado superior, volte-se para a parede e use o Supergancho duas vezes se a ficha ficar presa."
     ],
     "en": [
       "Gold Skulltula #91",
       "Reach Gerudo Fortress’s highest roof after dark.",
       "Check the wall and use the Longshot.",
-      "Longshot · At night · Era inferred from access"
+      "Longshot · At night · Era inferred from access",
+      "This spider is above the lower paths of the fortress. From the upper roof, face the wall and fire the Longshot twice if the token stays there."
     ],
     "es": [
       "Skulltula dorada #91",
       "Sube a la azotea más alta de la Fortaleza Gerudo de noche.",
       "Mira la pared y usa el supergancho.",
-      "Supergancho · De noche · Era inferida según el acceso"
+      "Supergancho · De noche · Era inferida según el acceso",
+      "Esta araña está sobre los caminos bajos de la fortaleza. Desde el tejado superior, mira la pared y usa dos veces el supergancho si el símbolo sigue allí."
     ]
   },
   {
@@ -2392,19 +2668,22 @@
       "Skulltula Dourada #92",
       "Siga as bandeiras pelo deserto até uma pequena construção.",
       "Desça pela escada no interior e observe a parede.",
-      "Era estimada pelo acesso"
+      "Era estimada pelo acesso",
+      "Quando as bandeiras guiarem você à construção onde se usa a Lente para ver o Poe, pare antes de segui-lo. Desça pela escada e colete a ficha na câmara interna."
     ],
     "en": [
       "Gold Skulltula #92",
       "Follow the desert flags to a small structure.",
       "Climb down its ladder and check the wall.",
-      "Era inferred from access"
+      "Era inferred from access",
+      "Follow the flags to the building where the Lens reveals the Poe. Before following it, climb down the ladder and collect the token in the inner chamber."
     ],
     "es": [
       "Skulltula dorada #92",
       "Sigue las banderas del desierto hasta una construcción pequeña.",
       "Baja por la escalera interior y mira la pared.",
-      "Era inferida según el acceso"
+      "Era inferida según el acceso",
+      "Sigue las banderas hasta la construcción donde la lente revela al Poe. Antes de seguirlo, baja por la escalera y recoge el símbolo en la cámara interior."
     ]
   },
   {
@@ -2417,19 +2696,22 @@
       "Skulltula Dourada #93",
       "Vá de criança ao solo macio perto da porta do Templo do Espírito.",
       "Solte um inseto do frasco no canteiro.",
-      "Inseto em frasco"
+      "Inseto em frasco",
+      "Use a área de terra junto às portas do templo na era de criança. Solte um inseto no canteiro e pegue a ficha da aranha no chão."
     ],
     "en": [
       "Gold Skulltula #93",
       "As a child, find the soft soil by the Spirit Temple doors.",
       "Release a bottled bug over it.",
-      "Bottled bug"
+      "Bottled bug",
+      "Use the patch beside the temple doors as child Link. Release a bug over the soil and take the spider’s token from the ground."
     ],
     "es": [
       "Skulltula dorada #93",
       "De niño, busca la tierra blanda junto a las puertas del Templo del Espíritu.",
       "Suelta allí un insecto embotellado.",
-      "Insecto embotellado"
+      "Insecto embotellado",
+      "Usa el bancal junto a las puertas del templo con Link niño. Suelta un insecto sobre la tierra y recoge el símbolo de la araña en el suelo."
     ]
   },
   {
@@ -2442,19 +2724,22 @@
       "Skulltula Dourada #94",
       "Plante um feijão junto à entrada do templo quando criança.",
       "Volte adulto e deixe a planta levar você à plataforma.",
-      "Feijão mágico · Plantar na infância"
+      "Feijão mágico · Plantar na infância",
+      "Ao voltar como adulto, suba na planta diante do templo e desça na plataforma elevada onde a aranha aparece. Recolha a ficha antes de voltar ao chão."
     ],
     "en": [
       "Gold Skulltula #94",
       "Plant a bean by the temple entrance as a child.",
       "Return as an adult and ride the plant to the platform.",
-      "Magic Bean · Plant as a child"
+      "Magic Bean · Plant as a child",
+      "On your adult return, board the plant outside the temple and step off on the raised platform where the spider appears. Collect the token before returning to the ground."
     ],
     "es": [
       "Skulltula dorada #94",
       "Planta una judía cerca de la entrada del templo de niño.",
       "Vuelve de adulto y sube a la planta hasta la plataforma.",
-      "Judía mágica · Planta de niño"
+      "Judía mágica · Planta de niño",
+      "Al volver de adulto, sube a la planta frente al templo y bájate en la plataforma alta donde aparece la araña. Recoge el símbolo antes de bajar al suelo."
     ]
   },
   {
@@ -2468,20 +2753,24 @@
       "Skulltula Dourada #95",
       "Vá para a borda norte do Colosso do Deserto.",
       "Mire o Longshot no paredão.",
-      "Longshot · Era estimada pelo acesso"
+      "Supergancho · À noite",
+      "Da entrada do templo, olhe para a face alta do paredão rochoso à direita. Se estiver vazio de dia, volte à noite. Puxe a ficha com o Supergancho."
     ],
     "en": [
       "Gold Skulltula #95",
       "Walk to the northern edge of the Desert Colossus.",
       "Aim the Longshot at the cliff face.",
-      "Longshot · Era inferred from access"
+      "Longshot · At night",
+      "From the temple entrance, look towards the high rock face on the right. If it is empty by day, return at night. Retrieve the token with the Longshot."
     ],
     "es": [
       "Skulltula dorada #95",
       "Ve al extremo norte del Coloso del Desierto.",
       "Apunta con el supergancho al risco.",
-      "Supergancho · Era inferida según el acceso"
-    ]
+      "Supergancho · De noche",
+      "Desde la entrada del templo, mira al paredón alto de la derecha. Si está vacío de día, vuelve de noche. Atrae el símbolo con el supergancho."
+    ],
+    "night": true
   },
   {
     "id": "gs-096",
@@ -2493,19 +2782,22 @@
       "Skulltula Dourada #96",
       "Após passar pela abertura estreita como criança, tome a porta direita.",
       "Use o bumerangue na grade no alto à direita.",
-      "Bumerangue"
+      "Bumerangue",
+      "Na sala dos Keese, recolha as rupias prateadas para baixar a grade e cruzar. Do outro lado, mire o bumerangue no alto da tela direita."
     ],
     "en": [
       "Gold Skulltula #96",
       "After the child-sized crawlspace, take the right door.",
       "Boomerang the high grille on your right.",
-      "Boomerang"
+      "Boomerang",
+      "Collect the Silver Rupees in the Keese room to lower the grate and cross. From the far side, aim the boomerang high on the right-hand mesh."
     ],
     "es": [
       "Skulltula dorada #96",
       "Tras pasar por la abertura como niño, toma la puerta derecha.",
       "Usa el bumerán en la reja de arriba a la derecha.",
-      "Bumerán"
+      "Bumerán",
+      "Recoge las rupias plateadas de la sala de los Keese para bajar la reja y cruzar. Desde el otro lado, apunta el bumerán a lo alto de la rejilla derecha."
     ]
   },
   {
@@ -2518,19 +2810,22 @@
       "Skulltula Dourada #97",
       "Na grande sala da estátua do segundo andar, vá ao canto nordeste no nível do chão.",
       "Contorne a estátua para verificar atrás dela.",
-      "Nenhum item especial listado"
+      "Nenhum item especial listado",
+      "Na câmara do 2F, desça as escadas laterais e passe pelo vão a leste da estátua. A aranha fica rente ao chão na parede do vão. Use a espada e pegue a ficha."
     ],
     "en": [
       "Gold Skulltula #97",
       "In the large statue chamber on 2F, head to the north-east corner at ground level.",
       "Walk round the statue and look behind it.",
-      "No special item listed"
+      "No special item listed",
+      "In the 2F chamber, take the side stairs down and slip through the gap east of the statue. The spider is on the wall at floor level. Use the sword and pick up the token."
     ],
     "es": [
       "Skulltula dorada #97",
       "En la gran cámara de la estatua de la segunda planta, ve a la esquina noreste a nivel del suelo.",
       "Rodea la estatua y mira detrás.",
-      "Sin objeto especial indicado"
+      "Sin objeto especial indicado",
+      "En la cámara de 2F, baja por las escaleras laterales y pasa por el hueco al este de la estatua. La araña está en la pared a ras de suelo. Usa la espada y recoge el símbolo."
     ]
   },
   {
@@ -2543,19 +2838,22 @@
       "Skulltula Dourada #98",
       "No corredor que antecede Iron Knuckle, vire-se para o caminho que acabou de percorrer.",
       "Olhe para cima e use o bumerangue.",
-      "Bumerangue"
+      "Bumerangue",
+      "Após mover o bloco com o sol para o feixe de luz, siga para a escada. Gire a câmera para a porta pela qual entrou. Use o bumerangue na dourada acima dela e recupere a ficha."
     ],
     "en": [
       "Gold Skulltula #98",
       "In the passage before Iron Knuckle, turn to face the way you came.",
       "Look above you and throw the boomerang.",
-      "Boomerang"
+      "Boomerang",
+      "After moving the sun block into the light, enter the stairway. Turn back towards the door you came through. Use the boomerang on the spider above it and collect the token."
     ],
     "es": [
       "Skulltula dorada #98",
       "En el pasillo previo a Iron Knuckle, gira hacia el camino recorrido.",
       "Mira arriba y lanza el bumerán.",
-      "Bumerán"
+      "Bumerán",
+      "Tras mover el bloque solar al haz de luz, entra en la escalera. Gírate hacia la puerta por la que llegaste. Usa el bumerán contra la araña encima de ella y recoge el símbolo."
     ]
   },
   {
@@ -2568,19 +2866,22 @@
       "Skulltula Dourada #99",
       "Na sala das pedras rolantes, procure o nicho com o bloco do tempo.",
       "Toque a Canção do Tempo para liberar a passagem.",
-      "Canção do Tempo"
+      "Canção do Tempo",
+      "Saia do caminho dos pedregulhos antes de tocar perto do bloco azul. Com o nicho livre, entre, derrote a aranha e pegue a ficha."
     ],
     "en": [
       "Gold Skulltula #99",
       "In the rolling-boulder room, find the recess with a Time Block.",
       "Play the Song of Time to clear the way.",
-      "Song of Time"
+      "Song of Time",
+      "Step off the boulders’ path before playing near the blue block. When the recess is clear, enter, defeat the spider and take its token."
     ],
     "es": [
       "Skulltula dorada #99",
       "En la sala de las rocas rodantes, localiza el nicho con el Bloque del Tiempo.",
       "Toca la Canción del Tiempo para abrir paso.",
-      "Canción del Tiempo"
+      "Canción del Tiempo",
+      "Apártate de la trayectoria de las rocas antes de tocar junto al bloque azul. Entra en el hueco despejado, derrota a la araña y recoge el símbolo."
     ]
   },
   {
@@ -2593,19 +2894,22 @@
       "Skulltula Dourada #100",
       "Na sala da estátua, procure a plataforma noroeste no terceiro andar.",
       "Invoque Pierre com a Canção do Espantalho e suba com o Longshot.",
-      "Canção do Espantalho, Longshot"
+      "Canção do Espantalho, Longshot",
+      "Na câmara da estátua, fique voltado para a saliência noroeste de 3F. Chame Pierre e use-o como alvo do Supergancho. Desembarque na própria saliência e recolha a ficha."
     ],
     "en": [
       "Gold Skulltula #100",
       "In the statue chamber, locate the north-west platform on 3F.",
       "Call Pierre with the Scarecrow’s Song and Longshot up.",
-      "Scarecrow’s Song, Longshot"
+      "Scarecrow’s Song, Longshot",
+      "In the statue chamber, face the north-west 3F ledge. Summon Pierre and use him as a Longshot target. Land on the ledge and collect the token."
     ],
     "es": [
       "Skulltula dorada #100",
       "En la cámara de la estatua, localiza la plataforma noroeste de la tercera planta.",
       "Llama a Pierre con la Canción del Espantapájaros y sube con el supergancho.",
-      "Canción del Espantapájaros, Supergancho"
+      "Canción del Espantapájaros, Supergancho",
+      "En la cámara de la estatua, mira al saliente noroeste de 3F. Llama a Pierre y úsalo como blanco del supergancho. Aterriza en el saliente y recoge el símbolo."
     ]
   }
 ]

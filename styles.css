@@ -13,3 +13,28 @@ main{padding:24px 0 42px}.hero{padding:clamp(28px,6vw,82px);border:1px solid var
 .atlas{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:18px;border:1px solid var(--line);border-radius:14px;background:radial-gradient(ellipse at 61% 40%,#4a553c 0 12%,transparent 34%),radial-gradient(ellipse at 84% 50%,#274f37 0 19%,transparent 38%),radial-gradient(ellipse at 26% 86%,#1f4d49 0 16%,transparent 34%),#2b3628;overflow:hidden}.atlas button{background:#13251c;border-color:#819263;line-height:1.2;white-space:normal;overflow-wrap:anywhere;min-height:64px}.atlas button small{display:block;color:var(--gold);margin-top:5px}.atlas .maprest{grid-column:span 2}.subtle,#credits{color:var(--soft)}footer{border-top:1px solid var(--line);padding:16px 0 28px}.more{display:block;margin:18px auto}.hint{padding:12px;border-left:3px solid var(--gold);background:#18271f}
 @media(max-width:650px){.bar{flex-wrap:wrap;gap:0;justify-content:space-between;padding-top:6px}.bar nav{order:3;width:100%;justify-content:space-between;gap:0}.bar nav a{padding:10px 6px;font-size:.87rem}.hero{background-position:66% center}.atlas{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px;gap:8px}.atlas button{grid-area:auto!important;font-size:.91rem}.metrics div{padding:10px;font-size:.79rem}main{padding-top:14px}}
 @media(prefers-reduced-motion:no-preference){button,a{transition:background .12s,border-color .12s}}
+.atlas-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.atlas-heading h1{margin:0;font:700 clamp(26px,4vw,47px) Georgia,serif}
+.atlas{min-height:clamp(280px,40vh,420px);align-items:center;padding:clamp(16px,3.8vw,52px);row-gap:20px;
+ background:radial-gradient(ellipse at 74% 14%,#72644999 0 11%,transparent 35%),radial-gradient(ellipse at 78% 78%,#2c6949c9 0 19%,transparent 48%),radial-gradient(ellipse at 28% 87%,#215551 0 13%,transparent 34%),radial-gradient(ellipse at 0% 57%,#7d643f68,transparent 36%),#2b3628}
+.atlas button{min-height:70px;box-shadow:0 3px 8px #11180b70}
+.atlas button[aria-pressed=true]{background:#342f22;border-color:var(--gold)}
+#area-points{scroll-margin-top:120px}
+.local-map{padding:clamp(16px,3vw,28px);background:#15241a;border:1px solid var(--line);border-radius:14px}
+.local-map h2,.local-spot h3{margin:0;font:700 clamp(20px,3vw,28px) Georgia,serif}
+.marker-group h3{font-size:.92rem;color:var(--soft);margin:16px 0 8px}
+.marker-grid{display:flex;flex-wrap:wrap;gap:7px}
+.marker-grid button{min-width:50px}
+.marker-grid button span{color:var(--gold)}
+.local-spot,.detail-map{margin-top:20px;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.local-spot .tag{display:block;margin-bottom:8px}
+.map-links{margin:.75rem 0 .25rem}
+.map-links a,.atlas-heading a{display:inline-flex;align-items:center;min-height:44px;background:#23352a;border:1px solid var(--line);padding:.5rem .85rem;border-radius:8px;text-decoration:none}
+.map-links a:hover,.atlas-heading a:hover{border-color:var(--gold)}
+.detail-map h2{margin:0 0 .6rem}
+.guide-steps{padding-left:1.75rem}
+.guide-steps li{padding:.32rem 0 .7rem .4rem;border-bottom:1px solid var(--line)}
+.guide-steps li::marker{font-weight:700;color:var(--gold)}
+.guide-steps li h2,.guide-steps li p{margin:0}
+.guide-steps li p{margin-top:.3rem}
+@media(max-width:650px){.atlas{min-height:0;gap:8px;padding:10px}.atlas button{min-height:60px}.atlas-heading a,.map-links a{font-size:.9rem}}

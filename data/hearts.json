@@ -4,24 +4,27 @@
     "category": "heart",
     "area": "Kakariko Village",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O morador no telhado",
       "Parta do moinho e procure a casa de telhas roxas.",
       "Plane com uma Cucco até o telhado e fale com o homem na beirada. Adulto também chega com o gancho pelo acesso atrás da loja de poções.",
-      "Cucco ou gancho."
+      "Cucco ou gancho.",
+      "Use as escadas atrás do moinho para chegar à grama elevada. Pegue a Cucco do alto, plane até os telhados e desça para a beirada junto ao abrigo de madeira."
     ],
     "en": [
       "The rooftop resident",
       "Start at the windmill and look for the purple roof.",
       "Glide down with a Cucco and talk to the man on the ledge. Adult Link can use the Hookshot from behind the Potion Shop.",
-      "Cucco or Hookshot."
+      "Cucco or Hookshot.",
+      "Take the ladders behind the windmill to the grassy rise. Glide from the top with the Cucco and drop from the roof to the ledge by the wooden shelter."
     ],
     "es": [
       "El vecino del tejado",
       "Desde el molino, localiza el tejado morado.",
       "Planea con una cuco y habla con el hombre de la cornisa. De adulto también puedes usar el gancho desde detrás de la tienda de pociones.",
-      "Cuco o gancho."
+      "Cuco o gancho.",
+      "Usa las escaleras tras el molino hasta el césped elevado. Planea con la cuco desde arriba y baja del tejado al saliente junto al refugio de madera."
     ]
   },
   {
@@ -29,74 +32,85 @@
     "category": "heart",
     "area": "Graveyard",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O túmulo do canto direito",
       "Observe as lápides do lado direito ao entrar no cemitério à noite.",
-      "Puxe a lápide da segunda fileira, perto do fundo, e desça para abrir o baú.",
-      "À noite."
+      "Puxe a lápide e desça pelo buraco. Use a flor amarela para alcançar o corredor e siga até o baú.",
+      "À noite.",
+      "Use como referência o túmulo grande da Família Real. Puxe a lápide menor logo em frente, desça pelo buraco e procure a flor amarela que dá acesso ao corredor de pedra."
     ],
     "en": [
       "The far-right grave",
       "Enter the graveyard at night and look at the graves on the right.",
-      "Shift the slab at the far end of the second row, then drop in and open the chest.",
-      "Night."
+      "Pull back the headstone and drop through the opening. Use the yellow flower to reach the corridor and follow it to the chest.",
+      "Night.",
+      "Use the large Royal Family’s Tomb as your landmark. Move the smaller headstone in front of it and drop in, then take the yellow flower down to the stone passage."
     ],
     "es": [
       "La tumba del fondo a la derecha",
       "Entra de noche en el cementerio y mira las lápidas de la derecha.",
-      "Desplaza la del extremo derecho de la segunda fila, baja y abre el cofre.",
-      "De noche."
-    ]
+      "Tira de la lápida y baja por el agujero. Usa la flor amarilla hasta alcanzar el pasillo y síguelo hasta el cofre.",
+      "De noche.",
+      "Toma como referencia la gran tumba de la Familia Real. Mueve la lápida menor de delante, baja y usa la flor amarilla para llegar al pasillo de piedra."
+    ],
+    "night": true
   },
   {
     "id": "heart-003",
     "category": "heart",
     "area": "Graveyard",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "A escavação de Dampé",
       "Vá ao cemitério à noite e procure o coveiro.",
       "Pague 10 rúpias por ponto de terra. Quando Dampé encontrar algo duro, considere a segunda escavação. O local do prêmio varia.",
-      "Rúpias para várias escavações."
+      "Link criança, à noite. Leve 30 rupias para a escavação premiada, além do dinheiro para testar outros montes.",
+      "Quando Dampé pedir mais 20 rupias para continuar uma escavação, pague. Um pedido de apenas mais 5 ou 10 costuma indicar uma pedra."
     ],
     "en": [
       "Dampé’s digging tour",
       "Find the gravekeeper in the cemetery after dark.",
       "Pay 10 rupees for a soil spot. A hard object can prompt a second dig. Try more spots if he does not find the prize.",
-      "Rupees for several digs."
+      "Child Link at night. Bring 30 rupees for the winning dig, plus spare rupees to test other mounds.",
+      "When Dampé asks for another 20 rupees to continue a dig, pay him. An extra charge of only 5 or 10 can indicate a rock."
     ],
     "es": [
       "Las excavaciones de Dampé",
       "Busca al sepulturero en el cementerio de noche.",
       "Paga 10 rupias por punto. Si detecta algo duro, podrás pagar otra excavación. Prueba otro montículo si no sale el premio.",
-      "Rupias para varias excavaciones."
-    ]
+      "Link niño de noche. Lleva 30 rupias para la excavación premiada y más para probar otros montículos.",
+      "Cuando Dampé pida 20 rupias más para seguir cavando, paga. Un recargo de solo 5 o 10 puede indicar una piedra."
+    ],
+    "night": true
   },
   {
     "id": "heart-004",
     "category": "heart",
     "area": "Lon Lon Ranch",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O depósito do rancho",
       "Entre na construção do canto sudoeste do rancho.",
       "Empurre as caixas até desobstruir a passagem baixa e rasteje para o outro lado.",
-      "Link criança."
+      "Link criança.",
+      "Contorne o cercado até a torre isolada. A entrada baixa fica atrás das caixas, e o coração está no aposento de pedra do outro lado."
     ],
     "en": [
       "The ranch storeroom",
       "Enter the building in the ranch’s south-west corner.",
       "Shift the crates out of the way, then crawl through the low passage.",
-      "Young Link."
+      "Young Link.",
+      "Go around the paddock to the detached tower. Look behind the crates for the crawlspace. The piece is in the stone room beyond."
     ],
     "es": [
       "El almacén del rancho",
       "Entra en la construcción del extremo suroeste del rancho.",
       "Mueve las cajas hasta despejar el hueco y pasa agachado.",
-      "Link niño."
+      "Link niño.",
+      "Rodea el cercado hasta la torre aislada. Busca el hueco bajo detrás de las cajas. La pieza está en la sala de piedra del otro lado."
     ]
   },
   {
@@ -104,24 +118,27 @@
     "category": "heart",
     "area": "Gerudo Valley",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "Baú na borda do cânion",
       "Procure a Cucco do lado da entrada da ponte.",
       "Salte com a Cucco para a plataforma com o baú, ao sul da ponte, e abra-o.",
-      "Cucco."
+      "Cucco.",
+      "Da entrada da ponte no lado de Hyrule, salte à esquerda com a Cucco. Mire na prateleira de rocha com o baú, acima do rio."
     ],
     "en": [
       "Canyon ledge chest",
       "Look for the Cucco near the approach to the bridge.",
       "Glide south of the bridge to the ledge with the chest and open it.",
-      "Cucco."
+      "Cucco.",
+      "From the Hyrule side of the bridge, jump left holding the Cucco. Aim for the rock shelf with a chest above the river."
     ],
     "es": [
       "Cofre en el saliente del cañón",
       "Busca la cuco junto a la entrada del puente.",
       "Planea hasta el saliente al sur del puente y abre el cofre.",
-      "Cuco."
+      "Cuco.",
+      "Desde el lado de Hyrule del puente, salta a la izquierda con la cuco. Apunta a la repisa de roca con el cofre sobre el río."
     ]
   },
   {
@@ -129,24 +146,27 @@
     "category": "heart",
     "area": "Gerudo Valley",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "Atrás da cachoeira",
       "Pegue a Cucco perto da ponte e desça ao lado oeste do rio.",
       "Siga para o norte, passe por trás da água e suba os degraus.",
-      "Cucco."
+      "Cucco.",
+      "Plane até a margem junto à vaca. Siga os degraus de pedra e passe pela faixa estreita atrás da água para alcançar o nicho."
     ],
     "en": [
       "Behind the falls",
       "Take the Cucco by the bridge and glide to the river’s west bank.",
       "Head north and go up the steps behind the waterfall.",
-      "Cucco."
+      "Cucco.",
+      "Glide down to the bank near the cow. Climb the stone steps and take the narrow path behind the water to the recess."
     ],
     "es": [
       "Tras la cascada",
       "Toma la cuco junto al puente y baja a la orilla oeste del río.",
       "Ve hacia el norte y sube los peldaños detrás de la cascada.",
-      "Cuco."
+      "Cuco.",
+      "Planea hasta la orilla junto a la vaca. Sube los peldaños de piedra y toma el sendero estrecho tras la cascada hasta el hueco."
     ]
   },
   {
@@ -154,24 +174,27 @@
     "category": "heart",
     "area": "Lake Hylia",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Fishing_Pond",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O primeiro troféu de pesca",
       "Vá ao pesqueiro do lago e pague ao atendente.",
       "Busque um peixe grande perto do meio da água. Pesque um de pelo menos 50 cm com a isca comum e mostre ao atendente.",
-      "10 rúpias. Isca comum."
+      "10 rúpias. Isca comum.",
+      "Quando um peixe grande morder, recolha a linha e peça ao atendente para medir a captura. Continue pescando se ela ficar abaixo de 50 cm."
     ],
     "en": [
       "The first fishing prize",
       "Pay the attendant at the lakeside Fishing Pond.",
       "Cast towards a large fish near the middle. Bring the attendant a catch of at least 50 cm using the ordinary lure.",
-      "10 rupees. Ordinary lure."
+      "10 rupees. Ordinary lure.",
+      "Reel in when a large fish bites and have the attendant measure it. Keep fishing if it falls short of 50 cm."
     ],
     "es": [
       "El primer premio de pesca",
       "Paga al encargado del estanque de pesca del lago.",
       "Lanza hacia un pez grande cerca del centro. Captura uno de al menos 50 cm con el señuelo normal y enséñaselo al encargado.",
-      "10 rupias. Señuelo normal."
+      "10 rupias. Señuelo normal.",
+      "Recoge el sedal cuando pique un pez grande y pide al encargado que lo mida. Sigue pescando si mide menos de 50 cm."
     ]
   },
   {
@@ -179,24 +202,27 @@
     "category": "heart",
     "area": "Lost Woods",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O jogo de repetir melodias",
       "Pegue a primeira saída à direita e desça até a dupla de Skull Kids.",
       "Suba no toco, use a ocarina e repita as melodias das três rodadas.",
-      "Ocarina."
+      "Ocarina.",
+      "Desça junto ao alvo de estilingue e suba no toco diante dos dois músicos. Continue após os dois primeiros prêmios em rupias."
     ],
     "en": [
       "The melody challenge",
       "Take the first right and drop down to the two Skull Kids.",
       "Stand on the stump, take out the ocarina and echo all three rounds.",
-      "Ocarina."
+      "Ocarina.",
+      "Drop down by the slingshot target and stand on the stump facing the two musicians. Keep playing after the two rupee prizes."
     ],
     "es": [
       "El desafío de las melodías",
       "Toma la primera salida a la derecha y baja junto a los dos Skull Kids.",
       "Toca la ocarina sobre el tocón y repite las melodías de las tres rondas.",
-      "Ocarina."
+      "Ocarina.",
+      "Baja junto a la diana del tirachinas y ponte en el tocón frente a los músicos. Sigue jugando tras los dos primeros premios de rupias."
     ]
   },
   {
@@ -204,24 +230,27 @@
     "category": "heart",
     "area": "Lost Woods",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "A música para o Skull Kid",
       "Siga pelo primeiro túnel à esquerda da entrada.",
       "Fique no toco vazio diante do Skull Kid e toque a Canção de Saria.",
-      "Canção de Saria."
+      "Canção de Saria.",
+      "Na clareira da esquerda, procure o Skull Kid sozinho. O toco correto está vazio e fica de frente para ele."
     ],
     "en": [
       "A song for the Skull Kid",
       "Take the first left tunnel from the entrance.",
       "Stand on the empty stump facing the Skull Kid and play Saria’s Song.",
-      "Saria’s Song."
+      "Saria’s Song.",
+      "In the clearing on the left, look for the lone Skull Kid. Use the empty stump directly opposite him."
     ],
     "es": [
       "Una canción para el Skull Kid",
       "Toma el primer túnel de la izquierda desde la entrada.",
       "Súbete al tocón vacío frente al Skull Kid y toca la Canción de Saria.",
-      "Canción de Saria."
+      "Canción de Saria.",
+      "En el claro de la izquierda, busca al Skull Kid que está solo. Usa el tocón vacío justo enfrente."
     ]
   },
   {
@@ -229,49 +258,56 @@
     "category": "heart",
     "area": "Hyrule Castle Town",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "Richard, o cão perdido",
       "À noite, procure Mamamu Yan perto da entrada da cidade.",
       "No beco noroeste, interaja com os cães brancos até achar o que dá uma volta completa antes de seguir Link. Leve-o à dona.",
-      "Mostre antes a carta de Zelda ao guarda de Kakariko."
+      "Mostre antes a carta de Zelda ao guarda de Kakariko.",
+      "Procure os cães na viela ao lado da galeria de tiro. Richard tem um latido mais agudo. Se Mamamu Yan recusar o cão, volte e tente outro."
     ],
     "en": [
       "Richard the lost dog",
       "Find Mamamu Yan near the town entrance at night.",
       "Check the white dogs around the north-west alley. Richard spins once before following you. Lead him back to his owner.",
-      "Show Zelda’s Letter to the Kakariko guard first."
+      "Show Zelda’s Letter to the Kakariko guard first.",
+      "Look beside the shooting gallery for the dogs. Richard has a higher bark. If Mamamu Yan rejects the dog, go back and try another."
     ],
     "es": [
       "Richard, el perro perdido",
       "Busca a Mamamu Yan de noche cerca de la entrada de la ciudad.",
       "Prueba los perros blancos del callejón noroeste. Richard da una vuelta antes de seguirte. Llévalo con su dueña.",
-      "Muestra antes la carta de Zelda al guardia de Kakariko."
-    ]
+      "Muestra antes la carta de Zelda al guardia de Kakariko.",
+      "Busca los perros junto a la galería de tiro. Richard ladra más agudo. Si Mamamu Yan no reconoce al perro, vuelve y prueba con otro."
+    ],
+    "night": true
   },
   {
     "id": "heart-011",
     "category": "heart",
     "area": "Goron City",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O vaso giratório",
-      "Vá à sala de Darunia e acenda um graveto na chama.",
+      "Procure o vaso grande no fundo da Cidade Goron. Se não estiver girando, leve fogo do quarto de Darunia até as tochas ao redor.",
       "Acenda as tochas do saguão para pôr o vaso em movimento. Arremesse uma bomba pela boca do vaso e procure a recompensa quando a face sorridente parar à frente.",
-      "Graveto Deku. Bolsa de bombas ou flor-bomba com pulseira Goron."
+      "Graveto Deku. Bolsa de bombas ou flor-bomba com pulseira Goron.",
+      "Lance de um andar acima do vaso para alcançar a abertura. Se caírem apenas rupias, tente de novo. O coração cai perto da base."
     ],
     "en": [
       "The spinning pot",
-      "Light a stick in Darunia’s chamber.",
+      "Find the large pot at the bottom of Goron City. If it is stationary, carry fire from Darunia’s room to the surrounding torches.",
       "Light the hall torches to start the pot rotating. Toss a bomb into its opening and look for the prize when the smiling face stops in front.",
-      "Deku Stick. Bomb Bag, or Bomb Flower with Goron Bracelet."
+      "Deku Stick. Bomb Bag, or Bomb Flower with Goron Bracelet.",
+      "Throw from a floor above the pot so the bomb reaches its opening. Try again if you only get rupees. The piece falls near the base."
     ],
     "es": [
       "La vasija giratoria",
-      "Enciende un palo en la sala de Darunia.",
+      "Busca la gran vasija en el nivel inferior de Ciudad Goron. Si no gira, lleva fuego del cuarto de Darunia a las antorchas cercanas.",
       "Enciende las antorchas del salón para que gire la vasija. Lanza una bomba dentro y busca el premio cuando la cara sonriente quede delante.",
-      "Palo Deku. Saco de bombas o flor bomba con brazalete goron."
+      "Palo Deku. Saco de bombas o flor bomba con brazalete goron.",
+      "Lanza desde un piso por encima de la vasija para alcanzar la abertura. Si solo salen rupias, repite. La pieza cae cerca de la base."
     ]
   },
   {
@@ -279,24 +315,27 @@
     "category": "heart",
     "area": "Death Mountain Crater",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O vendedor da cratera",
       "Entre na cratera pelo cume e desça à esquerda até o Deku vendedor.",
       "Rebata o projétil com o escudo, fale com o mercador e compre o fragmento antes que o calor esgote seus corações.",
-      "Escudo e 100 rúpias."
+      "Escudo e 100 rúpias.",
+      "Da entrada pelo cume, desça pelo caminho alto para oeste. Passe pela primeira rede e use a próxima à esquerda. Após comprar a peça, volte pela mesma rede."
     ],
     "en": [
       "The crater merchant",
       "Enter from the summit and drop left to the Deku merchant.",
       "Reflect its shot with your shield and buy the piece before the heat drains your health.",
-      "Shield and 100 rupees."
+      "Shield and 100 rupees.",
+      "From the summit entrance, follow the upper path downhill to the west. Pass the first climbing net and take the next one on the left. Climb back up after buying the piece."
     ],
     "es": [
       "El comerciante del cráter",
       "Entra por la cima y baja a la izquierda hacia el mercader deku.",
       "Rebota su disparo con el escudo y compra la pieza antes de perder la salud por el calor.",
-      "Escudo y 100 rupias."
+      "Escudo y 100 rupias.",
+      "Desde la entrada de la cima, sigue cuesta abajo hacia el oeste. Pasa la primera red y usa la siguiente a la izquierda. Tras comprar la pieza, vuelve por la misma red."
     ]
   },
   {
@@ -304,49 +343,55 @@
     "category": "heart",
     "area": "Death Mountain Crater",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "A grade abaixo do cume",
       "Na entrada superior da cratera, olhe para a parede voltada ao centro.",
       "Desça pela grade metálica até o nicho. A túnica Goron ajuda na rota adulta.",
-      "Acesso ao cume. Proteção contra o calor recomendada."
+      "Acesso ao cume. Proteção contra o calor recomendada.",
+      "Perto das caixas na entrada superior, desça pela rede à direita. Pare no recuo entre as duas redes, recolha a peça e volte sem seguir para a lava."
     ],
     "en": [
       "The grate below the summit",
       "At the upper entrance, look towards the wall facing the crater’s centre.",
       "Climb the metal mesh down to the alcove. The Goron Tunic helps on the adult route.",
-      "Summit access. Heat protection recommended."
+      "Summit access. Heat protection recommended.",
+      "At the upper entrance, go down the climbing net to the right of the crates. Stop in the recess between the nets, take the piece and climb back up before reaching the lava."
     ],
     "es": [
       "La rejilla bajo la cima",
       "Desde la entrada superior, mira la pared que da al centro del cráter.",
       "Baja por la rejilla hasta el nicho. La túnica goron ayuda en la ruta adulta.",
-      "Acceso a la cima. Se recomienda protección contra el calor."
+      "Acceso a la cima. Se recomienda protección contra el calor.",
+      "En la entrada superior, baja por la red a la derecha de las cajas. Para en el hueco entre las redes, recoge la pieza y sube sin bajar a la lava."
     ]
   },
   {
     "id": "heart-014",
     "category": "heart",
     "area": "Kakariko Village",
-    "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "era": "child",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O telhado de Impa",
       "No cume da Montanha da Morte, fale com a coruja quando ela oferecer carona.",
-      "Ao chegar no telhado da casa de Impa, olhe para o sul e pule para a cobertura mais baixa. Adulto pode subir usando o gancho nas trepadeiras a leste.",
-      "Carona de Kaepora Gaebora ou gancho."
+      "Pegue carona com a coruja no cume da Montanha da Morte. Quando ela soltar Link no telhado, siga para o sul e salte para o telhado mais baixo.",
+      "Link criança e carona de Kaepora Gaebora.",
+      "Do telhado onde a coruja deixa Link, atravesse as telhas azuis para o sul. Pule para o telhado vermelho mais baixo, ao lado do curral da vaca."
     ],
     "en": [
       "Impa’s roof",
       "Speak to the owl at Death Mountain Summit when he offers a lift.",
-      "After landing on Impa’s house, drop south to the lower roof. Adult Link can use the Hookshot on the vines to the east.",
-      "Lift from Kaepora Gaebora or Hookshot."
+      "Ride the owl down from Death Mountain Summit. From the drop-off roof, head south and jump down to the lower roof.",
+      "Child Link and a lift from Kaepora Gaebora.",
+      "From the owl’s drop-off, cross the blue roofs southward. Land on the lower red roof beside the cow pen."
     ],
     "es": [
       "El tejado de Impa",
       "Habla con el búho en la cima de la Montaña de la Muerte cuando ofrezca llevarte.",
-      "Desde el tejado de Impa, salta hacia el sur al tejado más bajo. De adulto puedes subir con el gancho por las enredaderas del este.",
-      "Viaje con Kaepora Gaebora o gancho."
+      "Baja con el búho desde la cima de la Montaña de la Muerte. Desde el tejado donde te deja, ve al sur y salta al tejado inferior.",
+      "Link niño y un viaje con Kaepora Gaebora.",
+      "Desde el tejado donde te deja el búho, cruza los tejados azules hacia el sur. Baja al tejado rojo junto al corral de la vaca."
     ]
   },
   {
@@ -354,24 +399,27 @@
     "category": "heart",
     "area": "Hyrule Castle Town",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "Boliche de Bombchus",
       "Ao entrar no mercado, procure a sala de boliche à esquerda.",
       "Acerte os alvos com os Bombchus e vença três vezes para chegar ao prêmio do fragmento.",
-      "Conclua a Caverna dos Dodongos e leve rúpias."
+      "Conclua a Caverna dos Dodongos e leve rúpias.",
+      "A entrada do boliche fica à esquerda ao chegar à praça. Cada jogo custa 10 rupias. As duas vitórias anteriores dão Bombchus e a bolsa de bombas maior."
     ],
     "en": [
       "Bombchu Bowling prize",
       "Look for the bowling alley on the left as you enter the market.",
       "Guide Bombchus into the targets. Win three rounds to reach the heart reward.",
-      "Clear Dodongo’s Cavern and bring rupees."
+      "Clear Dodongo’s Cavern and bring rupees.",
+      "Find the bowling alley on the left as you enter the square. A game costs 10 rupees. The two earlier wins give Bombchus and the Biggest Bomb Bag."
     ],
     "es": [
       "Premio de los bolos bombchu",
       "Busca la bolera a la izquierda al entrar en el mercado.",
       "Alcanza los blancos con bombchus. Gana tres rondas para obtener la pieza.",
-      "Completa la Cueva de los Dodongos y lleva rupias."
+      "Completa la Cueva de los Dodongos y lleva rupias.",
+      "Busca la bolera a la izquierda al llegar a la plaza. Cada partida cuesta 10 rupias. Los dos primeros premios son Bombchus y la bolsa de bombas más grande."
     ]
   },
   {
@@ -379,24 +427,27 @@
     "category": "heart",
     "area": "Zora River",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "A plataforma perto da entrada Zora",
       "Pegue a Cucco atrás do cercado junto ao vendedor de feijões.",
       "Suba o rio com a ave. Perto da entrada do Domínio Zora, vire para trás e plane até a plataforma.",
-      "Cucco."
+      "Cucco.",
+      "Vá com a ave pela trilha alta até pouco antes da cascata da entrada do Domínio Zora. Vire de volta para o rio e mire na prateleira estreita coberta de grama."
     ],
     "en": [
       "The ledge by the Zora entrance",
       "Take the Cucco behind the gate by the bean seller.",
       "Carry it upstream to the Domain entrance. Turn back and glide to the ledge with the piece.",
-      "Cucco."
+      "Cucco.",
+      "Carry the bird up the high path to just before the waterfall at Zora’s Domain. Turn back towards the river and aim for the narrow grassy ledge."
     ],
     "es": [
       "El saliente junto a la entrada zora",
       "Toma la cuco que hay tras la valla del vendedor de judías.",
       "Llévala río arriba hasta la entrada de la Región de los Zora. Date la vuelta y planea al saliente.",
-      "Cuco."
+      "Cuco.",
+      "Lleva el ave por el sendero alto hasta justo antes de la cascada de la Región de los Zora. Date la vuelta hacia el río y apunta a la repisa estrecha con hierba."
     ]
   },
   {
@@ -404,24 +455,27 @@
     "category": "heart",
     "area": "Zora River",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O pilar no meio do rio",
       "Do meio do rio, alcance a ilha alta escalando as trepadeiras na margem sul.",
       "Abra a gruta ao sul e pegue a segunda Cucco. Volte à superfície e plane até o pilar. Adulto pode usar a planta de um feijão plantado na infância.",
-      "Cucco e acesso à gruta, ou feijão mágico."
+      "Cucco e acesso à gruta, ou feijão mágico.",
+      "A segunda Cucco fica na gruta da ilha grande, junto aos dois pilares com ladrilhos azuis. Use as pequenas ilhas com musgo para avançar até a peça."
     ],
     "en": [
       "The pillar in the river",
       "At the midpoint of the river, use the southern vines to reach the high island.",
       "Open the grotto on the south side and get the second Cucco. Return above ground and glide to the pillar. Adult Link can use a bean plant seeded in childhood.",
-      "Cucco and grotto access, or Magic Bean."
+      "Cucco and grotto access, or Magic Bean.",
+      "The second Cucco is in the grotto on the big island, by the two blue-tiled pillars. Follow the small mossy islets to reach the piece."
     ],
     "es": [
       "El pilar en mitad del río",
       "A mitad del río, trepa por las enredaderas del sur hasta la isla alta.",
       "Abre la gruta del sur y toma la segunda cuco. Sal y planea hasta el pilar. De adulto sirve la planta de una judía sembrada de niño.",
-      "Cuco y acceso a la gruta, o judía mágica."
+      "Cuco y acceso a la gruta, o judía mágica.",
+      "La segunda cuco está en la gruta de la isla grande, junto a los dos pilares con azulejos azules. Avanza por los islotes con musgo hasta la pieza."
     ]
   },
   {
@@ -429,24 +483,27 @@
     "category": "heart",
     "area": "Zora Domain",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "As tochas da cachoeira",
       "Comece pela chama na câmara do Rei Zora.",
       "Carregue a chama por escadas e águas rasas, acendendo as tochas. As duas finais ficam atrás da cachoeira, junto ao baú que aparece.",
-      "Graveto Deku."
+      "Graveto Deku.",
+      "O baú aparece no caminho atrás da cascata quando todas as tochas ficam acesas. Use o Fogo de Din para acender juntas as duas tochas finais se o graveto apagar."
     ],
     "en": [
       "The waterfall torches",
       "Start at the flame in King Zora’s chamber.",
       "Carry fire down the stairs and across the shallows, lighting each torch. The last two are behind the falls, where the chest appears.",
-      "Deku Stick."
+      "Deku Stick.",
+      "The chest appears on the path behind the falls once every torch is lit. Use Din’s Fire to light the last pair together if the stick goes out."
     ],
     "es": [
       "Las antorchas de la cascada",
       "Empieza en la llama de la sala del rey zora.",
       "Lleva el fuego por las escaleras y el agua baja para encender las antorchas. Las dos últimas están tras la cascada, donde aparece el cofre.",
-      "Palo Deku."
+      "Palo Deku.",
+      "El cofre aparece en el camino tras la cascada cuando están encendidas todas las antorchas. Usa el Fuego de Din para encender juntas las dos últimas si se apaga el palo."
     ]
   },
   {
@@ -454,24 +511,27 @@
     "category": "heart",
     "area": "Kakariko Village",
     "era": "adult",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "A saída para o moinho",
       "Abra o túmulo de Dampé na primeira lápide à esquerda no norte do cemitério.",
       "Siga o fantasma, ganhe o gancho e mire no alvo da saída. Dentro do moinho, pule para a plataforma do fragmento.",
-      "Gancho da primeira corrida."
+      "Gancho da primeira corrida.",
+      "A saída do túmulo leva ao piso alto do moinho. Espere a viga giratória alinhar com a borda ao redor do eixo central e pule para pegar o coração."
     ],
     "en": [
       "The windmill shortcut",
       "Open Dampé’s tomb at the first grave on the left in the north of the graveyard.",
       "Follow the ghost to earn the Hookshot. Use it at the exit and jump to the piece inside the windmill.",
-      "Hookshot from the first race."
+      "Hookshot from the first race.",
+      "The tomb exit leads to the windmill’s upper floor. Wait for the rotating beam to line up with the ledge around the middle shaft, then jump for the piece."
     ],
     "es": [
       "El atajo del molino",
       "Abre la tumba de Dampé en la primera lápida de la izquierda, al norte del cementerio.",
       "Sigue al fantasma para obtener el gancho. Úsalo a la salida y salta a la plataforma dentro del molino.",
-      "Gancho de la primera carrera."
+      "Gancho de la primera carrera.",
+      "La salida de la tumba lleva al piso alto del molino. Espera a que la viga giratoria se alinee con la plataforma junto al eje y salta para recoger la pieza."
     ]
   },
   {
@@ -479,24 +539,27 @@
     "category": "heart",
     "area": "Graveyard",
     "era": "adult",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "A revanche contra Dampé",
       "Volte ao túmulo de Dampé depois da primeira corrida.",
       "Repita o percurso e chegue à linha de chegada em até um minuto.",
-      "Gancho já obtido."
+      "Gancho já obtido.",
+      "Na segunda corrida, corra nas retas, contorne as chamas e passe de lado pelos ReDeads para evitar o olhar deles. Abra o baú na última câmara."
     ],
     "en": [
       "Dampé’s second race",
       "Return to Dampé’s tomb after your first run.",
       "Race through his tunnels again and finish in one minute or less.",
-      "Hookshot already obtained."
+      "Hookshot already obtained.",
+      "On the second run, sprint along the straights, skirt the fire pits and pass the ReDeads from the side to avoid their gaze. Open the chest in the last chamber."
     ],
     "es": [
       "La segunda carrera de Dampé",
       "Vuelve a la tumba de Dampé después de la primera carrera.",
       "Repite el recorrido y termina en un minuto o menos.",
-      "Haber conseguido el gancho."
+      "Haber conseguido el gancho.",
+      "En la segunda carrera, corre en las rectas, esquiva las llamas y pasa de lado junto a los ReDeads para evitar su mirada. Abre el cofre de la última sala."
     ]
   },
   {
@@ -504,24 +567,27 @@
     "category": "heart",
     "area": "Kakariko Village",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "Prêmio por 50 fichas",
       "Entre na Casa dos Skulltulas em Kakariko.",
       "Depois de coletar 50 fichas douradas, converse com o morador que ficou livre da maldição.",
-      "50 fichas de Skulltula Dourada."
+      "50 fichas de Skulltula Dourada.",
+      "A casa da família amaldiçoada fica perto da saída para o cemitério. Entre e converse com o filho libertado pelo marco de 50 fichas."
     ],
     "en": [
       "Reward for 50 tokens",
       "Visit the House of Skulltula in Kakariko.",
       "Once you have 50 gold tokens, talk to the resident freed by your collection.",
-      "50 Gold Skulltula Tokens."
+      "50 Gold Skulltula Tokens.",
+      "The cursed family’s house is near the road to the graveyard. Inside, talk to the son freed by reaching 50 tokens."
     ],
     "es": [
       "Premio por 50 símbolos",
       "Visita la Casa de las Skulltulas en Kakariko.",
       "Con 50 símbolos dorados, habla con el habitante liberado de la maldición.",
-      "50 símbolos de skulltula dorada."
+      "50 símbolos de skulltula dorada.",
+      "La casa de la familia maldita está cerca del camino al cementerio. Dentro, habla con el hijo liberado al llegar a los 50 símbolos."
     ]
   },
   {
@@ -529,24 +595,27 @@
     "category": "heart",
     "area": "Graveyard",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "A folha do cemitério",
       "Procure o solo macio à esquerda da entrada.",
       "Plante um feijão na infância. Volte adulto, suba na folha e desça na plataforma elevada.",
-      "Feijão mágico e duas idades."
+      "Feijão mágico e duas idades.",
+      "O canteiro fica à esquerda, depois dos primeiros degraus. De adulto, desça da planta quando ela passar pelo muro antigo. A peça está sobre o bloco do outro lado."
     ],
     "en": [
       "The graveyard bean lift",
       "Find the soft soil to the left of the entrance.",
       "Plant a bean as a child. Come back as an adult and ride the leaf to the high platform.",
-      "Magic Bean and both ages."
+      "Magic Bean and both ages.",
+      "The soil lies to the left past the first steps. As an adult, step off the plant after it clears the old wall. The piece is on the block beyond."
     ],
     "es": [
       "La hoja del cementerio",
       "Busca la tierra blanda a la izquierda de la entrada.",
       "Planta una judía de niño. Regresa de adulto y usa la hoja para llegar a la plataforma alta.",
-      "Judía mágica y ambas edades."
+      "Judía mágica y ambas edades.",
+      "La tierra blanda queda a la izquierda tras los primeros escalones. De adulto, baja de la planta cuando haya pasado sobre el muro antiguo. La pieza está en el bloque del otro lado."
     ]
   },
   {
@@ -554,24 +623,27 @@
     "category": "heart",
     "area": "Death Mountain Trail",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "Acima da Caverna dos Dodongos",
       "Junto à passagem da caverna, procure um quadrado de terra macia.",
       "Plante um feijão com Link criança. Quando voltar adulto, use a folha e pule no patamar acima da entrada.",
-      "Feijão mágico e duas idades."
+      "Feijão mágico e duas idades.",
+      "Da trilha, procure o canteiro junto à placa perto da caverna. De adulto, use a planta e termine a subida pela pedra até o nicho acima da entrada."
     ],
     "en": [
       "Above Dodongo’s Cavern",
       "Find the soft-soil patch beside the cavern entrance.",
       "Plant a bean with Young Link. Ride the grown leaf as an adult and step onto the ledge above the entrance.",
-      "Magic Bean and both ages."
+      "Magic Bean and both ages.",
+      "Look beside the trail sign near the cavern for soft soil. As an adult, use the plant and climb the last stretch of rock to the recess above the entrance."
     ],
     "es": [
       "Sobre la Cueva de los Dodongos",
       "Encuentra la tierra blanda junto a la entrada de la cueva.",
       "Planta una judía de niño. Vuelve de adulto y usa la hoja para saltar a la repisa sobre la entrada.",
-      "Judía mágica y ambas edades."
+      "Judía mágica y ambas edades.",
+      "Busca tierra blanda junto al cartel del sendero cerca de la cueva. De adulto, usa la planta y trepa el último tramo de roca hasta el hueco sobre la entrada."
     ]
   },
   {
@@ -579,24 +651,27 @@
     "category": "heart",
     "area": "Hyrule Field",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "A senha do mercador",
       "Do portão de Castle Town, procure o chão rachado a leste da ponte levadiça e a árvore próxima.",
-      "Leia o pensamento da fada com Link adulto. Volte criança, abra a gruta com uma bomba e diga a senha ao mercador para comprar o fragmento.",
-      "Bomba, 100 rúpias e viagem entre as idades."
+      "Leia a lembrança da fada com Link adulto. Volte como criança, entre na gruta, use a senha aprendida e compre o coração.",
+      "As duas eras de Link, 100 rupias e uma bomba se a entrada estiver coberta.",
+      "Na visita de adulto, use Navi para ler a lembrança na árvore perto da muralha. Na de criança, procure o buraco na grama do fosso junto à torre. Abra-o com bomba se a pedra rachada ainda o cobrir."
     ],
     "en": [
       "The merchant’s password",
       "From the Castle Town gate, look for cracked ground east of the drawbridge and the nearby tree.",
-      "Read the Fairy Thought as an adult. Return as a child, blast open the grotto in-game and use the password to buy the piece.",
-      "Bomb, 100 rupees and time travel."
+      "Read the fairy thought as Adult Link. Return as a child, enter the grotto, give the password you learned and buy the piece.",
+      "Both eras, 100 rupees and a bomb if the entrance is covered.",
+      "On the adult visit, have Navi read the memory on the tree near the wall. As a child, find the hole in the grass by the moat and tower. Use a bomb if the cracked cover is still there."
     ],
     "es": [
       "La contraseña del mercader",
       "Desde la puerta de la ciudadela, busca suelo agrietado al este del puente levadizo y el árbol cercano.",
-      "Lee el pensamiento de hada de adulto. Vuelve de niño, abre la gruta con una bomba y compra la pieza tras dar la contraseña.",
-      "Bomba, 100 rupias y viaje en el tiempo."
+      "Lee el recuerdo del hada de adulto. Vuelve de niño, entra en la gruta, da la contraseña y compra la pieza.",
+      "Las dos eras de Link, 100 rupias y una bomba si la entrada está tapada.",
+      "De adulto, haz que Navi lea el recuerdo en el árbol junto a la muralla. De niño, busca el agujero en la hierba del foso al lado de la torre. Usa una bomba si aún lo cubre la roca agrietada."
     ]
   },
   {
@@ -604,24 +679,27 @@
     "category": "heart",
     "area": "Hyrule Field",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O baú em duas épocas",
       "Na direção do Vale Gerudo, procure um baú sob a rocha elevada a noroeste do Rancho Lon Lon.",
       "Leia o pensamento da fada junto ao baú aberto com Link adulto. Abra o mesmo baú depois de voltar à infância.",
-      "Viagem entre as idades."
+      "Viagem entre as idades.",
+      "Procure a sombra sob a parede avermelhada do cânion, a nordeste do caminho para o Vale Gerudo. O baú já está aberto com Link adulto, por isso leia a lembrança antes de voltar no tempo."
     ],
     "en": [
       "The chest in two eras",
       "On the way towards Gerudo Valley, look under the rocky ledge north-west of Lon Lon Ranch.",
       "Read the Fairy Thought by the open chest as an adult. Return as Young Link to open the chest yourself.",
-      "Time travel."
+      "Time travel.",
+      "Look in the shade beneath the red canyon wall, north-east of the approach to Gerudo Valley. The chest is already open in the adult era. Read the memory before travelling back."
     ],
     "es": [
       "El cofre en dos épocas",
       "Camino al Valle Gerudo, mira bajo la roca elevada al noroeste del Rancho Lon Lon.",
       "Lee el pensamiento de hada junto al cofre abierto de adulto. Regresa de niño y abre ese mismo cofre.",
-      "Viaje en el tiempo."
+      "Viaje en el tiempo.",
+      "Busca la sombra bajo la pared roja del cañón, al noreste del camino hacia el Valle Gerudo. El cofre ya está abierto de adulto. Lee el recuerdo antes de volver en el tiempo."
     ]
   },
   {
@@ -629,24 +707,27 @@
     "category": "heart",
     "area": "Zora River",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "A tempestade dos sapos",
       "Na metade do rio, procure o sapo no toco junto à margem norte.",
       "Use a ocarina para reunir o grupo e toque a Canção das Tempestades.",
-      "Canção das Tempestades."
+      "Canção das Tempestades.",
+      "Aprenda a Canção das Tempestades no moinho de Kakariko com Link adulto. Volte como criança e toque do tronco voltado para os sapos, no meio do Rio Zora."
     ],
     "en": [
       "A storm for the frogs",
       "Look for the frog on a stump on the north bank, halfway up the river.",
       "Take out the ocarina to gather the other frogs and play the Song of Storms.",
-      "Song of Storms."
+      "Song of Storms.",
+      "Learn the Song of Storms in Kakariko’s windmill as an adult. Return as a child and play from the log facing the frogs halfway up Zora River."
     ],
     "es": [
       "La tormenta de las ranas",
       "A mitad del río, busca la rana del tocón junto a la orilla norte.",
       "Saca la ocarina para reunir al grupo y toca la Canción de las Tormentas.",
-      "Canción de las Tormentas."
+      "Canción de las Tormentas.",
+      "Aprende la Canción de las Tormentas en el molino de Kakariko de adulto. Vuelve de niño y toca desde el tronco frente a las ranas a mitad del Río Zora."
     ]
   },
   {
@@ -654,24 +735,27 @@
     "category": "heart",
     "area": "Zora River",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "Os cinco sapos cantores",
       "Volte ao toco dos sapos na margem norte, no meio do rio.",
       "Toque as canções de Zelda, Saria, Epona, do Sol e do Tempo. Depois, use a nota do sapo que tem um inseto sobre a cabeça em cada rodada.",
-      "Cinco melodias indicadas."
+      "Cinco melodias indicadas.",
+      "Depois das cinco apresentações, tire a ocarina de novo. Durante o jogo, acompanhe o inseto com os olhos e use a nota do sapo sobre o qual ele parar."
     ],
     "en": [
       "The five frog tenors",
       "Return to the frogs’ stump on the north bank halfway up the river.",
       "Play Zelda’s Lullaby, Saria’s Song, Epona’s Song, Sun’s Song and Song of Time. Then match each note to the frog under the insect.",
-      "The five listed songs."
+      "The five listed songs.",
+      "After all five songs, take out the ocarina again. In the game, watch the insect and use the note for whichever frog it hovers over."
     ],
     "es": [
       "Las cinco ranas cantoras",
       "Regresa al tocón de las ranas en la orilla norte, a mitad del río.",
       "Toca las canciones de Zelda, Saria y Epona, y las del Sol y del Tiempo. Luego responde con la nota de la rana bajo el insecto.",
-      "Las cinco melodías indicadas."
+      "Las cinco melodías indicadas.",
+      "Tras tocar las cinco canciones, vuelve a sacar la ocarina. En el juego, mira al insecto y toca la nota de la rana sobre la que se pare."
     ]
   },
   {
@@ -679,24 +763,27 @@
     "category": "heart",
     "area": "Lake Hylia",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O telhado do laboratório",
       "Procure a terra macia ao lado do Laboratório do Lago.",
       "Plante um feijão quando criança. De adulto, suba na folha, pule no telhado e escale até o alto. Outra opção é chamar o espantalho e alcançá-lo com o gancho longo.",
-      "Feijão mágico ou Canção do Espantalho e gancho longo."
+      "Feijão mágico ou Canção do Espantalho e gancho longo.",
+      "Perto da parede externa do laboratório, procure o canteiro entre os barris e sacos. De adulto, vá até o topo da torre pelas escadas do acesso elevado."
     ],
     "en": [
       "The laboratory roof",
       "Find the soft soil next to the Lakeside Laboratory.",
       "Plant a bean as a child. As an adult, ride the leaf, step onto the roof and climb to the top. Alternatively summon the scarecrow and use the Longshot.",
-      "Magic Bean or Scarecrow’s Song and Longshot."
+      "Magic Bean or Scarecrow’s Song and Longshot.",
+      "Look for the patch by the barrels and sacks against the laboratory wall. As an adult, use the ladders from the elevated access to reach the top of the tower."
     ],
     "es": [
       "El tejado del laboratorio",
       "Busca tierra blanda junto al laboratorio del lago.",
       "Planta una judía de niño. Vuelve de adulto, usa la hoja, salta al tejado y sube. También puedes invocar al espantapájaros y usar el gancho largo.",
-      "Judía mágica o Canción del Espantapájaros con gancho largo."
+      "Judía mágica o Canción del Espantapájaros con gancho largo.",
+      "Busca el cantero junto a los barriles y sacos de la pared del laboratorio. De adulto, sube por las escaleras del acceso elevado hasta lo alto de la torre."
     ]
   },
   {
@@ -704,24 +791,27 @@
     "category": "heart",
     "area": "Lake Hylia",
     "era": "adult",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O mergulho do cientista",
       "Entre no Laboratório do Lago e pule no tanque.",
       "Com a Escama Dourada, toque o fundo, suba e fale com o cientista para receber o fragmento.",
-      "Escama Dourada do pesqueiro."
+      "Escama Dourada do pesqueiro.",
+      "Use a própria ação de mergulhar até tocar o fundo do tanque. Em seguida, saia da água e fale com o pesquisador para receber a peça."
     ],
     "en": [
       "The scientist’s dive test",
       "Enter the Lakeside Laboratory and jump into the tank.",
       "Dive all the way down using the Golden Scale. Surface and report to the scientist.",
-      "Golden Scale from the Fishing Pond."
+      "Golden Scale from the Fishing Pond.",
+      "Dive under your own power until you touch the bottom of the tank. Then leave the water and talk to the researcher to receive the piece."
     ],
     "es": [
       "La prueba de buceo",
       "Entra al laboratorio del lago y salta al tanque.",
       "Llega al fondo con la escama dorada. Sal y habla con el científico para recibir la pieza.",
-      "Escama dorada del estanque de pesca."
+      "Escama dorada del estanque de pesca.",
+      "Bucea por tus propios medios hasta tocar el fondo del tanque. Sal del agua y habla con el investigador para recibir la pieza."
     ]
   },
   {
@@ -729,24 +819,27 @@
     "category": "heart",
     "area": "Death Mountain Crater",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O pilar sobre a lava",
       "Como criança, use o Bolero de Fogo e procure o solo macio perto da entrada do Templo do Fogo.",
       "Plante um feijão antes de perder muita vida com o calor. Volte adulto e use a folha para subir até o pilar.",
-      "Feijão mágico, Bolero de Fogo e duas idades."
+      "Feijão mágico, Bolero de Fogo e duas idades.",
+      "O canteiro fica junto ao pedestal do teletransporte. Quando a folha passar rente ao topo plano da rocha isolada acima da lava, salte para pegar a peça."
     ],
     "en": [
       "The pillar above the lava",
       "As Young Link, warp with Bolero of Fire and find the soft soil by the Fire Temple entrance.",
       "Plant a bean before the heat does too much damage. Return as Adult Link and ride the leaf to the pillar.",
-      "Magic Bean, Bolero of Fire and both ages."
+      "Magic Bean, Bolero of Fire and both ages.",
+      "The soft soil is next to the warp pedestal. Step off the leaf as it passes the flat top of the isolated rock above the lava."
     ],
     "es": [
       "El pilar sobre la lava",
       "De niño, toca el Bolero del Fuego para llegar a la tierra blanda junto al Templo del Fuego.",
       "Planta una judía antes de que el calor te quite demasiada vida. Vuelve de adulto y usa la hoja para llegar al pilar.",
-      "Judía mágica, Bolero del Fuego y ambas edades."
+      "Judía mágica, Bolero del Fuego y ambas edades.",
+      "La tierra blanda está junto al pedestal de teletransporte. Salta de la hoja cuando pase al lado de la cima plana de la roca aislada sobre la lava."
     ]
   },
   {
@@ -754,24 +847,27 @@
     "category": "heart",
     "area": "Zora Fountain",
     "era": "adult",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O fragmento no gelo",
       "Olhe para as plataformas de gelo a leste da fonte.",
       "Pule entre os blocos na direção da Caverna de Gelo até alcançar o fragmento.",
-      "Link adulto."
+      "Link adulto.",
+      "Do lado aberto da fonte, procure a sequência de blocos flutuantes. A peça fica em um dos blocos maiores, antes de entrar na caverna."
     ],
     "en": [
       "The piece on the ice",
       "Look for floating ice on the east side of the fountain.",
       "Hop along the floes towards the Ice Cavern until you reach the piece.",
-      "Adult Link."
+      "Adult Link.",
+      "From the open side of the fountain, look for the line of floating ice blocks. The piece sits on one of the larger blocks before the cavern entrance."
     ],
     "es": [
       "La pieza sobre el hielo",
       "Busca las placas de hielo al este de la fuente.",
       "Salta entre ellas hacia la Caverna de Hielo hasta alcanzar la pieza.",
-      "Link adulto."
+      "Link adulto.",
+      "Desde el lado abierto de la fuente, busca la hilera de bloques flotantes. La pieza está sobre uno de los grandes antes de entrar en la caverna."
     ]
   },
   {
@@ -779,24 +875,27 @@
     "category": "heart",
     "area": "Zora Fountain",
     "era": "adult",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O fundo da fonte",
       "Vá à água ao sair da Caverna de Gelo.",
       "Equipe as Botas de Ferro para afundar e procure o fragmento cercado de rúpias. A túnica Zora evita o limite curto de ar.",
-      "Botas de Ferro. Túnica Zora recomendada."
+      "Botas de Ferro. Túnica Zora recomendada.",
+      "Na água aberta diante da caverna, desça até o ponto mais fundo. O anel de rupias verdes indica o lugar onde está a peça."
     ],
     "en": [
       "The bottom of the fountain",
       "Head for the water outside the Ice Cavern.",
       "Equip Iron Boots and sink to the floor. Look for the piece among rupees. A Zora Tunic gives you time to search.",
-      "Iron Boots. Zora Tunic recommended."
+      "Iron Boots. Zora Tunic recommended.",
+      "From the open water in front of the cavern, sink to the deepest part. A ring of green rupees marks the place to look for the piece."
     ],
     "es": [
       "El fondo de la fuente",
       "Ve al agua al salir de la Caverna de Hielo.",
       "Ponte las botas de hierro y busca la pieza entre las rupias del fondo. La túnica zora te da tiempo para buscar.",
-      "Botas de hierro. Se recomienda la túnica zora."
+      "Botas de hierro. Se recomienda la túnica zora.",
+      "Desde el agua abierta frente a la cueva, hunde a Link hasta el punto más profundo. El círculo de rupias verdes señala la pieza."
     ]
   },
   {
@@ -804,49 +903,56 @@
     "category": "heart",
     "area": "Hyrule Castle Town",
     "era": "child",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O desafio dos baús",
       "Abra a loja de baús no beco oeste à noite.",
       "Escolha o baú com a chave cinco vezes seguidas. As Lentes da Verdade mostram o conteúdo. Abra o último baú para receber a peça.",
-      "Rúpias. Lentes da Verdade recomendadas."
+      "Rúpias. Lentes da Verdade recomendadas.",
+      "Use a lente em cada sala antes de abrir o primeiro baú. Escolha o que contém a chave, passe pela porta e repita até chegar à sala do prêmio."
     ],
     "en": [
       "The chest game",
       "Visit the chest shop in the west alley after dark.",
       "Pick the chest containing a key five times in a row. The Lenses of Truth reveal the contents. Open the prize chest at the end.",
-      "Rupees. Lenses of Truth recommended."
+      "Rupees. Lenses of Truth recommended.",
+      "Use the lens in every room before opening a chest. Choose the chest containing the key and continue through the door until you reach the prize room."
     ],
     "es": [
       "El juego de los cofres",
       "Entra de noche en la tienda de cofres del callejón oeste.",
       "Escoge cinco veces seguidas el cofre con llave. Las lentes de la verdad muestran el contenido. Abre el cofre del premio al final.",
-      "Rupias. Se recomiendan las lentes de la verdad."
-    ]
+      "Rupias. Se recomiendan las lentes de la verdad.",
+      "Usa la lente en cada sala antes de abrir un cofre. Elige el que contiene la llave, cruza la puerta y repite hasta llegar al premio."
+    ],
+    "night": true
   },
   {
     "id": "heart-034",
     "category": "heart",
     "area": "Gerudo Fortress",
     "era": "adult",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O baú da cobertura",
       "Suba até a parte superior da Fortaleza Gerudo depois de liberar o acesso.",
-      "Use o gancho longo nas trepadeiras junto à prisão, siga pela porta e suba a escada comprida. Use o gancho no baú. Pode também alcançar a cobertura pelo espantalho.",
-      "Passe Gerudo e gancho longo. Canção do Espantalho na rota alternativa."
+      "Suba aos telhados e toque a Canção do Espantalho no terraço alto. Alcance o espantalho com o gancho longo e abra o baú.",
+      "Link adulto, acesso à fortaleza, Gancho Longo e Canção do Espantalho.",
+      "No terraço alto acima do pátio murado, invoque o espantalho na saliência distante. Use o gancho longo para chegar ao baú ao lado da tocha."
     ],
     "en": [
       "The rooftop chest",
       "Work your way up Gerudo Fortress after gaining entry.",
-      "Use the Longshot on the vines near the cell. Go through the door and take the tall ladder, then grapple to the chest. The scarecrow offers another route.",
-      "Gerudo Pass and Longshot. Scarecrow’s Song on the alternate route."
+      "Reach the upper rooftops and play the Scarecrow’s Song from the high terrace. Use the Longshot on the scarecrow and open the chest.",
+      "Adult Link, access to the fortress, Longshot and Scarecrow’s Song.",
+      "From the high terrace above the enclosed yard, call the scarecrow to the far ledge. Use the Longshot to reach the chest by the torch."
     ],
     "es": [
       "El cofre de la azotea",
       "Sube a la parte alta de la Fortaleza Gerudo cuando puedas circular libremente.",
-      "Usa el gancho largo en las enredaderas de la celda. Cruza la puerta y sube la escalera larga. Engánchate al cofre. También puedes llegar mediante el espantapájaros.",
-      "Pase Gerudo y gancho largo. Canción del Espantapájaros en la ruta alternativa."
+      "Sube a los tejados y toca la Canción del Espantapájaros desde la terraza alta. Usa el gancho largo sobre el espantapájaros y abre el cofre.",
+      "Link adulto, acceso a la fortaleza, gancho largo y Canción del Espantapájaros.",
+      "Desde la terraza elevada sobre el patio cerrado, llama al espantapájaros de la repisa lejana. Usa el gancho largo para llegar al cofre junto a la antorcha."
     ]
   },
   {
@@ -854,24 +960,27 @@
     "category": "heart",
     "area": "Gerudo Fortress",
     "era": "adult",
-    "source": "https://www.zeldadungeon.net/wiki/Horseback_Archery",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "Tiro com arco a cavalo",
       "Leve Epona ao campo de tiro atrás da fortaleza e fale com a atendente.",
       "Pague 30 rúpias e faça pelo menos 750 pontos. Comece pelos vasos e mire no centro dos alvos para somar mais.",
-      "Passe Gerudo, Epona, arco e 30 rúpias."
+      "Passe Gerudo, Epona, arco e 30 rúpias.",
+      "A pista fica para lá da fortaleza. Cada tentativa tem 20 flechas e custa 30 rupias. Acerte os vasos na primeira passagem e use o restante das flechas nos alvos."
     ],
     "en": [
       "Horseback archery",
       "Bring Epona to the archery range beyond the fortress and speak to the attendant.",
       "Pay 30 rupees and score at least 750. Clear the pots first and aim for bullseyes for extra points.",
-      "Gerudo Pass, Epona, bow and 30 rupees."
+      "Gerudo Pass, Epona, bow and 30 rupees.",
+      "The range lies beyond the fortress. Each attempt costs 30 rupees and gives 20 arrows. Hit the pots on the first pass and spend the remaining arrows on targets."
     ],
     "es": [
       "Tiro con arco a caballo",
       "Lleva a Epona al campo de tiro detrás de la fortaleza y habla con la encargada.",
       "Paga 30 rupias y consigue al menos 750 puntos. Empieza por las vasijas y apunta al centro de las dianas.",
-      "Pase Gerudo, Epona, arco y 30 rupias."
+      "Pase Gerudo, Epona, arco y 30 rupias.",
+      "La pista queda al otro lado de la fortaleza. Cada intento cuesta 30 rupias y da 20 flechas. Rompe las vasijas en la primera pasada y usa las otras flechas en las dianas."
     ]
   },
   {
@@ -879,24 +988,27 @@
     "category": "heart",
     "area": "Desert Colossus",
     "era": "both",
-    "source": "https://www.zeldadungeon.net/wiki/Ocarina_of_Time_Heart_Pieces",
+    "source": "https://questfern.com/oot/guides/heart-pieces/",
     "pt": [
       "O arco de pedra do deserto",
       "Use o Réquiem do Espírito para ir ao deserto na infância. Procure a terra junto ao Templo do Espírito.",
       "Plante o feijão, volte adulto e espere a folha passar junto do arco de pedra para saltar.",
-      "Feijão mágico, Réquiem do Espírito e duas idades."
+      "Feijão mágico, Réquiem do Espírito e duas idades.",
+      "Plante junto à parede do Templo do Espírito. De adulto, espere a folha passar sob o arco de pedra e subir junto à crista antes de descer para a peça."
     ],
     "en": [
       "The desert stone arch",
       "Warp to the desert as Young Link using Requiem of Spirit. Look for soil by the Spirit Temple.",
       "Plant a bean, return as Adult Link and ride the leaf. Hop off when it passes the stone arch.",
-      "Magic Bean, Requiem of Spirit and both ages."
+      "Magic Bean, Requiem of Spirit and both ages.",
+      "Plant by the Spirit Temple wall. As an adult, let the leaf carry you below the stone arch and past the ridge before stepping off for the piece."
     ],
     "es": [
       "El arco de piedra del desierto",
       "Viaja de niño al desierto con el Réquiem del Espíritu. Busca la tierra junto al Templo del Espíritu.",
       "Planta una judía, vuelve de adulto y usa la hoja. Salta cuando esté junto al arco de piedra.",
-      "Judía mágica, Réquiem del Espíritu y ambas edades."
+      "Judía mágica, Réquiem del Espíritu y ambas edades.",
+      "Planta junto a la pared del Templo del Espíritu. De adulto, espera a que la hoja pase bajo el arco de piedra y suba junto a la cresta antes de bajar por la pieza."
     ]
   }
 ]

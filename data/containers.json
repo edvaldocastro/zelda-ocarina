@@ -1,0 +1,226 @@
+[
+  {
+    "id": "container-01",
+    "category": "container",
+    "area": "Inside the Deku Tree",
+    "era": "child",
+    "source": "https://questfern.com/oot/guides/bosses/",
+    "pt": [
+      "Recipiente de Coração · Gohma",
+      "Desça pela teia do salão central e atravesse as salas inferiores até a porta do chefe.",
+      "Acerte o olho exposto com o estilingue e ataque de espada quando Gohma ficar atordoada.",
+      "Estilingue e espada",
+      "Após a vitória, recolha o coração na arena antes de entrar no portal de saída."
+    ],
+    "en": [
+      "Heart Container · Gohma",
+      "Drop through the central hall’s web and follow the lower rooms to the boss door.",
+      "Hit the exposed eye with the Slingshot, then strike with your sword while Gohma is stunned.",
+      "Slingshot and sword",
+      "After the fight, pick up the heart in the arena before stepping into the exit portal."
+    ],
+    "es": [
+      "Contenedor de corazón · Gohma",
+      "Déjate caer por la telaraña de la sala central y atraviesa las salas inferiores hasta la puerta de la jefa.",
+      "Dispara al ojo expuesto con el tirachinas y ataca con la espada mientras Gohma esté aturdida.",
+      "Tirachinas y espada",
+      "Tras la victoria, recoge el corazón en la arena antes de entrar en el portal de salida."
+    ]
+  },
+  {
+    "id": "container-02",
+    "category": "container",
+    "area": "Dodongo's Cavern",
+    "era": "child",
+    "source": "https://questfern.com/oot/guides/bosses/",
+    "pt": [
+      "Recipiente de Coração · King Dodongo",
+      "Vá à arena circular com lava no centro, no fim da Caverna dos Dodongos.",
+      "Jogue uma bomba na boca do chefe quando ele se preparar para soprar fogo. Acerte a cabeça enquanto ele está atordoado e desvie quando ele rolar.",
+      "Bombas ou flores-bomba e espada",
+      "Após a vitória, recolha o coração na arena antes de entrar no portal de saída."
+    ],
+    "en": [
+      "Heart Container · King Dodongo",
+      "Reach the circular lava arena at the end of Dodongo’s Cavern.",
+      "Throw a bomb into the boss’s mouth as it prepares to breathe fire. Strike the stunned head and move aside when it rolls.",
+      "Bombs or Bomb Flowers and sword",
+      "After the fight, pick up the heart in the arena before stepping into the exit portal."
+    ],
+    "es": [
+      "Contenedor de corazón · King Dodongo",
+      "Llega a la arena circular con lava al final de la Cueva de los Dodongos.",
+      "Arroja una bomba a su boca cuando se prepare para lanzar fuego. Golpea su cabeza mientras esté aturdido y apártate cuando ruede.",
+      "Bombas o flores bomba y espada",
+      "Tras la victoria, recoge el corazón en la arena antes de entrar en el portal de salida."
+    ]
+  },
+  {
+    "id": "container-03",
+    "category": "container",
+    "area": "Jabu-Jabu's Belly",
+    "era": "child",
+    "source": "https://questfern.com/oot/guides/bosses/",
+    "pt": [
+      "Recipiente de Coração · Barinade",
+      "Siga até a arena cercada de tentáculos ao fim dos corredores de Jabu-Jabu.",
+      "Use o bumerangue nas ligações no teto e nas águas-vivas. Acerte o núcleo laranja com a espada quando estiver exposto e atordoado.",
+      "Bumerangue e espada",
+      "Após a vitória, recolha o coração na arena antes de entrar no portal de saída."
+    ],
+    "en": [
+      "Heart Container · Barinade",
+      "Follow Jabu-Jabu’s corridors to the arena ringed by tentacles.",
+      "Use the Boomerang on the ceiling tethers and jellyfish. Strike the exposed orange core with your sword when stunned.",
+      "Boomerang and sword",
+      "After the fight, pick up the heart in the arena before stepping into the exit portal."
+    ],
+    "es": [
+      "Contenedor de corazón · Barinade",
+      "Recorre los pasillos de Jabu-Jabu hasta la arena rodeada de tentáculos.",
+      "Usa el bumerán en las uniones del techo y las medusas. Golpea el núcleo naranja con la espada cuando quede expuesto y aturdido.",
+      "Bumerán y espada",
+      "Tras la victoria, recoge el corazón en la arena antes de entrar en el portal de salida."
+    ]
+  },
+  {
+    "id": "container-04",
+    "category": "container",
+    "area": "Forest Temple",
+    "era": "adult",
+    "source": "https://questfern.com/oot/guides/bosses/",
+    "pt": [
+      "Recipiente de Coração · Phantom Ganon",
+      "Quando restaurar as chamas do salão, desça pelo elevador até a arena com quadros.",
+      "Atire no cavaleiro que sai do quadro. Quando ele flutuar, rebata a esfera de energia com a espada. Golpeie o chefe quando cair.",
+      "Arco e espada",
+      "Após a vitória, recolha o coração na arena antes de entrar no portal de saída."
+    ],
+    "en": [
+      "Heart Container · Phantom Ganon",
+      "After restoring the flames in the main hall, take the lift down to the painting arena.",
+      "Shoot the rider as he emerges from the painting. When he floats, return the energy ball with your sword. Strike the boss when he drops.",
+      "Bow and sword",
+      "After the fight, pick up the heart in the arena before stepping into the exit portal."
+    ],
+    "es": [
+      "Contenedor de corazón · Phantom Ganon",
+      "Tras recuperar las llamas de la sala principal, baja por el ascensor hasta la arena de los cuadros.",
+      "Dispara al jinete cuando salga del cuadro. Cuando flote, devuelve su esfera de energía con la espada. Golpéalo cuando caiga.",
+      "Arco y espada",
+      "Tras la victoria, recoge el corazón en la arena antes de entrar en el portal de salida."
+    ]
+  },
+  {
+    "id": "container-05",
+    "category": "container",
+    "area": "Fire Temple",
+    "era": "adult",
+    "source": "https://questfern.com/oot/guides/bosses/",
+    "pt": [
+      "Recipiente de Coração · Volvagia",
+      "Abra a porta do chefe e observe os buracos na plataforma da arena.",
+      "Acerte a cabeça de Volvagia com o martelo quando aparecer no chão. Ataque durante o atordoamento e desvie quando o dragão voar.",
+      "Martelo Megaton e espada",
+      "Após a vitória, recolha o coração na arena antes de entrar no portal de saída."
+    ],
+    "en": [
+      "Heart Container · Volvagia",
+      "Open the boss door and watch the holes in the arena platform.",
+      "Hit Volvagia’s head with the hammer when it surfaces. Attack while it is stunned and dodge when it takes flight.",
+      "Megaton Hammer and sword",
+      "After the fight, pick up the heart in the arena before stepping into the exit portal."
+    ],
+    "es": [
+      "Contenedor de corazón · Volvagia",
+      "Abre la puerta del jefe y vigila los agujeros de la plataforma.",
+      "Golpea la cabeza de Volvagia con el martillo cuando asome del suelo. Ataca mientras esté aturdida y esquiva cuando vuele.",
+      "Martillo Megatón y espada",
+      "Tras la victoria, recoge el corazón en la arena antes de entrar en el portal de salida."
+    ]
+  },
+  {
+    "id": "container-06",
+    "category": "container",
+    "area": "Water Temple",
+    "era": "adult",
+    "source": "https://questfern.com/oot/guides/bosses/",
+    "pt": [
+      "Recipiente de Coração · Morpha",
+      "Na arena do Templo da Água, acompanhe o núcleo vermelho a partir das partes secas.",
+      "Puxe o núcleo com o gancho longo quando estiver ao alcance. Acerte-o com a espada e recue antes que os tentáculos se aproximem.",
+      "Gancho longo e espada",
+      "Após a vitória, recolha o coração na arena antes de entrar no portal de saída."
+    ],
+    "en": [
+      "Heart Container · Morpha",
+      "In the Water Temple arena, track the red core from the dry platforms.",
+      "Pull the core out with the Longshot when it comes within reach. Strike with your sword, then move back before the tentacles close in.",
+      "Longshot and sword",
+      "After the fight, pick up the heart in the arena before stepping into the exit portal."
+    ],
+    "es": [
+      "Contenedor de corazón · Morpha",
+      "En la arena del Templo del Agua, sigue el núcleo rojo desde las plataformas secas.",
+      "Saca el núcleo con el supergancho cuando esté a tu alcance. Golpéalo con la espada y retrocede antes de que se acerquen los tentáculos.",
+      "Supergancho y espada",
+      "Tras la victoria, recoge el corazón en la arena antes de entrar en el portal de salida."
+    ]
+  },
+  {
+    "id": "container-07",
+    "category": "container",
+    "area": "Shadow Temple",
+    "era": "adult",
+    "source": "https://questfern.com/oot/guides/bosses/",
+    "pt": [
+      "Recipiente de Coração · Bongo Bongo",
+      "Abra a porta do chefe no Templo das Sombras e desça para a arena do tambor.",
+      "Acerte as duas mãos com flechas. Revele o olho com a Lente da Verdade, acerte-o com uma flecha e ataque com a espada quando o chefe cair.",
+      "Arco, Lente da Verdade e espada",
+      "Após a vitória, recolha o coração na arena antes de entrar no portal de saída."
+    ],
+    "en": [
+      "Heart Container · Bongo Bongo",
+      "Open the Shadow Temple boss door and descend into the drum arena.",
+      "Shoot both hands with arrows. Reveal the eye with the Lens of Truth, shoot it and attack with your sword when the boss drops.",
+      "Bow, Lens of Truth and sword",
+      "After the fight, pick up the heart in the arena before stepping into the exit portal."
+    ],
+    "es": [
+      "Contenedor de corazón · Bongo Bongo",
+      "Abre la puerta del jefe del Templo de las Sombras y baja a la arena del tambor.",
+      "Dispara flechas a ambas manos. Revela el ojo con la Lupa de la Verdad, dispárale y ataca con la espada cuando caiga.",
+      "Arco, Lupa de la Verdad y espada",
+      "Tras la victoria, recoge el corazón en la arena antes de entrar en el portal de salida."
+    ]
+  },
+  {
+    "id": "container-08",
+    "category": "container",
+    "area": "Spirit Temple",
+    "era": "adult",
+    "source": "https://questfern.com/oot/guides/bosses/",
+    "pt": [
+      "Recipiente de Coração · Twinrova",
+      "Passe pela porta do chefe e suba para a plataforma da arena do Templo do Espírito.",
+      "Reflita a magia de cada irmã na outra. Após a fusão, absorva três ataques do mesmo elemento com o escudo e descarregue a energia para atordoá-la. Acerte-a com a espada.",
+      "Escudo Espelho e espada",
+      "Após a vitória, recolha o coração na arena antes de entrar no portal de saída."
+    ],
+    "en": [
+      "Heart Container · Twinrova",
+      "Go through the boss door and climb to the Spirit Temple arena platform.",
+      "Reflect each sister’s magic at the other. Once they fuse, absorb three attacks of the same element, then release the charge to stun Twinrova and strike with your sword.",
+      "Mirror Shield and sword",
+      "After the fight, pick up the heart in the arena before stepping into the exit portal."
+    ],
+    "es": [
+      "Contenedor de corazón · Twinrova",
+      "Cruza la puerta del jefe y sube a la plataforma del Templo del Espíritu.",
+      "Refleja la magia de cada hermana hacia la otra. Cuando se fusionen, absorbe tres ataques del mismo elemento y libera la carga para aturdir a Twinrova. Golpéala con la espada.",
+      "Escudo Espejo y espada",
+      "Tras la victoria, recoge el corazón en la arena antes de entrar en el portal de salida."
+    ]
+  }
+]

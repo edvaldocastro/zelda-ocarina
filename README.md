@@ -2,6 +2,8 @@
 
 Guia interativo independente para a edição de **The Legend of Zelda: Ocarina of Time** de Nintendo Switch 2. Consulte as fichas pelas áreas, colecionáveis e eras de Link. As fichas citam fontes da edição atual. O atlas indica regiões de forma esquemática. As instruções de cada ficha detalham onde buscar no jogo. A numeração é editorial.
 
+No Atlas, escolha uma região e uma ficha para ver sua referência local. Os botões de mapa abrem fontes externas com o marcador do item ou o mapa da área, conforme a verificação de cada ficha. As fichas das Skulltulas e dos corações distinguem requisitos, caminho, solução e coleta. O guia inclui os oito Recipientes de Coração de chefes em categoria própria.
+
 [Abrir o Atlas de Hyrule](https://edvaldocastro.github.io/zelda-ocarina/)
 
 Os arquivos em `data/` guardam as fichas em português, inglês e espanhol. Execute `node build.mjs` para validar a cobertura das coleções e gerar `index.html`. Abra esse arquivo no navegador para consultar o guia. O progresso fica no armazenamento local do navegador. A arte do cabeçalho é uma ilustração original gerada para este projeto.

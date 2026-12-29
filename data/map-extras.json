@@ -1,0 +1,344 @@
+{
+  "gs-001": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=s15"
+  },
+  "gs-002": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=s46"
+  },
+  "gs-003": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=s16"
+  },
+  "gs-011": {
+    "areaUrl": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/place/hyrule-castle-town/"
+  },
+  "gs-012": {
+    "areaUrl": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/place/hyrule-castle/"
+  },
+  "gs-013": {
+    "areaUrl": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/place/hyrule-castle/"
+  },
+  "gs-061": {
+    "areaUrl": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/place/hyrule-castle/"
+  },
+  "heart-001": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h21"
+  },
+  "heart-002": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h1"
+  },
+  "heart-003": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h2"
+  },
+  "heart-004": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h3"
+  },
+  "heart-005": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h5"
+  },
+  "heart-006": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h4"
+  },
+  "heart-007": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h6"
+  },
+  "heart-008": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h7"
+  },
+  "heart-009": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h8"
+  },
+  "heart-010": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h9"
+  },
+  "heart-011": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h10"
+  },
+  "heart-012": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h29"
+  },
+  "heart-013": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h11"
+  },
+  "heart-014": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h12"
+  },
+  "heart-015": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h13"
+  },
+  "heart-016": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h16"
+  },
+  "heart-017": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h15"
+  },
+  "heart-018": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h17"
+  },
+  "heart-019": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h19"
+  },
+  "heart-020": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h20"
+  },
+  "heart-021": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h22"
+  },
+  "heart-022": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h18"
+  },
+  "heart-023": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h26"
+  },
+  "heart-024": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h14"
+  },
+  "heart-025": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h25"
+  },
+  "heart-026": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h31"
+  },
+  "heart-027": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h32"
+  },
+  "heart-028": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h23"
+  },
+  "heart-029": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h24"
+  },
+  "heart-030": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h27"
+  },
+  "heart-031": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h28"
+  },
+  "heart-032": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h30"
+  },
+  "heart-033": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h33"
+  },
+  "heart-034": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h34"
+  },
+  "heart-035": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h35"
+  },
+  "heart-036": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h36"
+  },
+  "secret-fairy-summit": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=f0"
+  },
+  "secret-fairy-zora": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=f2"
+  },
+  "secret-fairy-desert": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=f4"
+  },
+  "secret-mask-spooky": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=k3"
+  },
+  "secret-mask-bunny": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=k4"
+  },
+  "container-01": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=x1"
+  },
+  "container-02": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=x2"
+  },
+  "container-03": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=x3"
+  },
+  "container-04": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=x4"
+  },
+  "container-05": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=x5"
+  },
+  "container-06": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=x6"
+  },
+  "container-07": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=x7"
+  },
+  "container-08": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=x8"
+  },
+  "bean-01": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b0"
+  },
+  "bean-02": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b1"
+  },
+  "bean-03": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b7"
+  },
+  "bean-04": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b9"
+  },
+  "bean-05": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b2"
+  },
+  "bean-06": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b8"
+  },
+  "bean-07": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b4"
+  },
+  "bean-08": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b3"
+  },
+  "bean-09": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b5"
+  },
+  "bean-10": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=b6"
+  },
+  "secret-bottle-potion": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=o0"
+  },
+  "secret-bottle-cucco": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=o1"
+  },
+  "secret-bottle-ranch": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=o2"
+  },
+  "secret-bottle-ruto": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=o3"
+  },
+  "secret-bottle-poes": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=o4"
+  },
+  "secret-big-poe-1": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p1"
+  },
+  "secret-big-poe-2": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p2"
+  },
+  "secret-big-poe-3": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p3"
+  },
+  "secret-big-poe-4": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p4"
+  },
+  "secret-big-poe-5": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p5"
+  },
+  "secret-big-poe-6": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p6"
+  },
+  "secret-big-poe-7": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p7"
+  },
+  "secret-big-poe-8": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p8"
+  },
+  "secret-big-poe-9": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p9"
+  },
+  "secret-big-poe-10": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=p10"
+  },
+  "secret-grotto-01": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u1"
+  },
+  "secret-grotto-02": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u2"
+  },
+  "secret-grotto-03": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u3"
+  },
+  "secret-grotto-04": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u4"
+  },
+  "secret-grotto-05": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u5"
+  },
+  "secret-grotto-06": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u6"
+  },
+  "secret-grotto-07": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u7"
+  },
+  "secret-grotto-08": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u8"
+  },
+  "secret-grotto-09": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u9"
+  },
+  "secret-grotto-10": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u10"
+  },
+  "secret-grotto-11": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u11"
+  },
+  "secret-grotto-12": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u12"
+  },
+  "secret-grotto-13": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u13"
+  },
+  "secret-grotto-14": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u14"
+  },
+  "secret-grotto-15": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u15"
+  },
+  "secret-grotto-16": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u16"
+  },
+  "secret-grotto-18": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u18"
+  },
+  "secret-grotto-19": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u19"
+  },
+  "secret-grotto-20": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u20"
+  },
+  "secret-grotto-21": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u21"
+  },
+  "secret-grotto-22": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u22"
+  },
+  "secret-grotto-23": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u23"
+  },
+  "secret-grotto-24": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u24"
+  },
+  "secret-grotto-26": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u26"
+  },
+  "secret-grotto-27": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u27"
+  },
+  "secret-grotto-28": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u28"
+  },
+  "secret-grotto-30": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u30"
+  },
+  "secret-grotto-31": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u31"
+  },
+  "secret-grotto-32": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u32"
+  },
+  "secret-grotto-33": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u33"
+  },
+  "secret-grotto-34": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u34"
+  },
+  "secret-grotto-35": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u35"
+  },
+  "secret-grotto-36": {
+    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=u36"
+  }
+}

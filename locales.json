@@ -243,5 +243,17 @@
     "Número do guia",
     "Guide number",
     "Número de la guía"
-  ]
+  ],
+  "worldMap": ["Mapa de Hyrule", "Hyrule world map", "Mapa de Hyrule"],
+  "container": ["Recipientes de Coração", "Heart Containers", "Contenedores de corazón"],
+  "worldExternal": ["Abrir mapa geral detalhado", "Open detailed world map", "Abrir mapa general detallado"],
+  "areaMap": ["Abrir mapa local", "Open local map", "Abrir mapa local"],
+  "pointMap": ["Abrir marcador exato", "Open exact map marker", "Abrir marcador exacto"],
+  "mapExternal": ["O mapa detalhado abre em outro site e pode usar outra numeração.", "The detailed map opens on another site and may use different numbering.", "El mapa detallado se abre en otro sitio y puede usar otra numeración."],
+  "areaPoints": ["Pontos da área", "Area locations", "Puntos de la zona"],
+  "pointPicker": ["Selecione uma ficha para ver a referência e abrir o marcador no mapa detalhado.", "Select an entry to see its landmark and open its pin on the detailed map.", "Selecciona una ficha para ver la referencia y abrir su marcador en el mapa detallado."],
+  "localAtlas": ["Ver no atlas", "Find in the atlas", "Ver en el atlas"],
+  "collect": ["Como recolher", "How to collect it", "Cómo recogerlo"],
+  "landmark": ["Referência no local", "Landmark on arrival", "Referencia al llegar"],
+  "markerUnavailable": ["Consulte as referências da ficha para localizar o ponto no jogo.", "Use the landmarks in this guide to find the point in game.", "Usa las referencias de esta ficha para encontrar el punto en el juego."]
 }
