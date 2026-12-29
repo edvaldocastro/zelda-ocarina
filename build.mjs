@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 const read = name => readFileSync(new URL(name,import.meta.url),"utf8");
 const json = name => JSON.parse(read(name));
 const groups = ["skulltulas","hearts","containers","secrets","rewards","beans"];
@@ -26,8 +26,7 @@ for(const entry of entries){
     assert.ok(steps.every(text=>typeof text==="string"&&text.trim()),entry.id+" "+language);
   }
 }
-const mapFile="data/map-links.json";
-const mapLinks={...json("data/map-extras.json"),...(existsSync(new URL(mapFile,import.meta.url))?json(mapFile):{})};
+const mapLinks={...json("data/map-extras.json"),...json("data/map-links.json")};
 const areaMaps=json("data/area-maps.json");
 for(const url of Object.values(areaMaps))assert.equal(new URL(url).protocol,"https:");
 const ids=new Set(entries.map(entry=>entry.id));
@@ -38,6 +37,11 @@ for(const [id,links] of Object.entries(mapLinks)){
     assert.ok(["areaUrl","pointUrl"].includes(kind),id);
     assert.equal(new URL(url).protocol,"https:",id);
   }
+}
+for(const category of ["skulltula","heart","container"]){
+  const points=entries.filter(entry=>entry.category===category).map(entry=>mapLinks[entry.id]?.pointUrl);
+  assert.ok(points.every(Boolean),category+" map coverage");
+  assert.equal(new Set(points).size,points.length,category+" map points must be distinct");
 }
 const ui=json("locales.json");
 for(const [key,translations] of Object.entries(ui)){

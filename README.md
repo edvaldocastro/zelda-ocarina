@@ -4,6 +4,8 @@ Guia interativo independente para a edição de **The Legend of Zelda: Ocarina o
 
 No Atlas, escolha uma região e uma ficha para ver sua referência local. Os botões de mapa abrem fontes externas com o marcador do item ou o mapa da área, conforme a verificação de cada ficha. As fichas das Skulltulas e dos corações distinguem requisitos, caminho, solução e coleta. O guia inclui os oito Recipientes de Coração de chefes em categoria própria.
 
+Os marcadores individuais de Skulltulas e corações foram cruzados por área, referência e modo de acesso com os [guias do QuestFern](https://questfern.com/oot/guides/interactive-map/). A numeração deles pode divergir da do Atlas. Os mapas locais também têm links para o [Nintendúo](https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/gold-skulltulas/).
+
 [Abrir o Atlas de Hyrule](https://edvaldocastro.github.io/zelda-ocarina/)
 
 Os arquivos em `data/` guardam as fichas em português, inglês e espanhol. Execute `node build.mjs` para validar a cobertura das coleções e gerar `index.html`. Abra esse arquivo no navegador para consultar o guia. O progresso fica no armazenamento local do navegador. A arte do cabeçalho é uma ilustração original gerada para este projeto.

@@ -1,25 +1,4 @@
 {
-  "gs-001": {
-    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=s15"
-  },
-  "gs-002": {
-    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=s46"
-  },
-  "gs-003": {
-    "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=s16"
-  },
-  "gs-011": {
-    "areaUrl": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/place/hyrule-castle-town/"
-  },
-  "gs-012": {
-    "areaUrl": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/place/hyrule-castle/"
-  },
-  "gs-013": {
-    "areaUrl": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/place/hyrule-castle/"
-  },
-  "gs-061": {
-    "areaUrl": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/place/hyrule-castle/"
-  },
   "heart-001": {
     "pointUrl": "https://questfern.com/oot/guides/interactive-map/?item=h21"
   },
