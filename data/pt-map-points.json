@@ -1,0 +1,866 @@
+{
+  "gs-001": {
+    "x": 54.24,
+    "y": 44.9722,
+    "floor": "Link criança",
+    "world": "kokiri-ww-child"
+  },
+  "gs-002": {
+    "x": 57.375,
+    "y": 63.7222,
+    "floor": "Link adulto",
+    "world": "kokiri-ww-adult"
+  },
+  "gs-003": {
+    "x": 24.785,
+    "y": 47.5,
+    "floor": "Link criança",
+    "world": "kokiri-ww-child"
+  },
+  "gs-004": {
+    "x": 54.79,
+    "y": 44.7083,
+    "floor": "2º andar",
+    "world": "deku-ww-4"
+  },
+  "gs-005": {
+    "x": 80.2,
+    "y": 32.0069,
+    "floor": "1º subsolo",
+    "world": "deku-ww-1"
+  },
+  "gs-006": {
+    "x": 63.725,
+    "y": 16.9514,
+    "floor": "1º subsolo",
+    "world": "deku-ww-1"
+  },
+  "gs-007": {
+    "x": 14.745,
+    "y": 22.9028,
+    "floor": "1º subsolo",
+    "world": "deku-ww-1"
+  },
+  "gs-008": {
+    "x": 62.2,
+    "y": 62.1111,
+    "floor": "Link criança",
+    "world": "llanura-ww-child"
+  },
+  "gs-009": {
+    "x": 60.37,
+    "y": 76.375,
+    "floor": "Link adulto",
+    "world": "llanura-ww-adult"
+  },
+  "gs-010": {
+    "x": 33.705,
+    "y": 72.7361,
+    "floor": "Link criança",
+    "world": "llanura-ww-child"
+  },
+  "gs-011": {
+    "x": 57.795,
+    "y": 84.4931,
+    "floor": "Link criança",
+    "world": "ciudadela-ww-child"
+  },
+  "gs-012": {
+    "x": 45.095,
+    "y": 41.7639,
+    "floor": "Link criança",
+    "world": "castillo-ww-child"
+  },
+  "gs-013": {
+    "x": 65.49,
+    "y": 30.0972,
+    "floor": "Link criança",
+    "world": "castillo-ww-child"
+  },
+  "gs-014": {
+    "x": 45.82,
+    "y": 59.5139,
+    "floor": "Link criança",
+    "world": "kakariko-ww-child"
+  },
+  "gs-015": {
+    "x": 58.165,
+    "y": 60.0347,
+    "floor": "Link criança",
+    "world": "kakariko-ww-child"
+  },
+  "gs-016": {
+    "x": 40.79,
+    "y": 50.7986,
+    "floor": "Link criança",
+    "world": "kakariko-ww-child"
+  },
+  "gs-017": {
+    "x": 50.74,
+    "y": 37.2083,
+    "floor": "Link criança",
+    "world": "kakariko-ww-child"
+  },
+  "gs-018": {
+    "x": 40.24,
+    "y": 28.4167,
+    "floor": "Link criança",
+    "world": "kakariko-ww-child"
+  },
+  "gs-019": {
+    "x": 54.395,
+    "y": 89.8264,
+    "floor": "Link adulto",
+    "world": "kakariko-ww-adult"
+  },
+  "gs-020": {
+    "x": 30.445,
+    "y": 31.8056,
+    "floor": "Link criança",
+    "world": "cementerio-ww-child"
+  },
+  "gs-021": {
+    "x": 25.22,
+    "y": 66.5764,
+    "floor": "Link adulto",
+    "world": "cementerio-ww-adult"
+  },
+  "gs-022": {
+    "x": 57.925,
+    "y": 37.1458,
+    "floor": "Link criança",
+    "world": "lonlon-ww-child"
+  },
+  "gs-023": {
+    "x": 28.63,
+    "y": 64.125,
+    "floor": "Link criança",
+    "world": "lonlon-ww-child"
+  },
+  "gs-024": {
+    "x": 66.155,
+    "y": 31.4861,
+    "floor": "Link criança",
+    "world": "lonlon-ww-child"
+  },
+  "gs-025": {
+    "x": 45.585,
+    "y": 58.5833,
+    "floor": "Link criança",
+    "world": "valle-ww-child"
+  },
+  "gs-026": {
+    "x": 70.32,
+    "y": 60.0486,
+    "floor": "Link criança",
+    "world": "valle-ww-child"
+  },
+  "gs-027": {
+    "x": 31.725,
+    "y": 37.4653,
+    "floor": "Link adulto",
+    "world": "valle-ww-adult"
+  },
+  "gs-028": {
+    "x": 36.185,
+    "y": 62.9375,
+    "floor": "Link adulto",
+    "world": "valle-ww-adult"
+  },
+  "gs-029": {
+    "x": 57.35,
+    "y": 25.8264,
+    "floor": "Link criança",
+    "world": "lago-ww-child"
+  },
+  "gs-030": {
+    "x": 27.875,
+    "y": 78.6736,
+    "floor": "Link criança",
+    "world": "lago-ww-child"
+  },
+  "gs-031": {
+    "x": 54.945,
+    "y": 29.9097,
+    "floor": "Link criança",
+    "world": "lago-ww-child"
+  },
+  "gs-032": {
+    "x": 50.695,
+    "y": 58.6528,
+    "floor": "Link adulto",
+    "world": "lago-ww-adult"
+  },
+  "gs-033": {
+    "x": 40.595,
+    "y": 60.8056,
+    "floor": "Link criança",
+    "world": "perdido-ww-child"
+  },
+  "gs-034": {
+    "x": 51.17,
+    "y": 32.9792,
+    "floor": "Link criança",
+    "world": "perdido-ww-child"
+  },
+  "gs-035": {
+    "x": 52.03,
+    "y": 31.5278,
+    "floor": "Link adulto",
+    "world": "perdido-ww-adult"
+  },
+  "gs-036": {
+    "x": 43.97,
+    "y": 55.3819,
+    "floor": "Link criança",
+    "world": "sendero-ww-child"
+  },
+  "gs-037": {
+    "x": 42.57,
+    "y": 71.6111,
+    "floor": "Link criança",
+    "world": "sendero-ww-child"
+  },
+  "gs-038": {
+    "x": 55.95,
+    "y": 24.2569,
+    "floor": "Link adulto",
+    "world": "sendero-ww-adult"
+  },
+  "gs-039": {
+    "x": 47.545,
+    "y": 56.1667,
+    "floor": "Link adulto",
+    "world": "sendero-ww-adult"
+  },
+  "gs-040": {
+    "x": 62.375,
+    "y": 73.8819,
+    "floor": "Térreo",
+    "world": "dodongos-ww-0"
+  },
+  "gs-041": {
+    "x": 20.215,
+    "y": 44.7292,
+    "floor": "1º andar",
+    "world": "dodongos-ww-1"
+  },
+  "gs-042": {
+    "x": 46.425,
+    "y": 36.5,
+    "floor": "1º andar",
+    "world": "dodongos-ww-1"
+  },
+  "gs-043": {
+    "x": 20.06,
+    "y": 11.3264,
+    "floor": "Térreo",
+    "world": "dodongos-ww-0"
+  },
+  "gs-044": {
+    "x": 60.19,
+    "y": 55.2708,
+    "floor": "Térreo",
+    "world": "dodongos-ww-0"
+  },
+  "gs-045": {
+    "x": 23.385,
+    "y": 43.2986,
+    "floor": "Link criança",
+    "world": "goron-ww-child"
+  },
+  "gs-046": {
+    "x": 53.375,
+    "y": 48.9514,
+    "floor": "Link adulto",
+    "world": "goron-ww-adult"
+  },
+  "gs-047": {
+    "x": 54.66,
+    "y": 76.0069,
+    "floor": "Link criança",
+    "world": "crater-ww-child"
+  },
+  "gs-048": {
+    "x": 58.045,
+    "y": 40.9583,
+    "floor": "Link criança",
+    "world": "crater-ww-child"
+  },
+  "gs-049": {
+    "x": 22.99,
+    "y": 51.5833,
+    "floor": "Link criança",
+    "world": "rio-ww-child"
+  },
+  "gs-050": {
+    "x": 83.545,
+    "y": 32.9931,
+    "floor": "Link criança",
+    "world": "rio-ww-child"
+  },
+  "gs-051": {
+    "x": 30.075,
+    "y": 63.8333,
+    "floor": "Link adulto",
+    "world": "rio-ww-adult"
+  },
+  "gs-052": {
+    "x": 72.67,
+    "y": 29.6944,
+    "floor": "Link adulto",
+    "world": "rio-ww-adult"
+  },
+  "gs-053": {
+    "x": 41.92,
+    "y": 64.7708,
+    "floor": "Link adulto",
+    "world": "dominio-ww-adult"
+  },
+  "gs-054": {
+    "x": 59.505,
+    "y": 80.7986,
+    "floor": "Link criança",
+    "world": "fuente-ww-child"
+  },
+  "gs-055": {
+    "x": 42.14,
+    "y": 74.4931,
+    "floor": "Link criança",
+    "world": "fuente-ww-child"
+  },
+  "gs-056": {
+    "x": 71.085,
+    "y": 62.8125,
+    "floor": "Link adulto",
+    "world": "fuente-ww-adult"
+  },
+  "gs-057": {
+    "x": 55.375,
+    "y": 63.3056,
+    "floor": "1º subsolo",
+    "world": "jabu-ww-0"
+  },
+  "gs-058": {
+    "x": 45.795,
+    "y": 53.6875,
+    "floor": "1º subsolo",
+    "world": "jabu-ww-0"
+  },
+  "gs-059": {
+    "x": 49.645,
+    "y": 48.7986,
+    "floor": "1º subsolo",
+    "world": "jabu-ww-0"
+  },
+  "gs-060": {
+    "x": 61.5,
+    "y": 67.4444,
+    "floor": "1º andar",
+    "world": "jabu-ww-2"
+  },
+  "gs-061": {
+    "x": 56.235,
+    "y": 65.6111,
+    "floor": "Link adulto",
+    "world": "castillo-ww-adult"
+  },
+  "gs-062": {
+    "x": 55.98,
+    "y": 66.0694,
+    "floor": "Link adulto",
+    "world": "prado-ww-adult"
+  },
+  "gs-063": {
+    "x": 55.595,
+    "y": 81.5625,
+    "floor": "1º andar",
+    "world": "bosque-ww-3"
+  },
+  "gs-064": {
+    "x": 54.63,
+    "y": 33.9167,
+    "floor": "Térreo",
+    "world": "bosque-ww-2"
+  },
+  "gs-065": {
+    "x": 36.26,
+    "y": 44.3542,
+    "floor": "Térreo",
+    "world": "bosque-ww-2"
+  },
+  "gs-066": {
+    "x": 68.525,
+    "y": 25.9236,
+    "floor": "Térreo",
+    "world": "bosque-ww-2"
+  },
+  "gs-067": {
+    "x": 49.83,
+    "y": 56.0764,
+    "floor": "2º subsolo",
+    "world": "bosque-ww-0"
+  },
+  "gs-068": {
+    "x": 72.135,
+    "y": 23.3333,
+    "floor": "Térreo",
+    "world": "fuego-ww-0"
+  },
+  "gs-069": {
+    "x": 68.345,
+    "y": 33.6458,
+    "floor": "2º andar",
+    "world": "fuego-ww-2"
+  },
+  "gs-070": {
+    "x": 58.54,
+    "y": 48.6806,
+    "floor": "4º andar",
+    "world": "fuego-ww-4"
+  },
+  "gs-071": {
+    "x": 60.055,
+    "y": 39.8472,
+    "floor": "4º andar",
+    "world": "fuego-ww-4"
+  },
+  "gs-072": {
+    "x": 47.49,
+    "y": 25.6111,
+    "floor": "Térreo",
+    "world": "fuego-ww-0"
+  },
+  "gs-073": {
+    "x": 45.845,
+    "y": 41.5417,
+    "floor": "Térreo",
+    "world": "hielo-ww-0"
+  },
+  "gs-074": {
+    "x": 40.255,
+    "y": 36.7292,
+    "floor": "Térreo",
+    "world": "hielo-ww-0"
+  },
+  "gs-075": {
+    "x": 74.31,
+    "y": 44.2153,
+    "floor": "Térreo",
+    "world": "hielo-ww-0"
+  },
+  "gs-076": {
+    "x": 55.66,
+    "y": 26.4931,
+    "floor": "Link adulto",
+    "world": "lago-ww-adult"
+  },
+  "gs-077": {
+    "x": 59.27,
+    "y": 73.0903,
+    "floor": "1º subsolo",
+    "world": "agua-ww-0"
+  },
+  "gs-078": {
+    "x": 58.325,
+    "y": 68.8125,
+    "floor": "2º andar",
+    "world": "agua-ww-3"
+  },
+  "gs-079": {
+    "x": 71.565,
+    "y": 67.9722,
+    "floor": "1º andar",
+    "world": "agua-ww-2"
+  },
+  "gs-080": {
+    "x": 38.85,
+    "y": 42.7778,
+    "floor": "1º andar",
+    "world": "agua-ww-2"
+  },
+  "gs-081": {
+    "x": 65.565,
+    "y": 39.5278,
+    "floor": "Térreo",
+    "world": "agua-ww-1"
+  },
+  "gs-082": {
+    "x": 67.745,
+    "y": 59.5694,
+    "floor": "1º subsolo",
+    "world": "pozo-ww-1"
+  },
+  "gs-083": {
+    "x": 55.905,
+    "y": 50.8403,
+    "floor": "1º subsolo",
+    "world": "pozo-ww-1"
+  },
+  "gs-084": {
+    "x": 51.525,
+    "y": 50.0833,
+    "floor": "1º subsolo",
+    "world": "pozo-ww-1"
+  },
+  "gs-085": {
+    "x": 62.275,
+    "y": 74.3889,
+    "floor": "3º subsolo",
+    "world": "sombra-ww-1"
+  },
+  "gs-086": {
+    "x": 71.69,
+    "y": 49.7917,
+    "floor": "3º subsolo",
+    "world": "sombra-ww-1"
+  },
+  "gs-087": {
+    "x": 94.74,
+    "y": 77.6736,
+    "floor": "3º subsolo",
+    "world": "sombra-ww-1"
+  },
+  "gs-088": {
+    "x": 78.07,
+    "y": 35.5903,
+    "floor": "4º subsolo",
+    "world": "sombra-ww-0"
+  },
+  "gs-089": {
+    "x": 7.815,
+    "y": 36.3264,
+    "floor": "4º subsolo",
+    "world": "sombra-ww-0"
+  },
+  "gs-090": {
+    "x": 77.02,
+    "y": 23.8819,
+    "floor": "Link adulto",
+    "world": "fortaleza-ww-adult"
+  },
+  "gs-091": {
+    "x": 41.33,
+    "y": 31.0903,
+    "floor": "Link adulto",
+    "world": "fortaleza-ww-adult"
+  },
+  "gs-092": {
+    "x": 51.49,
+    "y": 40.1181,
+    "floor": "Link adulto",
+    "world": "desierto-ww-adult"
+  },
+  "gs-093": {
+    "x": 28.135,
+    "y": 52.2639,
+    "floor": "Link criança",
+    "world": "coloso-ww-child"
+  },
+  "gs-094": {
+    "x": 54.44,
+    "y": 42.2708,
+    "floor": "Link adulto",
+    "world": "coloso-ww-adult"
+  },
+  "gs-095": {
+    "x": 24.155,
+    "y": 23.8264,
+    "floor": "Link adulto",
+    "world": "coloso-ww-adult"
+  },
+  "gs-096": {
+    "x": 45.445,
+    "y": 28.8819,
+    "floor": "Térreo",
+    "world": "espiritu-ww-0"
+  },
+  "gs-097": {
+    "x": 57.01,
+    "y": 20.4375,
+    "floor": "1º andar",
+    "world": "espiritu-ww-1"
+  },
+  "gs-098": {
+    "x": 23.535,
+    "y": 61.0208,
+    "floor": "2º andar",
+    "world": "espiritu-ww-2"
+  },
+  "gs-099": {
+    "x": 68.515,
+    "y": 24.3333,
+    "floor": "Térreo",
+    "world": "espiritu-ww-0"
+  },
+  "gs-100": {
+    "x": 39.03,
+    "y": 21.8264,
+    "floor": "2º andar",
+    "world": "espiritu-ww-2"
+  },
+  "heart-001": {
+    "x": 55.425,
+    "y": 42.9375,
+    "floor": "Link adulto",
+    "world": "kakariko-ww-adult"
+  },
+  "heart-002": {
+    "x": 52.2,
+    "y": 63.6528,
+    "floor": "Link criança",
+    "world": "cementerio-ww-child"
+  },
+  "heart-003": {
+    "x": 35.32,
+    "y": 41.1528,
+    "floor": "Link criança",
+    "world": "cementerio-ww-child"
+  },
+  "heart-004": {
+    "x": 25.25,
+    "y": 63.2569,
+    "floor": "Link criança",
+    "world": "lonlon-ww-child"
+  },
+  "heart-005": {
+    "x": 46.085,
+    "y": 76.6597,
+    "floor": "Link criança",
+    "world": "valle-ww-child"
+  },
+  "heart-006": {
+    "x": 51.94,
+    "y": 13.7986,
+    "floor": "Link criança",
+    "world": "valle-ww-child"
+  },
+  "heart-007": {
+    "x": 73.015,
+    "y": 51.0417,
+    "floor": "Link criança",
+    "world": "lago-ww-child"
+  },
+  "heart-008": {
+    "x": 60.26,
+    "y": 55.6806,
+    "floor": "Link criança",
+    "world": "perdido-ww-child"
+  },
+  "heart-009": {
+    "x": 40.395,
+    "y": 49.0833,
+    "floor": "Link criança",
+    "world": "perdido-ww-child"
+  },
+  "heart-010": {
+    "x": 50.745,
+    "y": 64.7014,
+    "floor": "Link criança",
+    "world": "ciudadela-ww-child"
+  },
+  "heart-011": {
+    "x": 53.075,
+    "y": 50,
+    "floor": "Link criança",
+    "world": "goron-ww-child"
+  },
+  "heart-012": {
+    "x": 44.385,
+    "y": 64.8958,
+    "floor": "Link criança",
+    "world": "crater-ww-child"
+  },
+  "heart-013": {
+    "x": 55.87,
+    "y": 64.4236,
+    "floor": "Link criança",
+    "world": "crater-ww-child"
+  },
+  "heart-014": {
+    "x": 52.31,
+    "y": 87.9444,
+    "floor": "Link criança",
+    "world": "kakariko-ww-child"
+  },
+  "heart-015": {
+    "x": 37.235,
+    "y": 54.125,
+    "floor": "Link criança",
+    "world": "ciudadela-ww-child"
+  },
+  "heart-016": {
+    "x": 78.8,
+    "y": 26.4861,
+    "floor": "Link criança",
+    "world": "rio-ww-child"
+  },
+  "heart-017": {
+    "x": 41.305,
+    "y": 40.2917,
+    "floor": "Link criança",
+    "world": "rio-ww-child"
+  },
+  "heart-018": {
+    "x": 49.235,
+    "y": 58.0556,
+    "floor": "Link criança",
+    "world": "dominio-ww-child"
+  },
+  "heart-019": {
+    "x": 70.09,
+    "y": 47.5764,
+    "floor": "Link adulto",
+    "world": "kakariko-ww-adult"
+  },
+  "heart-020": {
+    "x": 33.355,
+    "y": 32.9514,
+    "floor": "Link adulto",
+    "world": "cementerio-ww-adult"
+  },
+  "heart-021": {
+    "x": 58.68,
+    "y": 70.9167,
+    "floor": "Link criança",
+    "world": "kakariko-ww-child"
+  },
+  "heart-022": {
+    "x": 27.57,
+    "y": 34.7569,
+    "floor": "Link adulto",
+    "world": "cementerio-ww-adult"
+  },
+  "heart-023": {
+    "x": 45.405,
+    "y": 53.4167,
+    "floor": "Link adulto",
+    "world": "sendero-ww-adult"
+  },
+  "heart-024": {
+    "x": 58.2,
+    "y": 19.125,
+    "floor": "Link criança",
+    "world": "llanura-ww-child"
+  },
+  "heart-025": {
+    "x": 25.16,
+    "y": 39.3819,
+    "floor": "Link criança",
+    "world": "llanura-ww-child"
+  },
+  "heart-026": {
+    "x": 46.01,
+    "y": 31.9583,
+    "floor": "Link criança",
+    "world": "rio-ww-child"
+  },
+  "heart-027": {
+    "x": 46.01,
+    "y": 31.9583,
+    "floor": "Link criança",
+    "world": "rio-ww-child"
+  },
+  "heart-028": {
+    "x": 53.515,
+    "y": 27.6458,
+    "floor": "Link adulto",
+    "world": "lago-ww-adult"
+  },
+  "heart-029": {
+    "x": 55.825,
+    "y": 27.2569,
+    "floor": "Link adulto",
+    "world": "lago-ww-adult"
+  },
+  "heart-030": {
+    "x": 47.19,
+    "y": 44.2917,
+    "floor": "Link adulto",
+    "world": "crater-ww-adult"
+  },
+  "heart-031": {
+    "x": 77.09,
+    "y": 35.1319,
+    "floor": "Link adulto",
+    "world": "fuente-ww-adult"
+  },
+  "heart-032": {
+    "x": 63.21,
+    "y": 40.1597,
+    "floor": "Link adulto",
+    "world": "fuente-ww-adult"
+  },
+  "heart-033": {
+    "x": 19.67,
+    "y": 53.6458,
+    "floor": "Link criança",
+    "world": "ciudadela-ww-child"
+  },
+  "heart-034": {
+    "x": 33.9,
+    "y": 21.8958,
+    "floor": "Link adulto",
+    "world": "fortaleza-ww-adult"
+  },
+  "heart-035": {
+    "x": 45.62,
+    "y": 73.3056,
+    "floor": "Link adulto",
+    "world": "fortaleza-ww-adult"
+  },
+  "heart-036": {
+    "x": 34.535,
+    "y": 49.3472,
+    "floor": "Link adulto",
+    "world": "coloso-ww-adult"
+  },
+  "container-01": {
+    "x": 54.9,
+    "y": 69.8889,
+    "floor": "2º subsolo",
+    "world": "deku-ww-0"
+  },
+  "container-02": {
+    "x": 41.61,
+    "y": 23.8681,
+    "floor": "Térreo",
+    "world": "dodongos-ww-0"
+  },
+  "container-03": {
+    "x": 63.3,
+    "y": 50.6944,
+    "floor": "1º andar",
+    "world": "jabu-ww-2"
+  },
+  "container-04": {
+    "x": 49.905,
+    "y": 11.6736,
+    "floor": "Térreo",
+    "world": "bosque-ww-2"
+  },
+  "container-05": {
+    "x": 9.26,
+    "y": 51.8194,
+    "floor": "2º andar",
+    "world": "fuego-ww-2"
+  },
+  "container-06": {
+    "x": 57.12,
+    "y": 28.1736,
+    "floor": "Térreo",
+    "world": "agua-ww-1"
+  },
+  "container-07": {
+    "x": 23.45,
+    "y": 50.7639,
+    "floor": "4º subsolo",
+    "world": "sombra-ww-0"
+  },
+  "container-08": {
+    "x": 49.835,
+    "y": 18.1181,
+    "floor": "1º andar",
+    "world": "espiritu-ww-1"
+  }
+}

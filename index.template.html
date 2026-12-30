@@ -21,11 +21,14 @@
 <dialog id="map-viewer" aria-labelledby="map-viewer-title">
   <div class="viewer-toolbar">
     <h2 id="map-viewer-title"></h2>
+    <select id="map-language" aria-label="Idioma do mapa"><option value="pt-BR">🇧🇷 PT</option><option value="en-GB">🇬🇧 EN</option><option value="es-ES">🇪🇸 ES</option></select>
     <button id="map-world" type="button"></button>
+    <button id="map-detail-mode" type="button" hidden></button>
     <button id="map-close" type="button" autofocus></button>
   </div>
   <p id="map-credit"></p>
-  <iframe id="interactive-map-frame" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer" allowfullscreen></iframe>
+  <div id="atlas-map-view" hidden></div>
+  <iframe id="interactive-map-frame" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer" allowfullscreen hidden></iframe>
 </dialog>
 <script type="application/json" id="data">/*DATA*/</script>
 <script type="module">/*APP*/</script>

@@ -1,0 +1,827 @@
+{
+  "gs-001": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/54bae617fb01c4e8.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kokiri-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-002": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/2e977dd7772894b7.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kokiri-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-003": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/3a8d98b7544a03cb.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kokiri-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-004": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b58cafa96e69bfcb.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/deku-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-005": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/718f1ae71ae988c4.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/deku-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-006": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b9331b62f45ccf23.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/deku-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-007": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/833be7d7941ed63c.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/deku-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-008": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/d2a64f8a073575a3.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/llanura-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-009": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/4b64d0b56554b88d.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/llanura-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-010": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/810d36fd1f2dd030.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/llanura-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-011": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/a2703153c36efdd0.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/ciudadela-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-012": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/187db7f0fbf81f24.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/castillo-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-013": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/c585f03b0802ef44.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/castillo-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-014": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/76e6f83f87421d2a.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-015": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/c44c25abaf5570d0.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-gs-05/",
+    "label": "Nintendúo"
+  },
+  "gs-016": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/1fa421008658f455.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-017": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/224d4a6cae8c6fda.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-018": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/28bdc766585307c6.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-019": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/5474c5cf3f7ef990.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-gs-06/",
+    "label": "Nintendúo"
+  },
+  "gs-020": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/c38e686eb128f1e4.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/cementerio-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-021": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/bc6a81e48c66e8bf.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/cementerio-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-022": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/9be588006975c537.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lonlon-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-023": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/e89c4b6fdfc6c918.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lonlon-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-024": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/61f803fd0bfdbcce.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lonlon-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-025": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/73c6f0c3a8a1dfbf.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/valle-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-026": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/30d7ed2c5121201b.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/valle-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-027": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/0d9eb63a5bcfca95.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/valle-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-028": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/4b758fa64c8c1ff4.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/valle-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-029": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/95b30985187ab4b7.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-030": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/0e30bd1419494d3e.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-031": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/d4c9e89d6c9a412c.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-032": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/49a04385a78041f3.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-gs-05/",
+    "label": "Nintendúo"
+  },
+  "gs-033": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/2ab69f18636a106c.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/perdido-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-034": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/3ba17a5b78598d7d.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/perdido-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-035": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/135c254acd97f161.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/perdido-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-036": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/9a25e1bcc3c06b2f.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sendero-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-037": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/3842543733533b37.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sendero-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-038": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/739261ee22374872.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sendero-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-039": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/5cbe97c01fdc0c03.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sendero-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-040": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b60702c9244b389d.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/dodongos-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-041": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b8bda26fe464f92a.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/dodongos-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-042": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b652003fed96e759.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/dodongos-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-043": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/a4a641b63f23dbd9.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/dodongos-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-044": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/ba5fc07c331ae7dc.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/dodongos-gs-05/",
+    "label": "Nintendúo"
+  },
+  "gs-045": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/68cf787cc0f6917c.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/goron-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-046": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/1815310a72faa651.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/goron-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-047": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/90c7bde9d7374397.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/crater-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-048": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/6836a30fdd9feb1a.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/crater-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-049": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b279deb4d8a7bcb9.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/rio-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-050": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/0e51469e43f76d6f.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/rio-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-051": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/9a3e892705a508d9.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/rio-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-052": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/1547dc8df66bcee0.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/rio-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-053": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/0d96140e9933050c.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/dominio-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-054": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/8640ff64e1391cec.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuente-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-055": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/aefd705e5896bad7.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuente-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-056": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/888a23932e36dad8.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuente-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-057": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/357bf9dc41e226d0.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/jabu-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-058": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/597f560162cf1766.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/jabu-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-059": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/0572d2a91b853cf3.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/jabu-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-060": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b20d5fae7d5f48b5.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/jabu-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-061": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/285b1ed2bab7e623.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/castillo-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-062": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b6f60cc17a6bbd61.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/prado-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-063": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/0c78dea7147d4ba2.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/bosque-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-064": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/3da8450ab25dd7b8.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/bosque-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-065": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/7d320fcffbf2f8c0.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/bosque-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-066": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/24fb504daff78c1c.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/bosque-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-067": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/247c841046228748.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/bosque-gs-05/",
+    "label": "Nintendúo"
+  },
+  "gs-068": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/bffc30e3a814720a.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuego-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-069": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/f5ea0ab331779a7d.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuego-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-070": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/8c2d5526a6b6b7ae.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuego-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-071": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/d18b74968e628530.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuego-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-072": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/83c8acc361988a27.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuego-gs-05/",
+    "label": "Nintendúo"
+  },
+  "gs-073": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/5df3f19ee7418f8b.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/hielo-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-074": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/690c5aac322339f0.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/hielo-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-075": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/dc7aed7428a2b901.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/hielo-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-076": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/7b0c59d2bbfe0229.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-077": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/4a3b3698c34bffcb.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/agua-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-078": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/00edab214e1153f8.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/agua-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-079": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/6e4cd0f37d0bd39d.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/agua-gs-05/",
+    "label": "Nintendúo"
+  },
+  "gs-080": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/d49d8b2eac699da9.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/agua-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-081": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/0ace6e5354eb1b7e.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/agua-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-082": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/910ed74e1e2e4b8e.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/pozo-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-083": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b20bbb6a55485c98.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/pozo-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-084": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/90708cfcd88e356e.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/pozo-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-085": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/6c949f90d82d8a13.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sombra-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-086": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/e6cb4c2ac86e7bd0.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sombra-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-087": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/d6e65d38f8cb4929.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sombra-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-088": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b10ed93e527d639d.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sombra-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-089": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/43c8a5d41f2ccc38.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sombra-gs-05/",
+    "label": "Nintendúo"
+  },
+  "gs-090": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/f8a552f648425ccb.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fortaleza-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-091": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/add8df43ca01c0cd.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fortaleza-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-092": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/404eff5f0cdf888c.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/desierto-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-093": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/ad98f058478051d9.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/coloso-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-094": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/d86f7ac4595e9378.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/coloso-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-095": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/3dcaf1d69f8849ef.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/coloso-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-096": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/1d4dfb5d37c07a70.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/espiritu-gs-01/",
+    "label": "Nintendúo"
+  },
+  "gs-097": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/85ec9cbec30987b9.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/espiritu-gs-02/",
+    "label": "Nintendúo"
+  },
+  "gs-098": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/e25cc05036fddaa7.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/espiritu-gs-03/",
+    "label": "Nintendúo"
+  },
+  "gs-099": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/fb25c0153560782b.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/espiritu-gs-04/",
+    "label": "Nintendúo"
+  },
+  "gs-100": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/51c43660662de2a3.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/espiritu-gs-05/",
+    "label": "Nintendúo"
+  },
+  "heart-001": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/3debf4cdaadc9349.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-heart-03/",
+    "label": "Nintendúo"
+  },
+  "heart-002": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/c353bcb79776cb63.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/cementerio-heart-03/",
+    "label": "Nintendúo"
+  },
+  "heart-003": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/e486b382973d3398.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/cementerio-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-004": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/ac4cb3dc27d1b16b.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lonlon-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-005": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/03199b2a30ecbc13.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/valle-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-006": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/d33230e01dac7c87.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/valle-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-007": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/90fe4d2951a9162e.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-heart-03/",
+    "label": "Nintendúo"
+  },
+  "heart-008": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/1ee123c5f71b66fc.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/perdido-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-009": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/5c7aa124d5ca2fd6.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/perdido-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-010": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/1fa91b8915e1082d.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/ciudadela-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-011": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/afbcf46e6222b999.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/goron-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-012": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/a10cb9fa697dedb0.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/crater-heart-03/",
+    "label": "Nintendúo"
+  },
+  "heart-013": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/1282b17be0f9686c.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/crater-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-014": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/8d9c4913b0e85c58.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-015": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/4469f2a9d18aaf40.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/ciudadela-heart-03/",
+    "label": "Nintendúo"
+  },
+  "heart-016": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/84df1a777f92bafb.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/rio-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-017": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/e48e53d128b97129.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/rio-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-018": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/1e7b2d68ac8acc20.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/dominio-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-019": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/30e3504d697b5d13.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-020": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/bb6b681e75fc436b.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/cementerio-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-021": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/ab62957a66ee4cdb.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-heart-04/",
+    "label": "Nintendúo"
+  },
+  "heart-022": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/509b63f425d98fd4.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/cementerio-heart-04/",
+    "label": "Nintendúo"
+  },
+  "heart-023": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/8d0c96b94277cfe4.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sendero-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-024": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/9e46bcf150cd99fd.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/llanura-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-025": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/ae7d59e81d2a181b.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/llanura-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-026": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/9d83f9e7cafdcd3e.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/rio-heart-04/",
+    "label": "Nintendúo"
+  },
+  "heart-027": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/f39476d5507f3f67.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/rio-heart-03/",
+    "label": "Nintendúo"
+  },
+  "heart-028": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/949dca9e9aaeb527.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-029": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/dd1629618ac179a7.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-030": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/f9fcc05f26921d4d.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/crater-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-031": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/b78f554c86395985.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuente-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-032": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/5bcb8cac2d949a3a.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuente-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-033": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/f8f3e7d4b77d0ddd.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/ciudadela-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-034": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/5966290551fe95f4.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fortaleza-heart-02/",
+    "label": "Nintendúo"
+  },
+  "heart-035": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/d3e41699fa021734.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fortaleza-heart-01/",
+    "label": "Nintendúo"
+  },
+  "heart-036": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/ffefcde875ba6f0b.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/coloso-heart-01/",
+    "label": "Nintendúo"
+  },
+  "container-01": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/14197af88e48bb43.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/deku-heart-01/",
+    "label": "Nintendúo"
+  },
+  "container-02": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/52a391699dfe78a2.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/dodongos-heart-01/",
+    "label": "Nintendúo"
+  },
+  "container-03": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/5aaa1fd7c1ad84e6.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/jabu-heart-01/",
+    "label": "Nintendúo"
+  },
+  "container-04": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/ed7ce13151e6e0a7.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/bosque-heart-01/",
+    "label": "Nintendúo"
+  },
+  "container-05": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/156f850f8c919595.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuego-heart-01/",
+    "label": "Nintendúo"
+  },
+  "container-06": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/479976c0d8029e2f.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/agua-heart-01/",
+    "label": "Nintendúo"
+  },
+  "container-07": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/7c882fb6a2445925.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sombra-heart-01/",
+    "label": "Nintendúo"
+  },
+  "container-08": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/0dd1450293e3cd8f.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/espiritu-heart-01/",
+    "label": "Nintendúo"
+  },
+  "bean-01": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/97266de5e24fb5cf.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/rio-bean-01/",
+    "label": "Nintendúo"
+  },
+  "bean-02": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/dc2ba1bf208b7324.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/perdido-bean-01/",
+    "label": "Nintendúo"
+  },
+  "bean-03": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/2f992f4b5084ea5d.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/perdido-bean-02/",
+    "label": "Nintendúo"
+  },
+  "bean-04": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/cd256aa804ac9c47.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kokiri-bean-01/",
+    "label": "Nintendúo"
+  },
+  "bean-05": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/31cb0ae1d69322c6.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sendero-bean-01/",
+    "label": "Nintendúo"
+  },
+  "bean-06": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/8b9f0faf8b150eef.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/cementerio-bean-01/",
+    "label": "Nintendúo"
+  },
+  "bean-07": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/1de908de32ea00f3.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-bean-01/",
+    "label": "Nintendúo"
+  },
+  "bean-08": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/661b8b51e564404a.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/valle-bean-01/",
+    "label": "Nintendúo"
+  },
+  "bean-09": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/dccdcc1379e2f0ad.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/crater-bean-01/",
+    "label": "Nintendúo"
+  },
+  "bean-10": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/405322757075e8c4.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/coloso-bean-01/",
+    "label": "Nintendúo"
+  },
+  "secret-fairy-summit": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/a88bf53867577e51.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/sendero-fairy-01/",
+    "label": "Nintendúo"
+  },
+  "secret-fairy-castle": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/a037bc11107cf4ff.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/castillo-fairy-01/",
+    "label": "Nintendúo"
+  },
+  "secret-fairy-zora": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/f357fcb89406afd1.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/fuente-fairy-01/",
+    "label": "Nintendúo"
+  },
+  "secret-fairy-crater": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/18854555c98fb123.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/crater-fairy-01/",
+    "label": "Nintendúo"
+  },
+  "secret-fairy-desert": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/f8df23baceeb45e7.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/coloso-fairy-01/",
+    "label": "Nintendúo"
+  },
+  "secret-fairy-finale": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/62a2b8a549a90238.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/castillo-fairy-02/",
+    "label": "Nintendúo"
+  },
+  "secret-bottle-potion": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/5935fff74d393d1b.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/ciudadela-bottle-02/",
+    "label": "Nintendúo"
+  },
+  "secret-bottle-ranch": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/2cd0240b0150b2ea.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lonlon-bottle-01/",
+    "label": "Nintendúo"
+  },
+  "secret-bottle-cucco": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/bc5448962fab1325.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/kakariko-bottle-01/",
+    "label": "Nintendúo"
+  },
+  "secret-bottle-ruto": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/18917162d215ebf1.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/lago-bottle-01/",
+    "label": "Nintendúo"
+  },
+  "secret-bottle-poes": {
+    "url": "https://nintenduo.com/wp-content/uploads/mapa-ocarina/content/media/5c8508c197cfa6fb.webp",
+    "source": "https://www.nintenduo.com/juegos/the-legend-of-zelda-ocarina-of-time/mapa/en/c/ciudadela-bottle-01/",
+    "label": "Nintendúo"
+  }
+}

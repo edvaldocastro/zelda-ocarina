@@ -1,0 +1,438 @@
+{
+  "worlds": {
+    "agua-ww-0": {
+      "image": "https://zelda.mtwildwood.net/img/maps/water-temple-b1-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "agua-ww-1": {
+      "image": "https://zelda.mtwildwood.net/img/maps/water-temple-1f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "agua-ww-2": {
+      "image": "https://zelda.mtwildwood.net/img/maps/water-temple-2f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "agua-ww-3": {
+      "image": "https://zelda.mtwildwood.net/img/maps/water-temple-3f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "bosque-ww-0": {
+      "image": "https://zelda.mtwildwood.net/img/maps/forest-temple-b2-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "bosque-ww-2": {
+      "image": "https://zelda.mtwildwood.net/img/maps/forest-temple-1f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "bosque-ww-3": {
+      "image": "https://zelda.mtwildwood.net/img/maps/forest-temple-2f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "castillo-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/hyrule-castle-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "castillo-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/hyrule-castle-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "cementerio-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/graveyard-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "cementerio-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/graveyard-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "ciudadela-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/hyrule-castle-town-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "coloso-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/evil-desert-colossus-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "coloso-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/evil-desert-colossus-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "crater-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/death-mountain-crater-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "crater-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/death-mountain-crater-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "deku-ww-0": {
+      "image": "https://zelda.mtwildwood.net/img/maps/great-deku-tree-b2-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "deku-ww-1": {
+      "image": "https://zelda.mtwildwood.net/img/maps/great-deku-tree-b1-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "deku-ww-4": {
+      "image": "https://zelda.mtwildwood.net/img/maps/great-deku-tree-3f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "desierto-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/mirage-desert-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "dodongos-ww-0": {
+      "image": "https://zelda.mtwildwood.net/img/maps/dodongo-cavern-1f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "dodongos-ww-1": {
+      "image": "https://zelda.mtwildwood.net/img/maps/dodongo-cavern-2f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "dominio-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/zora-domain-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "dominio-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/zora-domain-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "espiritu-ww-0": {
+      "image": "https://zelda.mtwildwood.net/img/maps/spirit-temple-1f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "espiritu-ww-1": {
+      "image": "https://zelda.mtwildwood.net/img/maps/spirit-temple-2f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "espiritu-ww-2": {
+      "image": "https://zelda.mtwildwood.net/img/maps/spirit-temple-3f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "fortaleza-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/gerudo-fortress-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "fuego-ww-0": {
+      "image": "https://zelda.mtwildwood.net/img/maps/fire-temple-1f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "fuego-ww-2": {
+      "image": "https://zelda.mtwildwood.net/img/maps/fire-temple-3f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "fuego-ww-4": {
+      "image": "https://zelda.mtwildwood.net/img/maps/fire-temple-5f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "fuente-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/zora-fountain-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "fuente-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/zora-fountain-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "goron-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/goron-city-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "goron-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/goron-city-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "hielo-ww-0": {
+      "image": "https://zelda.mtwildwood.net/img/maps/ice-cavern-1f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "jabu-ww-0": {
+      "image": "https://zelda.mtwildwood.net/img/maps/lord-jabu-jabus-belly-b1-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "jabu-ww-2": {
+      "image": "https://zelda.mtwildwood.net/img/maps/lord-jabu-jabus-belly-2f-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "kakariko-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/kakariko-village-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "kakariko-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/kakariko-village-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "kokiri-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/kokiri-forest-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "kokiri-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/kokiri-forest-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "lago-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/lake-hylia-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "lago-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/lake-hylia-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "llanura-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/hyrule-field-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "llanura-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/hyrule-field-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "lonlon-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/lon-lon-ranch-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "overworld": {
+      "image": "https://zelda.mtwildwood.net/img/maps/world.webp",
+      "width": 4608,
+      "height": 3360
+    },
+    "perdido-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/lost-woods-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "perdido-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/lost-woods-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "pozo-ww-1": {
+      "image": "https://zelda.mtwildwood.net/img/maps/bottom-of-the-well-b1-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "prado-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/sacred-grove-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "rio-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/zora-river-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "rio-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/zora-river-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "sendero-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/death-mountain-trail-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "sendero-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/death-mountain-trail-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "sombra-ww-0": {
+      "image": "https://zelda.mtwildwood.net/img/maps/shadow-temple-b4-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "sombra-ww-1": {
+      "image": "https://zelda.mtwildwood.net/img/maps/shadow-temple-b3-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "valle-ww-adult": {
+      "image": "https://zelda.mtwildwood.net/img/maps/gerudo-valley-adult-map.webp",
+      "width": 2000,
+      "height": 1440
+    },
+    "valle-ww-child": {
+      "image": "https://zelda.mtwildwood.net/img/maps/gerudo-valley-child-map.webp",
+      "width": 2000,
+      "height": 1440
+    }
+  },
+  "areas": {
+    "Bottom of the Well": {
+      "x": 67.7083,
+      "y": 35.1429
+    },
+    "Death Mountain Crater": {
+      "x": 62.8125,
+      "y": 7.0357
+    },
+    "Death Mountain Trail": {
+      "x": 56.276,
+      "y": 33.3214
+    },
+    "Dodongo's Cavern": {
+      "x": 53.776,
+      "y": 19.8929
+    },
+    "Desert Colossus": {
+      "x": 17.2135,
+      "y": 26.9286
+    },
+    "Fire Temple": {
+      "x": 63.099,
+      "y": 17.0
+    },
+    "Forest Temple": {
+      "x": 85.0781,
+      "y": 57.8929
+    },
+    "Gerudo Fortress": {
+      "x": 20.1042,
+      "y": 46.5357
+    },
+    "Gerudo Valley": {
+      "x": 24.7917,
+      "y": 58.7857
+    },
+    "Goron City": {
+      "x": 66.4583,
+      "y": 29.6429
+    },
+    "Inside the Deku Tree": {
+      "x": 69.1927,
+      "y": 76.7143
+    },
+    "Hyrule Castle": {
+      "x": 40.8073,
+      "y": 31.9643
+    },
+    "Castle Town": {
+      "x": 42.9948,
+      "y": 42.1071
+    },
+    "Hyrule Field": {
+      "x": 40.2083,
+      "y": 59.2857
+    },
+    "Ice Cavern": {
+      "x": 86.3281,
+      "y": 40.6786
+    },
+    "Kakariko Village": {
+      "x": 62.0833,
+      "y": 45.0357
+    },
+    "Graveyard": {
+      "x": 74.8177,
+      "y": 38.3214
+    },
+    "Kokiri Forest": {
+      "x": 62.1615,
+      "y": 67.6429
+    },
+    "Lake Hylia": {
+      "x": 42.0833,
+      "y": 81.5714
+    },
+    "Lon Lon Ranch": {
+      "x": 37.526,
+      "y": 49.1786
+    },
+    "Jabu-Jabu's Belly": {
+      "x": 77.7865,
+      "y": 43.4643
+    },
+    "Lost Woods": {
+      "x": 70.1563,
+      "y": 63.8214
+    },
+    "Haunted Wasteland": {
+      "x": 13.9062,
+      "y": 37.4643
+    },
+    "Sacred Grove": {
+      "x": 78.5677,
+      "y": 67.25
+    },
+    "Sacred Forest Meadow": {
+      "x": 78.5677,
+      "y": 67.25
+    },
+    "Shadow Temple": {
+      "x": 79.349,
+      "y": 29.7857
+    },
+    "Spirit Temple": {
+      "x": 17.0833,
+      "y": 16.8571
+    },
+    "Water Temple": {
+      "x": 40.2083,
+      "y": 90.8571
+    },
+    "Zora's Domain": {
+      "x": 69.7917,
+      "y": 54.4643
+    },
+    "Zora's Fountain": {
+      "x": 79.0104,
+      "y": 52.1071
+    },
+    "Zora's River": {
+      "x": 58.9063,
+      "y": 55.1071
+    },
+    "Ganondorf’s Castle": {
+      "x": 40.8073,
+      "y": 31.9643
+    },
+    "Castle Town & Hyrule Castle": {
+      "x": 40.8073,
+      "y": 31.9643
+    }
+  }
+}

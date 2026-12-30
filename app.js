@@ -1,4 +1,4 @@
-const {entries, ui, mapLinks, areaMaps, embedAreas, embedPoints} = JSON.parse(document.querySelector("#data").textContent);
+const {entries, ui, mapLinks, areaMaps, embedAreas, embedPoints, locationPhotos, ptMapPoints, ptMapViews} = JSON.parse(document.querySelector("#data").textContent);
 const byId = Object.fromEntries(entries.map(entry => [entry.id, entry]));
 const languages = ["pt-BR", "en-GB", "es-ES"];
 const state = {
@@ -18,8 +18,8 @@ const save = () => {
 let page = "explore", opened = "", previousPage = "explore", limit = 30, mapFocus = "";
 const main = document.querySelector("#main");
 const language = document.querySelector("#language");
-const t = key => ui[key]?.[languages.indexOf(state.lang)] || key;
-const guide = entry => entry[state.lang.slice(0,2)];
+const t = (key,lang=state.lang) => ui[key]?.[languages.indexOf(lang)] || key;
+const guide = (entry,lang=state.lang) => entry[lang.slice(0,2)];
 const esc = value => String(value ?? "").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 const norm = value => value.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
 const areaAliases = {
@@ -70,11 +70,19 @@ const nicknames = {
   "Zora's River":["Rio Zora","Río Zora"],
   "Goron City":["Cidade Goron","Ciudad Goron"]
 };
-const name = area => nicknames[area]?.[state.lang === "pt-BR" ? 0 : state.lang === "es-ES" ? 1 : -1] || area;
+const name = (area,lang=state.lang) => nicknames[area]?.[lang === "pt-BR" ? 0 : lang === "es-ES" ? 1 : -1] || area;
 const worldMap = "https://questfern.com/oot/guides/interactive-map/";
 const embeddedMap = "https://zeldacollection.de/en/walkthroughs/ocarina-of-time-switch-2/interactive-map/";
 const mapDialog = document.querySelector("#map-viewer");
 const mapFrame = document.querySelector("#interactive-map-frame");
+const atlasMapView = document.querySelector("#atlas-map-view");
+const mapLanguage = document.querySelector("#map-language");
+const mapDetailMode = document.querySelector("#map-detail-mode");
+const mapText = key => t(key,mapLanguage.value);
+const portuguese = "pt-BR";
+const mappedEntries = entries.filter(entry=>ptMapPoints[entry.id]);
+const mappedAreas = [...new Set(mappedEntries.map(areaOf))].sort((a,b)=>name(a,portuguese).localeCompare(name(b,portuguese),portuguese));
+let mapEntry, mapArea="", mapCategory="", mapFloor="", mapZoom=1, mapDetailed=false;
 const mapsByArea = new Map(Object.entries(areaMaps));
 for(const entry of entries){
  const url=mapLinks[entry.id]?.areaUrl;
@@ -88,22 +96,53 @@ function mapButton(entry){
  const label = entry && embedPoints[entry.id] ? "insideMap" : area ? "insideArea" : "interactiveMap";
  return '<button type="button" class="map-launch" aria-haspopup="dialog" data-action="map-open"'+(entry?' data-id="'+entry.id+'"':'')+'>'+t(label)+'</button>';
 }
-function openMap(entry){
- const marker = entry && (embedPoints[entry.id] || embedAreas[entry.area] || embedAreas[areaOf(entry)]);
- const url = new URL(embeddedMap);
+function setMapTarget(entry){
+ mapEntry=entry;
+ const area=entry && areaOf(entry);
+ mapArea=mappedAreas.includes(area)?area:"";
+ mapFloor=entry?ptMapPoints[entry.id]?.floor || "":"";
+ mapCategory="";
+ mapZoom=1;
+}
+function renderMap(){
+ const lang=mapLanguage.value;
+ const local=lang===portuguese&&!mapDetailed;
+ document.querySelector("#map-viewer-title").textContent = mapEntry ? guide(mapEntry,lang)[0] : mapText("worldMap");
+ document.querySelector("#map-world").textContent = mapText("worldMap");
+ document.querySelector("#map-close").textContent = mapText("closeMap");
+ const credit=document.querySelector("#map-credit");
+ credit.textContent = mapText(local?"mapScheme":"mapProvider");
+ if(local)credit.insertAdjacentHTML("beforeend"," "+externalLink(embeddedMap,"ZeldaCollection")+
+   " · "+externalLink("https://zelda.mtwildwood.net/pt-br/map/","Ocarina of Time Remake Wiki"));
+ mapLanguage.setAttribute("aria-label",mapText("mapLanguage"));
+ mapDetailMode.hidden=lang!==portuguese;
+ mapDetailMode.textContent=mapText(local?"referenceMap":"mapInPortuguese");
+ atlasMapView.hidden=!local;
+ mapFrame.hidden=local;
+ if(local){
+   mapFrame.removeAttribute("src");
+   renderAtlasMap();
+   return;
+ }
+ const url = new URL(lang==="es-ES"?"https://zeldacollection.de/es/guias/ocarina-of-time-switch-2/mapa/":embeddedMap);
+ const marker = (mapEntry && (embedPoints[mapEntry.id] || embedAreas[mapEntry.area] || embedAreas[areaOf(mapEntry)])) || embedAreas[mapArea];
  if(marker)url.searchParams.set("zc_oot_switch2_marker",marker);
  url.hash = "interaktive-karte";
- document.querySelector("#map-viewer-title").textContent = entry ? guide(entry)[0] : t("worldMap");
- document.querySelector("#map-world").textContent = t("worldMap");
- document.querySelector("#map-close").textContent = t("closeMap");
- document.querySelector("#map-credit").textContent = t("mapProvider");
- mapFrame.title = t("interactiveMap");
+ mapFrame.title = mapText("interactiveMap");
  mapFrame.src = url.href;
+}
+function openMap(entry){
+ mapLanguage.value=state.lang;
+ mapDetailed=false;
+ setMapTarget(entry);
+ renderMap();
  if(!mapDialog.open)mapDialog.showModal();
 }
 document.querySelector("#map-close").addEventListener("click",()=>mapDialog.close());
-document.querySelector("#map-world").addEventListener("click",()=>openMap());
-mapDialog.addEventListener("close",()=>mapFrame.removeAttribute("src"));
+document.querySelector("#map-world").addEventListener("click",()=>{setMapTarget();renderMap();});
+mapLanguage.addEventListener("change",()=>{mapDetailed=false;renderMap();});
+mapDetailMode.addEventListener("click",()=>{mapDetailed=!mapDetailed;renderMap();});
+mapDialog.addEventListener("close",()=>{if(!mapDialog.open)mapFrame.removeAttribute("src");});
 function mapActions(entry){
  const {pointUrl,areaUrl=mapsByArea.get(areaOf(entry))}=mapLinks[entry.id] || {};
  const links = [pointUrl && externalLink(pointUrl,t("pointMap")),areaUrl && externalLink(areaUrl,t("areaMap"))].filter(Boolean).join("");
@@ -121,7 +160,7 @@ const matched = entry => {
     (page!=="favourites"||state.favourites.includes(entry.id)) &&
     searchable.includes(norm(state.query.trim()));
 };
-const select = (field, values, names=values.map(t)) =>
+const select = (field, values, names=values.map(value=>t(value))) =>
   '<label>'+t(({area:"where",status:"progress"})[field]||field)+'<select data-filter="'+field+'"><option value="">'+t("all")+'</option>'+
   values.map((value,i)=>'<option value="'+esc(value)+'" '+(state[field]===value?'selected':'')+'>'+esc(names[i])+'</option>').join("")+'</select></label>';
 const tag = e => [t(e.category),name(areaOf(e)),t(e.era),e.night?t("night"):""].filter(Boolean).map(esc).join(" · ");
@@ -159,6 +198,88 @@ function atlas(){
  return '<div class="atlas-heading"><h1>'+t("worldMap")+'</h1>'+mapButton()+'</div>'+
  '<p class="hint">'+t("atlasNote")+'</p><div class="atlas" aria-label="'+t("worldMap")+'">'+nodes+'</div>';
 }
+function renderAtlasMap(){
+ const options=(values,current,label)=>values.map(value=>'<option value="'+esc(value)+'"'+(value===current?' selected':'')+'>'+esc(label(value))+'</option>').join("");
+ const localEntries=mappedEntries.filter(entry=>areaOf(entry)===mapArea);
+ const floors=[...new Set(localEntries.map(entry=>ptMapPoints[entry.id].floor || ""))].sort((a,b)=>a.localeCompare(b,"pt-BR",{numeric:true}));
+ const categories=cats.filter(category=>localEntries.some(entry=>entry.category===category));
+ const points=localEntries.filter(entry=>(ptMapPoints[entry.id].floor||"")===mapFloor&&(!mapCategory||entry.category===mapCategory));
+ const pins=points.map(entry=>{
+   const {x,y}=ptMapPoints[entry.id];
+   const title=guide(entry,portuguese)[0];
+   return '<button class="atlas-pin" type="button" data-map-item="'+entry.id+'" style="left:'+x+'%;top:'+y+'%" aria-pressed="'+(mapEntry?.id===entry.id)+'" aria-label="'+esc(title)+'" title="'+esc(title)+'">'+
+    '<span aria-hidden="true">'+markerIcon(entry)+'</span> '+esc(markerNumber(entry)||title)+(state.done.includes(entry.id)?" ✓":"")+'</button>';
+ }).join("");
+ const areas=mappedAreas.map(area=>{
+   const point=ptMapViews.areas[area];
+   if(!point)return "";
+   const title=name(area,portuguese);
+   return '<button class="atlas-pin atlas-area-pin" type="button" data-map-area="'+esc(area)+'" style="left:'+point.x+'%;top:'+point.y+'%" aria-label="'+esc(title)+'" title="'+esc(title)+'">◆</button>';
+ }).join("");
+ const world=localEntries.find(entry=>ptMapPoints[entry.id].floor===mapFloor);
+ const view=ptMapViews.worlds[world?ptMapPoints[world.id].world:"overworld"];
+ atlasMapView.innerHTML='<div class="atlas-map-controls">'+
+   '<label>'+mapText("where")+'<select id="atlas-map-area">'+options(["",...mappedAreas],mapArea,area=>area?name(area,portuguese):mapText("worldMap"))+'</select></label>'+
+   (floors.length>1||floors[0]?'<label>'+mapText("mapFloor")+'<select id="atlas-map-floor">'+options(floors,mapFloor,floor=>floor||mapText("ground"))+'</select></label>':"")+
+   (categories.length?'<label>'+mapText("category")+'<select id="atlas-map-category">'+options(["",...categories],mapCategory,category=>mapText(category||"all"))+'</select></label>':"")+
+   (points.length?'<label>'+mapText("mapMarker")+'<select id="atlas-map-marker">'+options(["",...points.map(entry=>entry.id)],mapEntry?.id||"",id=>id?guide(byId[id],portuguese)[0]:mapText("chooseMarker"))+'</select></label>':"")+
+   '<div class="atlas-map-zoom"><button type="button" data-map-zoom="out" aria-label="'+mapText("zoomOut")+'">−</button><button type="button" data-map-zoom="reset" aria-label="'+mapText("zoomReset")+'">100%</button><button type="button" data-map-zoom="in" aria-label="'+mapText("zoomIn")+'">+</button></div>'+
+   '</div><div class="atlas-map-scroll" tabindex="0" aria-label="'+esc(name(mapArea,portuguese)||mapText("worldMap"))+'">'+
+   '<div class="atlas-map-surface" style="aspect-ratio:'+view.width+'/'+view.height+'"><img class="atlas-map-image" src="'+esc(view.image)+'" alt="" referrerpolicy="no-referrer">'+(mapArea?pins:areas)+'</div></div>'+
+   '<p class="atlas-map-unavailable subtle" hidden>'+mapText("mapImageUnavailable")+'</p>'+
+   (mapEntry?'<div class="atlas-map-selection"><p>'+esc(guide(mapEntry,portuguese)[1])+'</p><a id="atlas-map-guide" href="#'+mapEntry.id+'">'+mapText("view")+'</a></div>':"");
+ resizeAtlasMap();
+ const selected=atlasMapView.querySelector('[aria-pressed="true"]');
+ if(selected)atlasMapView.querySelector(".atlas-map-scroll").scrollTop=selected.offsetTop-selected.parentElement.clientHeight/3;
+}
+atlasMapView.addEventListener("error",event=>{
+ if(!event.target.matches(".atlas-map-image"))return;
+ event.target.hidden=true;
+ atlasMapView.querySelector(".atlas-map-unavailable").hidden=false;
+},true);
+function resizeAtlasMap(){
+ atlasMapView.querySelector(".atlas-map-surface").style.setProperty("--map-scale",mapZoom);
+ atlasMapView.querySelector('[data-map-zoom="reset"]').textContent=Math.round(mapZoom*100)+"%";
+ atlasMapView.querySelector('[data-map-zoom="out"]').disabled=mapZoom===1;
+ atlasMapView.querySelector('[data-map-zoom="in"]').disabled=mapZoom===3;
+}
+function chooseMapArea(area){
+ setMapTarget();
+ mapArea=area;
+ const first=mappedEntries.find(entry=>areaOf(entry)===area);
+ mapFloor=ptMapPoints[first?.id]?.floor||"";
+}
+atlasMapView.addEventListener("change",event=>{
+ const {id,value}=event.target;
+ if(id==="atlas-map-area")chooseMapArea(value);
+ else if(id==="atlas-map-floor"){mapFloor=value;mapEntry=undefined;}
+ else if(id==="atlas-map-category"){mapCategory=value;mapEntry=undefined;}
+ else if(id==="atlas-map-marker")mapEntry=byId[value];
+ else return;
+ renderMap();
+ if(id==="atlas-map-marker"&&value)atlasMapView.querySelector('[aria-pressed="true"]')?.scrollIntoView({block:"nearest",inline:"nearest"});
+ document.getElementById(id)?.focus();
+});
+atlasMapView.addEventListener("click",event=>{
+ const button=event.target.closest("button");
+ if(event.target.id==="atlas-map-guide"){mapDialog.close();return;}
+ if(!button)return;
+ if(button.dataset.mapArea){
+   chooseMapArea(button.dataset.mapArea);
+   renderMap();
+   document.querySelector("#atlas-map-area").focus();
+ } else if(button.dataset.mapItem){
+   mapEntry=byId[button.dataset.mapItem];
+   const {scrollLeft,scrollTop}=atlasMapView.querySelector(".atlas-map-scroll");
+   renderMap();
+   atlasMapView.querySelector(".atlas-map-scroll").scrollTo(scrollLeft,scrollTop);
+   atlasMapView.querySelector('[aria-pressed="true"]').focus({preventScroll:true});
+ } else if(button.dataset.mapZoom){
+   const action=button.dataset.mapZoom;
+   mapZoom=action==="reset"?1:Math.max(1,Math.min(3,mapZoom+(action==="in" ? .25 : -.25)));
+   resizeAtlasMap();
+ }
+});
 let region=null;
 function localPoints(visible){
  const container=document.querySelector("#area-points");
@@ -183,11 +304,25 @@ function explore(){
  page==="map"?"":'<h1>'+t(page)+'</h1>')+
  (page==="map"?atlas():"")+
   '<div class="filters"><label>'+t("search")+'<input type="search" id="query" value="'+esc(state.query)+'"></label>'+
- select("category",cats)+select("area",areas,areas.map(name))+select("era",["child","adult"])+select("status",["done","pending"])+
+ select("category",cats)+select("area",areas,areas.map(area=>name(area)))+select("era",["child","adult"])+select("status",["done","pending"])+
  '<button data-action="clear">'+t("clear")+'</button></div>'+(page==="map"?'<div id="area-points"></div>':'')+'<div id="results"></div>';
  list();
 }
 let revealed=false;
+function locationPhoto(entry){
+ const photo=locationPhotos[entry.id];
+ if(!photo)return "";
+ const label=t("locationPhoto")+" · "+guide(entry)[0]+" · "+name(areaOf(entry));
+ return '<figure class="location-photo"><a href="'+esc(photo.url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(t("openPhoto"))+'">'+
+ '<img src="'+esc(photo.url)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="'+esc(label)+'"></a>'+
+ '<p class="subtle" hidden>'+t("photoUnavailable")+'</p><figcaption>'+esc(t("locationPhoto"))+' · '+externalLink(photo.source,photo.label)+'</figcaption></figure>';
+}
+main.addEventListener("error",event=>{
+ const figure=event.target.closest(".location-photo");
+ if(!figure||event.target.tagName!=="IMG")return;
+ event.target.parentElement.hidden=true;
+ figure.querySelector("p").hidden=false;
+},true);
 function detail(e){
  const [title,arrival,action,requirements,collect] = guide(e);
  const done=state.done.includes(e.id);
@@ -197,7 +332,7 @@ function detail(e){
  if(collect&&e.category!=="heart")steps.push([t("collect"),collect]);
  const show=revealed||!state.spoilers;
  main.innerHTML='<a href="#'+previousPage+'">'+t("back")+'</a><article class="panel"><div class="line"><small class="tag">'+tag(e)+'</small>'+fav(e)+'</div><h1>'+esc(title)+'</h1>'+
- (show?'<ol class="guide-steps">'+steps.map(([heading,body])=>'<li><h2>'+heading+'</h2><p>'+esc(body)+'</p></li>').join("")+'</ol>':
+ (show?'<ol class="guide-steps">'+steps.map(([heading,body])=>'<li><h2>'+heading+'</h2><p>'+esc(body)+'</p></li>').join("")+'</ol>'+locationPhoto(e):
  '<h2>'+t("arrival")+'</h2><p>'+esc(arrival)+'</p><button data-action="reveal">'+t("reveal")+'</button>')+
  '<section class="detail-map"><h2>'+t("where")+' · '+esc(name(areaOf(e)))+'</h2>'+
  '<div class="line"><a href="#map/'+e.id+'">'+t("localAtlas")+'</a></div>'+(mapActions(e)||'<p class="subtle">'+t("markerUnavailable")+'</p>')+'</section>'+
