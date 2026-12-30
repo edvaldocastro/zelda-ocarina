@@ -28,6 +28,13 @@ for(const entry of entries){
 }
 const mapLinks={...json("data/map-extras.json"),...json("data/map-links.json")};
 const areaMaps=json("data/area-maps.json");
+const embedAreas=json("data/embed-areas.json");
+const embedPoints=json("data/embed-points.json");
+for(const id of Object.values(embedAreas))assert.match(id,/^[a-z0-9-]+$/);
+for(const [id,marker] of Object.entries(embedPoints)){
+  assert.ok(entries.some(entry=>entry.id===id),id);
+  assert.match(marker,/^[a-z0-9-]+$/);
+}
 for(const url of Object.values(areaMaps))assert.equal(new URL(url).protocol,"https:");
 const ids=new Set(entries.map(entry=>entry.id));
 for(const [id,links] of Object.entries(mapLinks)){
@@ -42,6 +49,9 @@ for(const category of ["skulltula","heart","container"]){
   const points=entries.filter(entry=>entry.category===category).map(entry=>mapLinks[entry.id]?.pointUrl);
   assert.ok(points.every(Boolean),category+" map coverage");
   assert.equal(new Set(points).size,points.length,category+" map points must be distinct");
+  const embedded=entries.filter(entry=>entry.category===category).map(entry=>embedPoints[entry.id]);
+  assert.ok(embedded.every(Boolean),category+" embedded map coverage");
+  assert.equal(new Set(embedded).size,embedded.length,category+" embedded markers must be distinct");
 }
 const ui=json("locales.json");
 for(const [key,translations] of Object.entries(ui)){
@@ -59,7 +69,7 @@ const marks=[
 const html = read("index.template.html")
   .replace("<!--OG_COVER-->",()=>marks)
   .replace("/*STYLE*/",()=>':root{--hero:url("./hyrule-hero.jpg")}\n'+read("styles.css"))
-  .replace("/*DATA*/",()=>JSON.stringify({entries,ui,mapLinks,areaMaps}).replaceAll("<","\\u003c"))
+  .replace("/*DATA*/",()=>JSON.stringify({entries,ui,mapLinks,areaMaps,embedAreas,embedPoints}).replaceAll("<","\\u003c"))
   .replace("/*APP*/",()=>read("app.js").replace(/<\/script/gi,"<\\/script"));
 assert.ok(Buffer.byteLength(html.slice(0,html.indexOf("</head>"))) < 300_000);
 writeFileSync(new URL("index.html",import.meta.url),html);

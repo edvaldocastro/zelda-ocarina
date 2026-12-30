@@ -18,6 +18,15 @@
 <header><div class="bar"><a class="brand" href="#explore"><span aria-hidden="true">◇</span> HYRULE</a><nav id="nav"></nav><select id="language" aria-label="Idioma"><option value="pt-BR">🇧🇷 PT</option><option value="en-GB">🇬🇧 EN</option><option value="es-ES">🇪🇸 ES</option></select></div></header>
 <main id="main"></main>
 <footer id="credits"></footer>
+<dialog id="map-viewer" aria-labelledby="map-viewer-title">
+  <div class="viewer-toolbar">
+    <h2 id="map-viewer-title"></h2>
+    <button id="map-world" type="button"></button>
+    <button id="map-close" type="button" autofocus></button>
+  </div>
+  <p id="map-credit"></p>
+  <iframe id="interactive-map-frame" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer" allowfullscreen></iframe>
+</dialog>
 <script type="application/json" id="data">/*DATA*/</script>
 <script type="module">/*APP*/</script>
 </body>

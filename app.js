@@ -1,4 +1,4 @@
-const {entries, ui, mapLinks, areaMaps} = JSON.parse(document.querySelector("#data").textContent);
+const {entries, ui, mapLinks, areaMaps, embedAreas, embedPoints} = JSON.parse(document.querySelector("#data").textContent);
 const byId = Object.fromEntries(entries.map(entry => [entry.id, entry]));
 const languages = ["pt-BR", "en-GB", "es-ES"];
 const state = {
@@ -72,6 +72,9 @@ const nicknames = {
 };
 const name = area => nicknames[area]?.[state.lang === "pt-BR" ? 0 : state.lang === "es-ES" ? 1 : -1] || area;
 const worldMap = "https://questfern.com/oot/guides/interactive-map/";
+const embeddedMap = "https://zeldacollection.de/en/walkthroughs/ocarina-of-time-switch-2/interactive-map/";
+const mapDialog = document.querySelector("#map-viewer");
+const mapFrame = document.querySelector("#interactive-map-frame");
 const mapsByArea = new Map(Object.entries(areaMaps));
 for(const entry of entries){
  const url=mapLinks[entry.id]?.areaUrl;
@@ -80,10 +83,33 @@ for(const entry of entries){
 const externalLink = (url, label) => '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>';
 const markerNumber = entry => ["skulltula","heart","container"].includes(entry.category) ? String(Number(entry.id.split("-")[1])) : "";
 const markerIcon = entry => ["heart","container"].includes(entry.category) ? "♥" : entry.category === "skulltula" ? "✦" : "◆";
+function mapButton(entry){
+ const area = entry && (embedAreas[entry.area] || embedAreas[areaOf(entry)]);
+ const label = entry && embedPoints[entry.id] ? "insideMap" : area ? "insideArea" : "interactiveMap";
+ return '<button type="button" class="map-launch" aria-haspopup="dialog" data-action="map-open"'+(entry?' data-id="'+entry.id+'"':'')+'>'+t(label)+'</button>';
+}
+function openMap(entry){
+ const marker = entry && (embedPoints[entry.id] || embedAreas[entry.area] || embedAreas[areaOf(entry)]);
+ const url = new URL(embeddedMap);
+ if(marker)url.searchParams.set("zc_oot_switch2_marker",marker);
+ url.hash = "interaktive-karte";
+ document.querySelector("#map-viewer-title").textContent = entry ? guide(entry)[0] : t("worldMap");
+ document.querySelector("#map-world").textContent = t("worldMap");
+ document.querySelector("#map-close").textContent = t("closeMap");
+ document.querySelector("#map-credit").textContent = t("mapProvider");
+ mapFrame.title = t("interactiveMap");
+ mapFrame.src = url.href;
+ if(!mapDialog.open)mapDialog.showModal();
+}
+document.querySelector("#map-close").addEventListener("click",()=>mapDialog.close());
+document.querySelector("#map-world").addEventListener("click",()=>openMap());
+mapDialog.addEventListener("close",()=>mapFrame.removeAttribute("src"));
 function mapActions(entry){
  const {pointUrl,areaUrl=mapsByArea.get(areaOf(entry))}=mapLinks[entry.id] || {};
  const links = [pointUrl && externalLink(pointUrl,t("pointMap")),areaUrl && externalLink(areaUrl,t("areaMap"))].filter(Boolean).join("");
- return links ? '<div class="line map-links">'+links+'</div><small class="subtle">'+t("mapExternal")+'</small>' : "";
+ return '<div class="line map-links">'+mapButton(entry)+'</div>'+
+  (links ? '<details class="map-sources"><summary>'+t("externalMaps")+'</summary><div class="line">'+links+
+    '</div><small class="subtle">'+t("mapExternal")+'</small></details>' : "");
 }
 const matched = entry => {
   const area=areaOf(entry);
@@ -130,7 +156,7 @@ function atlas(){
  const nodes = anchors.map(([re,area,pos],i) =>
   '<button style="grid-area:'+pos+'" data-action="area" data-region="'+i+'" aria-pressed="'+(region===i)+'">'+esc(name(area))+
   '<small>'+entries.filter(e=>re.test(areaOf(e))).length+'</small></button>').join("");
- return '<div class="atlas-heading"><h1>'+t("worldMap")+'</h1>'+externalLink(worldMap,t("worldExternal"))+'</div>'+
+ return '<div class="atlas-heading"><h1>'+t("worldMap")+'</h1>'+mapButton()+'</div>'+
  '<p class="hint">'+t("atlasNote")+'</p><div class="atlas" aria-label="'+t("worldMap")+'">'+nodes+'</div>';
 }
 let region=null;
@@ -183,6 +209,7 @@ function render(){
  language.setAttribute("aria-label",t("language"));
  document.querySelector("#nav").innerHTML=["explore","map","favourites"].map(p=>'<a href="#'+p+'" '+(page===p&&!opened?'aria-current="page"':'')+'>'+t(p)+'</a>').join("");
  document.querySelector("#credits").innerHTML=esc(t("fans"))+" "+esc(t(storage?"storage":"storageFail"))+
+ ' '+externalLink(worldMap,t("worldExternal"))+
  ' <a href="https://www.nintendo.com/us/whatsnew/its-time-experience-the-legend-of-zelda-ocarina-of-time-reborn-exclusively-for-nintendo-switch-2/">'+t("official")+'</a>'+
  ' <label><input id="spoilers" type="checkbox" '+(state.spoilers?'checked':'')+'> '+t("spoiler")+'</label>';
  if(opened)detail(byId[opened]);else explore();
@@ -223,6 +250,7 @@ document.addEventListener("click",e=>{
  const button=e.target.closest("[data-action]");
  if(!button)return;
  const {action,id}=button.dataset;
+ if(action==="map-open"){openMap(Object.hasOwn(byId,id)?byId[id]:undefined);return;}
  if(action==="more"){limit+=30;list();return;}
  if(action==="map-point"&&Object.hasOwn(byId,id)){
    mapFocus=id;
